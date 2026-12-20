@@ -1,0 +1,1685 @@
+{
+  "id": "youtube-shorts-monetization-trends-2026",
+  "platform": "youtube-shorts",
+  "platformLabel": "YouTube Shorts",
+  "title": "YouTube Shorts: Platform, Views, Monetization, Top Niches and 6-Month Trends (June - December 2026)",
+  "kicker": "June–December 2026 deep research",
+  "updated": "2026-12-21",
+  "summary": "YouTube Shorts average 200 billion daily views, but Shorts ad RPM is only about 3-14% of long-form RPM, so Shorts work best as discovery that feeds long-form, Shopping, sponsors and memberships. From Aug 24, 2026 public views count from the first frame, while monetization still uses engaged views. From Feb 1, 2027, monthly Shorts Creator Pool payouts require 10M qualified Shorts views in 90 days, and new YPP applicants need 20M Shorts views or 8,000 watch hours. June-December 2026 brought Shorts series (serialized microdramas), custom Shorts thumbnails, AI labels and editing tests, and stronger enforcement of originality (July inauthentic-content clarification, Oct 1 re-upload reach reduction). Under 30 seconds leads on median views; 1-3 minute Shorts work only for stories, processes and transformations.",
+  "overview": "Shorts are a discovery engine, not an ad-revenue engine. Shorts average 200 billion daily views. Shorts RPM is roughly 3-14% of long-form RPM, and most channels need about 7,000-33,000 Shorts views to earn what 1,000 long-form views bring. Since Aug 24, 2026, a public view counts from the first frame on every format. The older definition is now called an engaged view. From Feb 1, 2027, monthly Shorts Creator Pool payouts require 10 million qualified Shorts views in the last 90 days, and new YPP applicants need 1,000 subscribers plus 20 million qualified Shorts views in 90 days, or 8,000 qualified watch hours in 365 days.",
+  "takeawayLead": "The core takeaway for Essence",
+  "takeaway": "Use Shorts as discovery that feeds long-form, Shopping, sponsors and memberships. Track engaged views, keep originality and a human point of view, default to under-30-second discovery cuts, and plan for the Feb 1, 2027 Shorts payout gate.",
+  "metrics": [
+    {
+      "value": "200B+",
+      "label": "Average daily Shorts views",
+      "detail": "Official YouTube figure",
+      "sourceType": "official"
+    },
+    {
+      "value": "45%",
+      "label": "Creator share of Shorts pool allocation",
+      "detail": "Whether or not music was used",
+      "sourceType": "official"
+    },
+    {
+      "value": "10M / 90 days",
+      "label": "Shorts pool gate from Feb 1, 2027",
+      "detail": "Qualified Shorts views; long-form earnings stay if missed",
+      "sourceType": "official"
+    },
+    {
+      "value": "$0.328 / $0.023",
+      "label": "Shorts RPM, US vs Philippines",
+      "detail": "AIR Media-Tech benchmark, updated Nov 11, 2026",
+      "sourceType": "benchmark"
+    }
+  ],
+  "toc": [
+    {
+      "id": "overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "updates",
+      "label": "Platform Updates Timeline"
+    },
+    {
+      "id": "trends",
+      "label": "Six-Month Trends"
+    },
+    {
+      "id": "mechanics",
+      "label": "Views vs. Monetization"
+    },
+    {
+      "id": "niches",
+      "label": "Top 10 YouTube Shorts Niches"
+    },
+    {
+      "id": "playbook",
+      "label": "Essence Playbook"
+    },
+    {
+      "id": "sources",
+      "label": "Verified Sources"
+    }
+  ],
+  "updates": {
+    "heading": "Latest YouTube Shorts platform and monetization changes",
+    "caption": "Filter by category or month. Includes the Aug 2026 view-counting change and the Feb 2027 YPP announcement.",
+    "filterKey": "category",
+    "filters": [
+      {
+        "value": "all",
+        "label": "All"
+      },
+      {
+        "value": "AI creation",
+        "label": "AI creation"
+      },
+      {
+        "value": "Algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "value": "Creation",
+        "label": "Creation"
+      },
+      {
+        "value": "Formats",
+        "label": "Formats"
+      },
+      {
+        "value": "Measurement",
+        "label": "Measurement"
+      },
+      {
+        "value": "Monetization",
+        "label": "Monetization"
+      },
+      {
+        "value": "Packaging",
+        "label": "Packaging"
+      },
+      {
+        "value": "Player",
+        "label": "Player"
+      },
+      {
+        "value": "Policy",
+        "label": "Policy"
+      },
+      {
+        "value": "Shopping",
+        "label": "Shopping"
+      }
+    ],
+    "monthFilters": [
+      {
+        "value": "all",
+        "label": "All months"
+      },
+      {
+        "value": "2026-01",
+        "label": "2026-01"
+      },
+      {
+        "value": "2026-03",
+        "label": "2026-03"
+      },
+      {
+        "value": "2026-04",
+        "label": "2026-04"
+      },
+      {
+        "value": "2026-05",
+        "label": "2026-05"
+      },
+      {
+        "value": "2026-06",
+        "label": "2026-06"
+      },
+      {
+        "value": "2026-07",
+        "label": "2026-07"
+      },
+      {
+        "value": "2026-08",
+        "label": "2026-08"
+      },
+      {
+        "value": "2026-09",
+        "label": "2026-09"
+      },
+      {
+        "value": "2026-10",
+        "label": "2026-10"
+      },
+      {
+        "value": "2026-11",
+        "label": "2026-11"
+      }
+    ],
+    "items": [
+      {
+        "id": "veo-3-1-ingredients-to-video-in-shorts-and-youtube-create-2026-01-13",
+        "category": "AI creation",
+        "month": "2026-01",
+        "date": "2026-01-13",
+        "title": "Veo 3.1 Ingredients to Video in Shorts and YouTube Create",
+        "detail": "Generate vertical clips from up to 3 uploaded images.",
+        "impact": "Fast AI b-roll from reference images; English device language required for Shorts AI tools.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "reimagine-veo-remix-tool-2026-03-18",
+        "category": "AI creation",
+        "month": "2026-03",
+        "date": "2026-03-18",
+        "title": "Reimagine (Veo) remix tool",
+        "detail": "Turn a single frame of an eligible Short into a new 8-second clip; links back to the original.",
+        "impact": "Remix reach with credit to originals.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "brandconnect-becomes-youtube-creator-partnerships-2026-03-23",
+        "category": "Monetization",
+        "month": "2026-03",
+        "date": "2026-03-23",
+        "title": "BrandConnect becomes YouTube Creator Partnerships",
+        "detail": "Central brand-partnership platform in YouTube Studio, with Gemini-assisted creator discovery.",
+        "impact": "Easier brand deals; creators sharing insights surfaced 60% more.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "shopping-affiliate-opens-to-ypp-creators-with-500-subscribers-2026-03-25",
+        "category": "Shopping",
+        "month": "2026-03",
+        "date": "2026-03-25",
+        "title": "Shopping affiliate opens to YPP creators with 500+ subscribers",
+        "detail": "Tag products across Shorts, VOD and Live.",
+        "impact": "Early affiliate income for small channels.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "ai-avatar-with-your-likeness-and-voice-2026-04-08",
+        "category": "AI creation",
+        "month": "2026-04",
+        "date": "2026-04-08",
+        "title": "AI avatar with your likeness and voice",
+        "detail": "Photorealistic avatar, 8-second generations, 18+, global outside Europe.",
+        "impact": "Self-presentation without filming; avatar clips carry watermarks and AI labels.",
+        "status": "Rolling out",
+        "statusTone": "warning"
+      },
+      {
+        "id": "simplified-ai-labels-and-automatic-ai-detection-2026-05-27",
+        "category": "Policy",
+        "month": "2026-05",
+        "date": "2026-05-27",
+        "title": "Simplified AI labels and automatic AI detection",
+        "detail": "On Shorts the label is an overlay on the video; a label alone does not change recommendations or monetization.",
+        "impact": "Disclose realistic AI; YouTube AI tool outputs keep permanent labels.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "shorts-player-updates-2026-06-25",
+        "category": "Player",
+        "month": "2026-06",
+        "date": "2026-06-25",
+        "title": "Shorts player updates",
+        "detail": "Clear Screen mode, 2x speed, tap-to-mute, Shorts timer incl. zero; heart replaces thumbs-up; dislike retired for Not interested / Don't recommend this channel.",
+        "impact": "Cleaner viewing; negative feedback now more specific.",
+        "status": "Rolling out",
+        "statusTone": "warning"
+      },
+      {
+        "id": "create-video-upgraded-to-gemini-omni-flash-2026-06-25",
+        "category": "AI creation",
+        "month": "2026-06",
+        "date": "2026-06-25",
+        "title": "Create Video upgraded to Gemini Omni Flash",
+        "detail": "Up to 10-second videos from up to 3 reference images.",
+        "impact": "Longer AI clips for Shorts.",
+        "status": "Live in select markets",
+        "statusTone": "warning"
+      },
+      {
+        "id": "image-posts-and-carousels-in-the-shorts-feed-2026-06-30",
+        "category": "Formats",
+        "month": "2026-06",
+        "date": "2026-06-30",
+        "title": "Image posts and carousels in the Shorts feed",
+        "detail": "Up to 10 images, up to 15 s music, text overlays.",
+        "impact": "Document timelines and photo stories without video.",
+        "status": "Rolling out",
+        "statusTone": "warning"
+      },
+      {
+        "id": "inauthentic-content-clarified-into-three-types-2026-07-16",
+        "category": "Policy",
+        "month": "2026-07",
+        "date": "2026-07-16",
+        "title": "Inauthentic content clarified into three types",
+        "detail": "Generic/repetitive/template content; off-putting or distressing content; AI personas on sensitive topics.",
+        "impact": "Mass-produced or distress-bait channels risk demonetization.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "custom-shorts-thumbnails-for-ypp-creators-2026-07-24",
+        "category": "Packaging",
+        "month": "2026-07",
+        "date": "2026-07-24",
+        "title": "Custom Shorts thumbnails for YPP creators",
+        "detail": "Upload custom thumbnails; choose from 3 suggested frames on desktop.",
+        "impact": "Branded channel grid and series identity.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "ypp-changes-for-feb-1-2027-announced-2026-08-10",
+        "category": "Monetization",
+        "month": "2026-08",
+        "date": "2026-08-10",
+        "title": "YPP changes for Feb 1, 2027 announced",
+        "detail": "10M/90-day gate for monthly Shorts pool payouts; new applicants need 20M Shorts views or 8,000 watch hours; new incentive programs; targeted Shorts ads direct 45% share.",
+        "impact": "Plan for higher Shorts thresholds; diversify revenue.",
+        "status": "Announced, effective 2027-02-01",
+        "statusTone": "warning"
+      },
+      {
+        "id": "views-count-from-first-frame-engaged-views-defined-2026-08-24",
+        "category": "Measurement",
+        "month": "2026-08",
+        "date": "2026-08-24",
+        "title": "Views count from first frame; engaged views defined",
+        "detail": "Public views count from the first frame on all formats; engaged views (stayed past initial seconds) remain the basis for earning.",
+        "impact": "Public counts rise; evaluate with engaged views.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "shorts-series-seasons-and-episodes-2026-09-23",
+        "category": "Formats",
+        "month": "2026-09",
+        "date": "2026-09-23",
+        "title": "Shorts series (seasons and episodes)",
+        "detail": "Organize Shorts into seasons/episodes with sequential playback and a watch series button.",
+        "impact": "Serialized storytelling and microdramas.",
+        "status": "Live globally since 2026-11-19",
+        "statusTone": "success"
+      },
+      {
+        "id": "conversational-editing-tool-for-shorts-and-youtube-create-2026-09-23",
+        "category": "AI creation",
+        "month": "2026-09",
+        "date": "2026-09-23",
+        "title": "Conversational editing tool for Shorts and YouTube Create",
+        "detail": "Chat-based editing of your own footage: trim pauses, reorder for pacing.",
+        "impact": "Faster edits with manual control.",
+        "status": "Limited test from 2026-12-09",
+        "statusTone": "warning"
+      },
+      {
+        "id": "affiliate-program-to-35-countries-by-end-of-2026-localized-product-tags-2026-09-23",
+        "category": "Shopping",
+        "month": "2026-09",
+        "date": "2026-09-23",
+        "title": "Affiliate program to 35 countries by end of 2026; localized product tags",
+        "detail": "More partners including Amazon internationally; tags show localized offers.",
+        "impact": "Broader commerce reach.",
+        "status": "Announced",
+        "statusTone": "warning"
+      },
+      {
+        "id": "shorts-recommendations-prioritize-original-content-2026-10-01",
+        "category": "Algorithm",
+        "month": "2026-10",
+        "date": "2026-10-01",
+        "title": "Shorts recommendations prioritize original content",
+        "detail": "Channels mainly re-uploading others' videos without significant changes likely see less Shorts distribution.",
+        "impact": "Add commentary, unique edits or storytelling.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "members-only-shorts-series-episodes-on-mobile-2026-10-27",
+        "category": "Monetization",
+        "month": "2026-10",
+        "date": "2026-10-27",
+        "title": "Members-only Shorts series episodes on mobile",
+        "detail": "Viewers can join a membership to keep watching later episodes.",
+        "impact": "Freemium series revenue.",
+        "status": "Announced; not confirmed live as of 2026-11-19",
+        "statusTone": "warning"
+      },
+      {
+        "id": "clips-tool-makes-shorts-from-long-videos-2026-11-12",
+        "category": "Creation",
+        "month": "2026-11",
+        "date": "2026-11-12",
+        "title": "Clips tool makes Shorts from long videos",
+        "detail": "Reframes 16:9 to vertical with auto-captions.",
+        "impact": "Easy long-form to Shorts repurposing.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "public-view-counts-include-tv-co-views-2026-11-16",
+        "category": "Measurement",
+        "month": "2026-11",
+        "date": "2026-11-16",
+        "title": "Public view counts include TV co-views",
+        "detail": "Estimated co-viewers on TV added to public counts; earnings unchanged.",
+        "impact": "Compare periods across Nov 16 carefully.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "custom-shorts-thumbnails-for-all-creators-2026-11-23",
+        "category": "Packaging",
+        "month": "2026-11",
+        "date": "2026-11-23",
+        "title": "Custom Shorts thumbnails for all creators",
+        "detail": "Desktop and mobile.",
+        "impact": "Pre-YPP channels can brand Shorts.",
+        "status": "Live",
+        "statusTone": "success"
+      }
+    ]
+  },
+  "trends": {
+    "heading": "Six-month trends, June–December 2026",
+    "caption": "Month-wave view of what changed and the Essence opportunity.",
+    "items": [
+      {
+        "period": "June 2026",
+        "trend": "Cleaner player and viewer control",
+        "signal": "Clear Screen, 2x speed, heart icon, dislike retired (Jun 25); image carousels in Shorts feed (Jun 30).",
+        "opportunity": "Full-screen visual storytelling; use carousels for documents and timelines."
+      },
+      {
+        "period": "June 2026",
+        "trend": "Generative video matures inside Shorts",
+        "signal": "Create Video on Gemini Omni Flash, up to 10 s.",
+        "opportunity": "Disclosed AI b-roll and illustrated explainers."
+      },
+      {
+        "period": "July 2026",
+        "trend": "Anti-slop clarity and packaging",
+        "signal": "Inauthentic content split into 3 non-monetizable types (Jul 16); custom Shorts thumbnails for YPP (Jul 24).",
+        "opportunity": "Human voice plus original footage; branded thumbnails."
+      },
+      {
+        "period": "August 2026",
+        "trend": "Measurement reset and 2027 monetization roadmap",
+        "signal": "YPP 2027 changes announced (Aug 10); engaged view defined (Aug 24).",
+        "opportunity": "Track engaged views; plan for 10M/90-day payout gate."
+      },
+      {
+        "period": "September 2026",
+        "trend": "Serialized vertical storytelling",
+        "signal": "Shorts series launched (Sep 23); microdramas 6.5B+ views in H1 2026.",
+        "opportunity": "Multi-part Essence series and nature seasons."
+      },
+      {
+        "period": "October 2026",
+        "trend": "Originality rewarded in recommendations",
+        "signal": "Re-uploads get less Shorts reach (Oct 1); memberships for series announced (Oct 27).",
+        "opportunity": "Commentary and original framing over clipping."
+      },
+      {
+        "period": "November 2026",
+        "trend": "Scale, TV and repurposing tools",
+        "signal": "Shorts series global (Nov 19); TV co-views (Nov 16); clips-to-Shorts (Nov 12); thumbnails for all (Nov 23).",
+        "opportunity": "Cut Shorts from long-form; design for TV co-viewing."
+      },
+      {
+        "period": "December 2026",
+        "trend": "AI-assisted editing enters testing",
+        "signal": "Help me edit conversational editing test (Dec 9); template feed test in India.",
+        "opportunity": "Speed up editing while keeping control; prepare for 2027 rollout."
+      }
+    ]
+  },
+  "mechanics": {
+    "heading": "Algorithm: what drives views vs. what drives money",
+    "caption": "Official ranking signals, clearly separated from Returbe length/format studies and AIR RPM benchmarks.",
+    "intro": "YouTube says Shorts are ranked on performance and viewer personalization, and the system doesn't favor any particular format. It looks at whether viewers choose to watch, ignore, or click not interested; whether viewers enjoyed it, using likes and post-watch survey results; and personalization from past enjoyment, topics, and trending songs or sampled audio. Shorts performance doesn't negatively impact long-form recommendations.",
+    "charts": [
+      {
+        "title": "Positive ranking signals (editorial rank order)",
+        "caption": "YouTube publishes signal names, not numeric weights. Bars show research rank order only.",
+        "sourceType": "official",
+        "bars": [
+          {
+            "label": "1. Stayed to watch (% who chose to view)",
+            "value": 8,
+            "display": "#1",
+            "meta": "YouTube lists % of viewers who chose to view as a ranking signal. A 2023 study found top Shorts usually at 70-90%, under 60% rarely did well (directional only)."
+          },
+          {
+            "label": "2. Average view duration and average % viewed",
+            "value": 7,
+            "display": "#2",
+            "meta": "Official ranking signals; APV above 100% indicates replays/loops."
+          },
+          {
+            "label": "3. Likes (heart) and post-watch surveys",
+            "value": 6,
+            "display": "#3",
+            "meta": "YouTube uses likes and post-watch survey results to judge enjoyment."
+          },
+          {
+            "label": "4. Length matched to idea (under 30 s default)",
+            "value": 5,
+            "display": "#4",
+            "meta": "Under-30 s Shorts had 25.0k-29.7k median views vs 4.5k-10.4k for 31-90 s (Returbe)."
+          },
+          {
+            "label": "5. Formats understood without context",
+            "value": 4,
+            "display": "#5",
+            "meta": "Animation, rankings, ASMR/satisfying, storytime lead median views (Returbe)."
+          },
+          {
+            "label": "6. Originality and distinct point of view",
+            "value": 3,
+            "display": "#6",
+            "meta": "Oct 1, 2026 update prioritizes original content in Shorts recommendations."
+          },
+          {
+            "label": "7. Series structure",
+            "value": 2,
+            "display": "#7",
+            "meta": "Watch series button and sequential playback encourage continued viewing."
+          },
+          {
+            "label": "8. Trending songs / sampled audio",
+            "value": 1,
+            "display": "#8",
+            "meta": "YouTube personalizes recommendations partly by trending songs viewers engaged with."
+          }
+        ]
+      },
+      {
+        "title": "Negative ranking and policy signals (editorial rank order)",
+        "caption": "Includes official originality rules and Returbe length/format findings, labeled in each bar note.",
+        "sourceType": "benchmark",
+        "bars": [
+          {
+            "label": "1. Re-uploads and aggregation",
+            "value": 7,
+            "display": "#1",
+            "meta": "Less Shorts distribution since Oct 1, 2026; non-original views ineligible for payment."
+          },
+          {
+            "label": "2. Repetitive, template, mass-produced content",
+            "value": 6,
+            "display": "#2",
+            "meta": "Inauthentic content category; channels lose monetization."
+          },
+          {
+            "label": "3. Off-putting / distress-bait content",
+            "value": 5,
+            "display": "#3",
+            "meta": "Inauthentic content category, AI or not."
+          },
+          {
+            "label": "4. Not interested / Don't recommend this channel",
+            "value": 4,
+            "display": "#4",
+            "meta": "Precise negative feedback controls that replaced dislike on Shorts."
+          },
+          {
+            "label": "5. 31-90 second dead zone",
+            "value": 3,
+            "display": "#5",
+            "meta": "Lowest median views by length (Returbe)."
+          },
+          {
+            "label": "6. Weak Shorts formats: tutorials, news commentary, reactions, reviews",
+            "value": 2,
+            "display": "#6",
+            "meta": "Median views 8.2k-18.7k vs 26.2k overall (Returbe)."
+          },
+          {
+            "label": "7. Copyright claims on Shorts over 1 minute",
+            "value": 1,
+            "display": "#7",
+            "meta": "Blocked globally and ineligible for monetization."
+          }
+        ]
+      },
+      {
+        "title": "Median views by Short length",
+        "caption": "Returbe, Oct 31, 2026, 48,804 Shorts. English-language channels; not official YouTube data.",
+        "sourceType": "benchmark",
+        "bars": [
+          {
+            "label": "10 s or less",
+            "value": 29.7,
+            "display": "29.7k",
+            "meta": "Highest median; 18.0% outliers"
+          },
+          {
+            "label": "11-20 s",
+            "value": 28.9,
+            "display": "28.9k",
+            "meta": "696 million-view Shorts (most of any band)"
+          },
+          {
+            "label": "21-30 s",
+            "value": 25.0,
+            "display": "25.0k",
+            "meta": "Discovery default"
+          },
+          {
+            "label": "31-45 s",
+            "value": 10.4,
+            "display": "10.4k",
+            "meta": "Drop-off begins"
+          },
+          {
+            "label": "46-60 s",
+            "value": 6.1,
+            "display": "6.1k",
+            "meta": "Dead zone"
+          },
+          {
+            "label": "61-90 s",
+            "value": 4.5,
+            "display": "4.5k",
+            "meta": "Lowest median"
+          },
+          {
+            "label": "91-180 s",
+            "value": 6.9,
+            "display": "6.9k",
+            "meta": "15.1% outliers; stories/process only"
+          }
+        ]
+      },
+      {
+        "title": "Shorts RPM by country",
+        "caption": "AIR Media-Tech, updated Nov 11, 2026. A US view earns about 40x an India view.",
+        "sourceType": "benchmark",
+        "bars": [
+          {
+            "label": "United States",
+            "value": 0.328,
+            "display": "$0.328",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Switzerland",
+            "value": 0.205,
+            "display": "$0.205",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Australia",
+            "value": 0.193,
+            "display": "$0.193",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "South Korea",
+            "value": 0.185,
+            "display": "$0.185",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "United Kingdom",
+            "value": 0.166,
+            "display": "$0.166",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Canada",
+            "value": 0.165,
+            "display": "$0.165",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Germany",
+            "value": 0.163,
+            "display": "$0.163",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Japan",
+            "value": 0.144,
+            "display": "$0.144",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "France",
+            "value": 0.102,
+            "display": "$0.102",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Brazil",
+            "value": 0.045,
+            "display": "$0.045",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Mexico",
+            "value": 0.04,
+            "display": "$0.040",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Turkey",
+            "value": 0.024,
+            "display": "$0.024",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Philippines",
+            "value": 0.023,
+            "display": "$0.023",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "Indonesia",
+            "value": 0.012,
+            "display": "$0.012",
+            "meta": "Shorts RPM per 1,000 views"
+          },
+          {
+            "label": "India",
+            "value": 0.008,
+            "display": "$0.008",
+            "meta": "Shorts RPM per 1,000 views"
+          }
+        ]
+      }
+    ],
+    "callouts": [
+      {
+        "lead": "Views vs. engaged views",
+        "tone": "info",
+        "body": "Since Aug 24, 2026, views across YouTube are counted from the first frame going forward — Shorts, Long Form, Podcasts, Live. If the viewer keeps watching for some amount of seconds after that first frame, it is an engaged view. YouTube says engaged views are how you qualify to earn. Qualified Shorts views must come from public Shorts and be engaged views. An engaged view does not include any loops. Since Nov 16, 2026, public counts also add estimated TV co-viewers; earnings are not affected."
+      },
+      {
+        "lead": "Feb 1, 2027 monetization change",
+        "tone": "warning",
+        "body": "To earn from the Shorts Creator Pool in a month, a channel will need 10 million qualified Shorts views in the last 90 days. Below that, the channel stays in YPP and keeps long-form earnings. New YPP applicants will need 1,000 subscribers plus 20 million qualified Shorts views in 90 days, or 8,000 qualified watch hours in 365 days. Fan funding, Shopping and Creator Partnerships stay at 500 subscribers + 3 million Shorts views / 3,000 watch hours. Existing YPP members keep YPP status and must accept updated terms by Jan 31, 2027 to keep earning."
+      },
+      {
+        "lead": "Why Shorts RPM is low",
+        "tone": "warning",
+        "body": "Shorts ads run between videos, and revenue is pooled across the feed. Music licensing is taken out first, then creators get 45%. Shorts RPM is 3-14% of long-form RPM. Most channels need 7,000-33,000 Shorts views to match 1,000 long-form views (about 1,100 for Music). For most channels Shorts are under 2% of total revenue."
+      }
+    ],
+    "propertiesTitle": "Shorts Creator Pool mechanics and eligibility",
+    "properties": [
+      {
+        "label": "Pool step 1",
+        "value": "Pool all Shorts Feed ad revenue for the month"
+      },
+      {
+        "label": "Pool step 2",
+        "value": "Allocate to the Creator Pool by engaged views and music usage. No music: all revenue from that Short goes to the pool. 1 track: half to the pool. 2 tracks: one third to the pool."
+      },
+      {
+        "label": "Pool step 3",
+        "value": "Distribute the pool by each creator's share of engaged views from monetizing creators' Shorts, per country"
+      },
+      {
+        "label": "Creator share",
+        "value": "Creators keep 45% of their allocation, whether or not they used music"
+      },
+      {
+        "label": "Premium / Premium Lite",
+        "value": "Creators get 45% of the net subscription revenue allocated to them for Shorts"
+      },
+      {
+        "label": "Fan funding tier until Jan 31, 2027 and after",
+        "value": "500 subs + 3 uploads in 90 days + (3,000 qualified watch hours in 12 months OR 3M qualified Shorts views in 90 days). Unchanged in 2027."
+      },
+      {
+        "label": "Ads + Premium, new applicants until Jan 31, 2027",
+        "value": "1,000 subs + (4,000 qualified watch hours in 12 months OR 10M qualified Shorts views in 90 days)"
+      },
+      {
+        "label": "Ads + Premium, new applicants from Feb 1, 2027",
+        "value": "1,000 subs + (8,000 qualified watch hours in 365 days OR 20M qualified Shorts views in 90 days)"
+      },
+      {
+        "label": "Monthly Shorts pool from Feb 1, 2027",
+        "value": "Must maintain 10M qualified Shorts views over the last 90 days; otherwise Shorts ad/Premium share pauses, but YPP and long-form earnings stay"
+      },
+      {
+        "label": "Activity requirement from Feb 1, 2027",
+        "value": "1,000 qualified watch hours in 365 days, OR 1M qualified Shorts views in 90 days, OR 2 long-form videos or 5 Shorts every 90 days"
+      },
+      {
+        "label": "Philippines",
+        "value": "Listed among countries with the expanded YPP (fan funding tier). Shopping is supported; Shopee is the local partner. Philippines is not in the Hype country list. Shorts are not eligible for Hype."
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Eligibility thresholds",
+        "sourceType": "official",
+        "columns": [
+          "Tier",
+          "Until Jan 31, 2027",
+          "From Feb 1, 2027"
+        ],
+        "rows": [
+          [
+            "Fan funding, Shopping, Creator Partnerships",
+            "500 subs + 3 uploads in 90 days + (3,000 qualified watch hours in 12 months OR 3M qualified Shorts views in 90 days)",
+            "Unchanged"
+          ],
+          [
+            "Ads + Premium revenue sharing (new applicants)",
+            "1,000 subs + (4,000 qualified watch hours in 12 months OR 10M qualified Shorts views in 90 days)",
+            "1,000 subs + (8,000 qualified watch hours in 365 days OR 20M qualified Shorts views in 90 days)"
+          ],
+          [
+            "Shorts Creator Pool payout (monthly)",
+            "YPP + Shorts Monetization Module accepted",
+            "Must maintain 10M qualified Shorts views over the last 90 days"
+          ],
+          [
+            "Existing YPP members",
+            "—",
+            "Keep YPP status; must accept updated terms by Jan 31, 2027 to keep earning"
+          ]
+        ]
+      },
+      {
+        "caption": "Format benchmarks",
+        "sourceType": "benchmark",
+        "columns": [
+          "Format",
+          "Reach",
+          "Retention notes",
+          "Monetization notes"
+        ],
+        "rows": [
+          [
+            "10 s or less",
+            "Median 29.7k views; 18.0% outliers (3x+)",
+            "Loops and replays; APV can exceed 100%",
+            "Low ad value per view; best for reach and subscribers"
+          ],
+          [
+            "11-20 s",
+            "Median 28.9k; 696 million-view Shorts (most of any band)",
+            "Easy to finish",
+            "Discovery default"
+          ],
+          [
+            "21-30 s",
+            "Median 25.0k",
+            "Strong",
+            "Discovery default"
+          ],
+          [
+            "31-45 s",
+            "Median 10.4k",
+            "Drop-off begins",
+            "Weak"
+          ],
+          [
+            "46-60 s",
+            "Median 6.1k",
+            "Dead zone",
+            "Weak"
+          ],
+          [
+            "61-90 s",
+            "Median 4.5k (lowest)",
+            "Mid-video drop-off",
+            "Weakest band"
+          ],
+          [
+            "91-180 s (1-3 min)",
+            "Median 6.9k; 15.1% outliers",
+            "Works for process, transformation, story with payoff",
+            "Microdrama episode length; claims block Shorts over 1 min"
+          ],
+          [
+            "Shorts series episode",
+            "Sequential binge; 40% of microdrama views after 30 days",
+            "Cliffhangers drive next episode",
+            "Members-only episodes planned; memberships unaffected by 2027 ad gate"
+          ],
+          [
+            "Image post / carousel in Shorts feed",
+            "Views counted only in Shorts feed",
+            "Swipe-through",
+            "Image post revenue excluded from Creator Pool"
+          ]
+        ]
+      },
+      {
+        "caption": "Shorts RPM by niche (AIR Media-Tech, 274 channels, updated Sep 17, 2026)",
+        "sourceType": "benchmark",
+        "columns": [
+          "Slice",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Overall Shorts RPM",
+            "$0.02-$1.48"
+          ],
+          [
+            "Music",
+            "$1.48 (small channels) and $0.97 (medium), helped by Content ID"
+          ],
+          [
+            "Kids & Teens",
+            "$0.02-$0.05"
+          ],
+          [
+            "Crafting",
+            "$0.11"
+          ],
+          [
+            "Lifestyle medium",
+            "$0.16-$0.20"
+          ],
+          [
+            "Median across most niches",
+            "$0.07-$0.20"
+          ],
+          [
+            "Education long-form RPM",
+            "$14.97-$18.23 (highest); Shorts views there carry a big opportunity cost"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Mar 31, 2025 background: Shorts views began counting every start or replay with no minimum watch time. The older count became engaged views.",
+      "Payments: YouTube uses eligible engaged views. Ineligible engaged views include non-original Shorts, fake/bot views, and views of non-advertiser-friendly content.",
+      "July 16, 2026 inauthentic content types that cannot be monetized: generic/repetitive/template content; off-putting or distressing content; AI personas on sensitive topics such as finance, legal issues or health.",
+      "Oct 1, 2026: channels primarily aggregating or re-uploading other creators' videos without significant changes will likely see less distribution within the Shorts feed.",
+      "A 2023 study of 5,400 Shorts found the best performers usually had 70-90% staying, and Shorts under 60% rarely did well. Treat this as direction, not a pass mark.",
+      "Formats that make sense without context, median views: animation 237.8k, ranking 87.2k, ASMR/satisfying 76.7k, storytime 70.9k, prank 65.0k, experiment 54.8k. X vs Y titles: 46.8k median, almost 2x the overall median of 26.2k.",
+      "Weak formats on Shorts: tutorials (8.2k median), news commentary (10.9k), reactions (15.0k), reviews (18.7k).",
+      "New from Feb 1, 2027: Shorts ads targeted to 5 or fewer channels pay eligible creators a direct 45% of net revenue, on top of the pool.",
+      "Microdramas passed 6.5 billion views in H1 2026. Shorts series were announced Sep 23 and confirmed global Nov 19."
+    ]
+  },
+  "niches": {
+    "heading": "Top 10 YouTube Shorts niches and their best features",
+    "caption": "Reach and payout scores (1-100) are editorial estimates built from Returbe niche median views and AIR RPM data where available.",
+    "caveat": "Niche reach and payout scores are editorial estimates, not official YouTube rankings. Where no niche-level RPM was published, the RPM cell says so.",
+    "axes": {
+      "x": [
+        "Focused Reach",
+        "Massive Viral Reach"
+      ],
+      "y": [
+        "Lower Direct Payout",
+        "Highest Monetization"
+      ]
+    },
+    "quadrants": [
+      "High Payout / Focused",
+      "Sweet Spot (Scale + Payout)",
+      "Funnel-Dependent",
+      "Viral Reach / Lower RPM"
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "id": "animals-nature-beauty-of-the-world",
+        "name": "Animals & Nature / Beauty of the World",
+        "categories": [
+          "high_reach",
+          "essence_fit"
+        ],
+        "reachScore": 90,
+        "payoutScore": 45,
+        "reachLabel": "Very High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Broad global audience, all ages, growing TV viewing",
+        "bestFeatures": "Under-30 s loops, Custom Shorts thumbnails, Shorts series for themed seasons, Related video to long-form nature films, Auto dubbing",
+        "monetizationMix": "No niche RPM published; country Shorts RPM $0.008-$0.328 (benchmark)",
+        "riskSummary": "Staged animal-distress rescue clips (off-putting category); Re-uploaded wildlife clips lose reach; Realistic AI nature must be disclosed",
+        "hooksAndCadence": "Subject revealed in frame 1; X vs Y comparisons; Before/after of landscapes",
+        "wins": [
+          "Subject revealed in frame 1",
+          "X vs Y comparisons",
+          "Before/after of landscapes",
+          "Under-30 s loops",
+          "Custom Shorts thumbnails",
+          "Shorts series for themed seasons",
+          "Related video to long-form nature films",
+          "Auto dubbing",
+          "Returbe median 58.1k views, 23.5% outliers"
+        ],
+        "risks": [
+          "Staged animal-distress rescue clips (off-putting category)",
+          "Re-uploaded wildlife clips lose reach",
+          "Realistic AI nature must be disclosed"
+        ],
+        "essenceAngle": "Very high · Returbe median 58.1k views, 23.5% outliers",
+        "audience": "Broad global audience, all ages, growing TV viewing",
+        "rpmRange": "No niche RPM published; country Shorts RPM $0.008-$0.328 (benchmark)",
+        "evidence": "Returbe median 58.1k views, 23.5% outliers"
+      },
+      {
+        "rank": 2,
+        "id": "asmr-satisfying-relaxation",
+        "name": "ASMR & Satisfying / Relaxation",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 95,
+        "payoutScore": 40,
+        "reachLabel": "Very High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Relaxation seekers, global",
+        "bestFeatures": "Very short loops, Trending audio, Shopping product stickers",
+        "monetizationMix": "No niche RPM published; country Shorts RPM applies",
+        "riskSummary": "Repetitive template content",
+        "hooksAndCadence": "Instant sensory payoff; No intro",
+        "wins": [
+          "Instant sensory payoff",
+          "No intro",
+          "Very short loops",
+          "Trending audio",
+          "Shopping product stickers",
+          "Returbe median 98.8k views (highest niche)"
+        ],
+        "risks": [
+          "Repetitive template content"
+        ],
+        "essenceAngle": "Medium · Returbe median 98.8k views (highest niche)",
+        "audience": "Relaxation seekers, global",
+        "rpmRange": "No niche RPM published; country Shorts RPM applies",
+        "evidence": "Returbe median 98.8k views (highest niche)"
+      },
+      {
+        "rank": 3,
+        "id": "comedy-entertainment",
+        "name": "Comedy & Entertainment",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 88,
+        "payoutScore": 42,
+        "reachLabel": "High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Mass audience",
+        "bestFeatures": "Trending sounds, Remix / Reimagine, Shorts series for recurring characters",
+        "monetizationMix": "No Shorts niche RPM published; Entertainment long-form RPM showed -60% signal in Shorts months (correlation)",
+        "riskSummary": "Reused clips; Possible long-form RPM compression at heavy Shorts volume",
+        "hooksAndCadence": "Punchline early; Relatable setup",
+        "wins": [
+          "Punchline early",
+          "Relatable setup",
+          "Trending sounds",
+          "Remix / Reimagine",
+          "Shorts series for recurring characters",
+          "Returbe median 62.8k views"
+        ],
+        "risks": [
+          "Reused clips",
+          "Possible long-form RPM compression at heavy Shorts volume"
+        ],
+        "essenceAngle": "Low-medium · Returbe median 62.8k views",
+        "audience": "Mass audience",
+        "rpmRange": "No Shorts niche RPM published; Entertainment long-form RPM showed -60% signal in Shorts months (correlation)",
+        "evidence": "Returbe median 62.8k views"
+      },
+      {
+        "rank": 4,
+        "id": "serialized-storytime-microdrama",
+        "name": "Serialized Storytime / Microdrama",
+        "categories": [
+          "high_payout",
+          "high_reach"
+        ],
+        "reachScore": 82,
+        "payoutScore": 60,
+        "reachLabel": "High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Mobile-first, increasingly TV (microdrama TV views +90% YoY)",
+        "bestFeatures": "Shorts series seasons/episodes, Sequential playback, Members-only episodes (planned), Multi-language audio",
+        "monetizationMix": "No niche RPM published; memberships add revenue beyond ads",
+        "riskSummary": "AI story-farm content; Needs consistent episode cadence",
+        "hooksAndCadence": "Emotional hook within 15 seconds; Cliffhanger endings",
+        "wins": [
+          "Emotional hook within 15 seconds",
+          "Cliffhanger endings",
+          "Shorts series seasons/episodes",
+          "Sequential playback",
+          "Members-only episodes (planned)",
+          "Multi-language audio",
+          "Storytime format median 70.9k (Returbe); microdramas 6.5B+ views H1 2026 (YouTube)"
+        ],
+        "risks": [
+          "AI story-farm content",
+          "Needs consistent episode cadence"
+        ],
+        "essenceAngle": "Medium · Storytime format median 70.9k (Returbe); microdramas 6.5B+ views H1 2026 (YouTube)",
+        "audience": "Mobile-first, increasingly TV (microdrama TV views +90% YoY)",
+        "rpmRange": "No niche RPM published; memberships add revenue beyond ads",
+        "evidence": "Storytime format median 70.9k (Returbe); microdramas 6.5B+ views H1 2026 (YouTube)"
+      },
+      {
+        "rank": 5,
+        "id": "food-cooking",
+        "name": "Food & Cooking",
+        "categories": [],
+        "reachScore": 72,
+        "payoutScore": 55,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Broad, commerce-friendly",
+        "bestFeatures": "Shopping affiliate tags, Shorts series for recipe seasons, 1-3 min process Shorts",
+        "monetizationMix": "No niche RPM published",
+        "riskSummary": "Generic recipe templates",
+        "hooksAndCadence": "Final dish first; Satisfying process",
+        "wins": [
+          "Final dish first",
+          "Satisfying process",
+          "Shopping affiliate tags",
+          "Shorts series for recipe seasons",
+          "1-3 min process Shorts",
+          "Returbe median 41.1k views"
+        ],
+        "risks": [
+          "Generic recipe templates"
+        ],
+        "essenceAngle": "Low · Returbe median 41.1k views",
+        "audience": "Broad, commerce-friendly",
+        "rpmRange": "No niche RPM published",
+        "evidence": "Returbe median 41.1k views"
+      },
+      {
+        "rank": 6,
+        "id": "science-history-documentary-explainers",
+        "name": "Science, History & Documentary Explainers",
+        "categories": [
+          "high_payout",
+          "essence_fit"
+        ],
+        "reachScore": 50,
+        "payoutScore": 75,
+        "reachLabel": "Medium",
+        "payoutLabel": "Medium-High",
+        "premiumDensity": "Curious learners",
+        "bestFeatures": "Animation format, Related video to deep dives, Shorts series chapters, Auto dubbing",
+        "monetizationMix": "Education long-form RPM $14.97-$18.23 (highest in AIR dataset); Shorts RPM not directly published",
+        "riskSummary": "Low Shorts medians; Tutorial format weak (8.2k)",
+        "hooksAndCadence": "Surprising fact in second 1; Visual transformation",
+        "wins": [
+          "Surprising fact in second 1",
+          "Visual transformation",
+          "Animation format",
+          "Related video to deep dives",
+          "Shorts series chapters",
+          "Auto dubbing",
+          "History 20.9k, Science & education 6.4k median (Returbe); animation format 237.8k"
+        ],
+        "risks": [
+          "Low Shorts medians",
+          "Tutorial format weak (8.2k)"
+        ],
+        "essenceAngle": "High · History 20.9k, Science & education 6.4k median (Returbe); animation format 237.8k",
+        "audience": "Curious learners",
+        "rpmRange": "Education long-form RPM $14.97-$18.23 (highest in AIR dataset); Shorts RPM not directly published",
+        "evidence": "History 20.9k, Science & education 6.4k median (Returbe); animation format 237.8k"
+      },
+      {
+        "rank": 7,
+        "id": "tech-ai-musk-ecosystem-news",
+        "name": "Tech & AI / Musk-ecosystem News",
+        "categories": [
+          "high_payout",
+          "essence_fit"
+        ],
+        "reachScore": 45,
+        "payoutScore": 70,
+        "reachLabel": "Medium",
+        "payoutLabel": "Medium-High",
+        "premiumDensity": "Tech enthusiasts, investors, fans",
+        "bestFeatures": "X vs Y comparison titles, Related video to weekly breakdowns, Clips tool from long videos, Shopping for gadgets",
+        "monetizationMix": "No niche RPM published; long-form tech generally pays better than Shorts",
+        "riskSummary": "Low median views (8.7k); Fast news cycle; AI persona presenters on finance topics",
+        "hooksAndCadence": "News in first line; On-screen headline; Product visual",
+        "wins": [
+          "News in first line",
+          "On-screen headline",
+          "Product visual",
+          "X vs Y comparison titles",
+          "Related video to weekly breakdowns",
+          "Clips tool from long videos",
+          "Shopping for gadgets",
+          "Returbe median 8.7k views"
+        ],
+        "risks": [
+          "Low median views (8.7k)",
+          "Fast news cycle",
+          "AI persona presenters on finance topics"
+        ],
+        "essenceAngle": "Very high · Returbe median 8.7k views",
+        "audience": "Tech enthusiasts, investors, fans",
+        "rpmRange": "No niche RPM published; long-form tech generally pays better than Shorts",
+        "evidence": "Returbe median 8.7k views"
+      },
+      {
+        "rank": 8,
+        "id": "news-politics-info-war",
+        "name": "News, Politics & Info-war",
+        "categories": [
+          "high_payout",
+          "essence_fit"
+        ],
+        "reachScore": 40,
+        "payoutScore": 65,
+        "reachLabel": "Focused",
+        "payoutLabel": "Medium-High",
+        "premiumDensity": "Engaged, opinionated adults",
+        "bestFeatures": "Related video to sourced investigations, Shorts series for multi-part investigations, Image carousels for documents and timelines",
+        "monetizationMix": "No niche RPM published; advertiser-suitability can limit ad eligibility",
+        "riskSummary": "Low outlier rate (10.7% at 3x+); Advertiser-friendly guidelines; Misinformation/harassment policies",
+        "hooksAndCadence": "Evidence on screen; Side-by-side comparisons",
+        "wins": [
+          "Evidence on screen",
+          "Side-by-side comparisons",
+          "Related video to sourced investigations",
+          "Shorts series for multi-part investigations",
+          "Image carousels for documents and timelines",
+          "News & politics median 7.5k; news commentary format 10.9k (Returbe)"
+        ],
+        "risks": [
+          "Low outlier rate (10.7% at 3x+)",
+          "Advertiser-friendly guidelines",
+          "Misinformation/harassment policies"
+        ],
+        "essenceAngle": "Very high · News & politics median 7.5k; news commentary format 10.9k (Returbe)",
+        "audience": "Engaged, opinionated adults",
+        "rpmRange": "No niche RPM published; advertiser-suitability can limit ad eligibility",
+        "evidence": "News & politics median 7.5k; news commentary format 10.9k (Returbe)"
+      },
+      {
+        "rank": 9,
+        "id": "gaming",
+        "name": "Gaming",
+        "categories": [],
+        "reachScore": 62,
+        "payoutScore": 40,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Young, global",
+        "bestFeatures": "Clips from streams, Vertical live copy, Remix",
+        "monetizationMix": "Gaming long-form RPM stable with Shorts ($3.42 vs $3.29)",
+        "riskSummary": "Copyright claims on 1-3 min Shorts",
+        "hooksAndCadence": "Clutch moment first",
+        "wins": [
+          "Clutch moment first",
+          "Clips from streams",
+          "Vertical live copy",
+          "Remix",
+          "Returbe median 31.5k views"
+        ],
+        "risks": [
+          "Copyright claims on 1-3 min Shorts"
+        ],
+        "essenceAngle": "Low · Returbe median 31.5k views",
+        "audience": "Young, global",
+        "rpmRange": "Gaming long-form RPM stable with Shorts ($3.42 vs $3.29)",
+        "evidence": "Returbe median 31.5k views"
+      },
+      {
+        "rank": 10,
+        "id": "sports-challenges",
+        "name": "Sports & Challenges",
+        "categories": [],
+        "reachScore": 68,
+        "payoutScore": 38,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Low",
+        "premiumDensity": "Broad, event-driven",
+        "bestFeatures": "Short highlight loops, Trending audio, Shorts series for challenge seasons",
+        "monetizationMix": "No niche RPM published",
+        "riskSummary": "Broadcast rights; Compilations without added value ineligible for payment",
+        "hooksAndCadence": "Peak moment in frame 1",
+        "wins": [
+          "Peak moment in frame 1",
+          "Short highlight loops",
+          "Trending audio",
+          "Shorts series for challenge seasons",
+          "Sports 35.1k, Challenges 37.2k median (Returbe)"
+        ],
+        "risks": [
+          "Broadcast rights",
+          "Compilations without added value ineligible for payment"
+        ],
+        "essenceAngle": "Low-medium · Sports 35.1k, Challenges 37.2k median (Returbe)",
+        "audience": "Broad, event-driven",
+        "rpmRange": "No niche RPM published",
+        "evidence": "Sports 35.1k, Challenges 37.2k median (Returbe)"
+      }
+    ]
+  },
+  "playbook": {
+    "heading": "Actionable playbook for Jin / Essence",
+    "caption": "Grok / Grok Bot workflow, pillar mapping, and 2027 guardrails.",
+    "workflow": [
+      {
+        "id": "research",
+        "label": "1. Research & hook",
+        "detail": "Verified sources, 5 hooks, first second self-explanatory"
+      },
+      {
+        "id": "produce",
+        "label": "2. Produce & edit",
+        "detail": "Original footage, captions, Audio Library music"
+      },
+      {
+        "id": "bridge",
+        "label": "3. Package & bridge",
+        "detail": "Custom thumbnail, series, Related video"
+      },
+      {
+        "id": "earn",
+        "label": "4. Monetize & measure",
+        "detail": "Shopping, memberships, engaged-view review"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1 — Research",
+        "detail": "Use Grok Bot to gather verified news and sources for the week's Essence topics; keep source links for on-screen citations."
+      },
+      {
+        "title": "Step 2 — Angle and hook",
+        "detail": "Draft 5 hooks per topic with Grok; prefer X vs Y, surprising fact, or visual reveal; first second must be self-explanatory."
+      },
+      {
+        "title": "Step 3 — Script by format",
+        "detail": "Discovery Short 11-30 s; story/process 90-180 s only with a payoff; investigations as multi-part Shorts series."
+      },
+      {
+        "title": "Step 4 — Produce",
+        "detail": "Original footage or disclosed AI b-roll (Veo/Gemini Omni, Grok Imagine); burned-in captions; Shorts Audio Library or royalty-free music for 1-3 min Shorts."
+      },
+      {
+        "title": "Step 5 — Edit",
+        "detail": "Trim pauses; use conversational editing when available; keep manual control."
+      },
+      {
+        "title": "Step 6 — Package",
+        "detail": "Custom Shorts thumbnail (center 2:3 safe area), clear title, assign to a series."
+      },
+      {
+        "title": "Step 7 — Bridge",
+        "detail": "Add a Related video link to the matching long-form video; pin sources in comments."
+      },
+      {
+        "title": "Step 8 — Monetize",
+        "detail": "Shopping stickers where products are featured (PH via Shopee), brand links for sponsored Shorts, memberships for series."
+      },
+      {
+        "title": "Step 9 — Localize",
+        "detail": "Enable auto dubbing / multi-language audio to reach higher-RPM markets."
+      },
+      {
+        "title": "Step 10 — Measure weekly",
+        "detail": "Engaged views, Stayed to watch, average % viewed, Related-video clicks, subscribers gained, long-form views from Shorts; compare to own median."
+      }
+    ],
+    "pillars": {
+      "columns": [
+        "Pillar",
+        "Shorts format",
+        "Length",
+        "Bridge to long-form",
+        "Revenue path"
+      ],
+      "rows": [
+        [
+          "Truth / info-war / exposing corruption",
+          "Evidence-led Shorts series (Part 1 of 5), document carousels",
+          "30-60 s per part or 90-180 s story",
+          "Related video to full investigation",
+          "Long-form ads, memberships, brand-safe sponsorships"
+        ],
+        [
+          "Beauty of nature, world and people",
+          "Visual loops, themed nature series, people stories",
+          "Under 30 s; 90-180 s for journeys",
+          "Related video to nature films",
+          "Long-form ads, licensing, travel/outdoor brand deals"
+        ],
+        [
+          "Latest tech / Musk ecosystem",
+          "X vs Y comparisons, launch explainers, clips from weekly breakdowns",
+          "15-45 s",
+          "Related video to weekly deep dive",
+          "Long-form ads, Shopping (gadgets), sponsorships"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Never re-upload others' clips without your own commentary or storytelling.",
+      "Disclose realistic AI; avoid AI personas on finance, legal or health topics.",
+      "Avoid distress-bait content.",
+      "Plan for Feb 1, 2027: new YPP applicants need 20M qualified Shorts views in 90 days; monthly Shorts payouts need 10M per 90 days."
+    ],
+    "blueprintLabel": "Grok / Grok Bot YouTube Shorts routine blueprint",
+    "blueprint": "# Essence YouTube Shorts Routine Blueprint\nPrepared from the verified Jun-Dec 2026 YouTube Shorts research.\n\n1. Research: Use Grok Bot to gather verified news and sources for the week's Essence topics; keep source links for on-screen citations.\n2. Angle and hook: Draft 5 hooks per topic with Grok; prefer X vs Y, surprising fact, or visual reveal; first second must be self-explanatory.\n3. Script by format: Discovery Short 11-30 s; story/process 90-180 s only with a payoff; investigations as multi-part Shorts series.\n4. Produce: Original footage or disclosed AI b-roll (Veo/Gemini Omni, Grok Imagine); burned-in captions; Shorts Audio Library or royalty-free music for 1-3 min Shorts.\n5. Edit: Trim pauses; use conversational editing when available; keep manual control.\n6. Package: Custom Shorts thumbnail (center 2:3 safe area), clear title, assign to a series.\n7. Bridge: Add a Related video link to the matching long-form video; pin sources in comments.\n8. Monetize: Shopping stickers where products are featured (PH via Shopee), brand links for sponsored Shorts, memberships for series.\n9. Localize: Enable auto dubbing / multi-language audio to reach higher-RPM markets.\n10. Measure weekly: Engaged views, Stayed to watch, average % viewed, Related-video clicks, subscribers gained, long-form views from Shorts; compare to own median.\n\nGuardrails:\n- Never re-upload others' clips without your own commentary or storytelling.\n- Disclose realistic AI; avoid AI personas on finance, legal or health topics.\n- Avoid distress-bait content.\n- Plan for Feb 1, 2027: new YPP applicants need 20M qualified Shorts views in 90 days; monthly Shorts payouts need 10M per 90 days."
+  },
+  "caveats": [
+    "Niche reach and payout scores are editorial estimates based on Returbe and AIR data, not official rankings.",
+    "Returbe samples are English-language channels; AIR data covers 274 partner channels.",
+    "Members-only Shorts series episodes were announced Oct 27 as coming in weeks; AIR reported them not confirmed as of Nov 19.",
+    "Conversational editing was a limited test as of Dec 9, 2026."
+  ],
+  "sources": [
+    {
+      "title": "Innovation for the YouTube Era: What's new for viewers and creators (Made On YouTube 2026)",
+      "site": "YouTube Official Blog",
+      "date": "2026-09-23",
+      "url": "https://blog.youtube/news-and-events/innovation-youtube-era-made-on-viewers-creators/"
+    },
+    {
+      "title": "How we're updating the YouTube Shorts experience",
+      "site": "YouTube Official Blog",
+      "date": "2026-06-25",
+      "url": "https://blog.youtube/news-and-events/youtube-shorts-experience-updates-features/"
+    },
+    {
+      "title": "What are 'Engaged' Views on YouTube?",
+      "site": "YouTube Official Blog",
+      "date": "2026-08-19",
+      "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/"
+    },
+    {
+      "title": "What are qualified watch hours and Shorts views for the YouTube Partner Program?",
+      "site": "YouTube Official Blog",
+      "date": "2026-08-12",
+      "url": "https://blog.youtube/news-and-events/youtube-monetization-qualified-watch-hours-shorts-views/"
+    },
+    {
+      "title": "New opportunities to earn and changes to the YouTube Partner Program",
+      "site": "YouTube Official Blog",
+      "date": "2026-08-10",
+      "url": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+    },
+    {
+      "title": "Changes to the YouTube Partner Program",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/12843009?hl=en"
+    },
+    {
+      "title": "YouTube Partner Program overview & eligibility",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en"
+    },
+    {
+      "title": "Overview of the expanded YouTube Partner Program",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/13429240?hl=en"
+    },
+    {
+      "title": "YouTube Shorts monetization policies",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/12504220?hl=en"
+    },
+    {
+      "title": "The evolution of web series on YouTube: Microdramas",
+      "site": "YouTube Official Blog",
+      "date": "2026-10-27",
+      "url": "https://blog.youtube/culture-and-trends/the-evolution-of-web-series-on-youtube-microdramas/"
+    },
+    {
+      "title": "Create shows from your videos",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/16590581?hl=en"
+    },
+    {
+      "title": "YouTube clarifies policies around AI slop and upsetting videos",
+      "site": "TechCrunch",
+      "date": "2026-07-20",
+      "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/"
+    },
+    {
+      "title": "Prioritizing original content on Shorts",
+      "site": "YouTube Help Community (TeamYouTube)",
+      "date": "2026-10-01",
+      "url": "https://support.google.com/youtube/thread/470890423/prioritizing-original-content-on-shorts?hl=en"
+    },
+    {
+      "title": "Improving AI labels for viewers and creators",
+      "site": "YouTube Official Blog",
+      "date": "2026-05-27",
+      "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/"
+    },
+    {
+      "title": "Reimagine: A new AI-powered Remix tool in YouTube Shorts",
+      "site": "YouTube Official Blog",
+      "date": "2026-03-18",
+      "url": "https://blog.youtube/news-and-events/reimagine-new-ai-powered-remix-tool-youtube-shorts/"
+    },
+    {
+      "title": "Veo 3.1 Ingredients to Video is now available on Shorts & YouTube Create (updated Jun 25, 2026)",
+      "site": "YouTube Help Community (TeamYouTube)",
+      "date": "2026-01-13",
+      "url": "https://support.google.com/youtube/thread/400398403/veo-3-1-%E2%80%9Cingredients-to-video%E2%80%9D-is-now-available-on-shorts-youtube-create?hl=en"
+    },
+    {
+      "title": "YouTube Puts Veo 3 Fast AI Video Inside Shorts, Free",
+      "site": "Parasocial Magazine",
+      "date": "2026-09-30",
+      "url": "https://www.parasocialmagazine.com/news/youtube-puts-veo-3-fast-ai-video-inside-shorts-free/"
+    },
+    {
+      "title": "YouTube Shorts will use AI to make avatars that look and sound like you",
+      "site": "9to5Google",
+      "date": "2026-04-08",
+      "url": "https://9to5google.com/2026/04/08/youtube-shorts-ai-avatar/"
+    },
+    {
+      "title": "YouTube Tests Chat-Based Editing Assistant in Shorts and YouTube Create",
+      "site": "NetInfluencer",
+      "date": "2026-12-14",
+      "url": "https://www.netinfluencer.com/youtube-tests-chat-based-editing-assistant-in-shorts-and-youtube-create/"
+    },
+    {
+      "title": "Making thumbnails easier on YouTube",
+      "site": "YouTube Official Blog",
+      "date": "2026-07-24",
+      "url": "https://blog.youtube/news-and-events/youtube-studio-custom-thumbnail-updates/"
+    },
+    {
+      "title": "Thumbnails help YouTubers build audiences. Now everyone can put custom 'nails on their Shorts.",
+      "site": "Tubefilter",
+      "date": "2026-11-25",
+      "url": "https://www.tubefilter.com/2026/11/25/youtube-shorts-thumbnails-all-creators/"
+    },
+    {
+      "title": "New ways to connect with your audience using image posts",
+      "site": "YouTube Help Community (TeamYouTube)",
+      "date": "2026-06-30",
+      "url": "https://support.google.com/youtube/thread/446107479/new-ways-to-connect-with-your-audience-using-image-posts?hl=en"
+    },
+    {
+      "title": "Unlocking a global audience with auto dubbing",
+      "site": "YouTube Official Blog",
+      "date": "2026-02-04",
+      "url": "https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/"
+    },
+    {
+      "title": "From the CEO: What's coming to YouTube in 2026",
+      "site": "YouTube Official Blog",
+      "date": "2026-01-21",
+      "url": "https://blog.youtube/inside-youtube/the-future-of-youtube-2026/"
+    },
+    {
+      "title": "YouTube Is Leaning Into the Micro-Drama Craze With New Features",
+      "site": "Business Insider",
+      "date": "2026-09-23",
+      "url": "https://www.businessinsider.com/youtube-is-leaning-into-the-micro-drama-craze-2026-9"
+    },
+    {
+      "title": "YouTube Shorts seasons and episodes: how to set up a series",
+      "site": "Postify",
+      "date": "2026-12-06",
+      "url": "https://postify.tech/blog/youtube-shorts-seasons-episodes"
+    },
+    {
+      "title": "YouTube Shorts series: paywall your drama with memberships",
+      "site": "KreatorFlow",
+      "date": "2026-12-08",
+      "url": "https://kreatorflow.ai/guides/youtube-shorts-series-memberships"
+    },
+    {
+      "title": "TV Co-Views in View Counts, a New YouTube Studio, and More [November 2026]",
+      "site": "AIR Media-Tech",
+      "date": "2026-12-04",
+      "url": "https://air.io/en/trending/youtube-co-view-counts-studio-insights"
+    },
+    {
+      "title": "Understand three-minute YouTube Shorts",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/15424877?hl=en"
+    },
+    {
+      "title": "Music eligibility for YouTube Shorts",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/13486873?hl=en"
+    },
+    {
+      "title": "Add a related video to your YouTube Shorts",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/14075157?hl=en"
+    },
+    {
+      "title": "Search & discovery tips - Shorts",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/11914225?co=YOUTUBE._YTVideoType%3Dshorts&hl=en"
+    },
+    {
+      "title": "Add a link to a brand's site to your Short",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/16722303?hl=en"
+    },
+    {
+      "title": "YouTube Creator Partnerships: A new era for brand and creator collaborations",
+      "site": "YouTube Official Blog",
+      "date": "2026-03-23",
+      "url": "https://blog.youtube/news-and-events/youtube-creator-partnerships-newfronts-2026/"
+    },
+    {
+      "title": "Earn earlier: expanding YouTube Shopping to creators with 500+ subscribers",
+      "site": "YouTube Official Blog",
+      "date": "2026-03-25",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-shopping-expansion-500-subscribers/"
+    },
+    {
+      "title": "YouTube Shopping affiliate program overview & eligibility",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/13376398?co=GENIE.Platform%3DDesktop&hl=en"
+    },
+    {
+      "title": "Tag products in your content",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/10191533?co=GENIE.Platform%3DDesktop&hl=en"
+    },
+    {
+      "title": "Youtube Shopping x Shopee: What It Is and How to Use It",
+      "site": "Shopee Philippines Blog",
+      "date": "2025-09-05",
+      "url": "https://shopee.ph/blog/youtube-shopping-x-shopee/"
+    },
+    {
+      "title": "YouTube Shopping officially launches in the Philippines",
+      "site": "Philstar Tech",
+      "date": "2025-04-25",
+      "url": "https://philstartech.com/news/2025/04/25/11887/youtube-shopping-officially-launches-in-the-philippines/"
+    },
+    {
+      "title": "Hyping videos eligibility, availability & policies",
+      "site": "YouTube Help",
+      "date": "current (page read 2026-12-21)",
+      "url": "https://support.google.com/youtube/answer/15509925?hl=en"
+    },
+    {
+      "title": "YouTube's top AI slop channels are disappearing",
+      "site": "The Verge",
+      "date": "2026-01-28",
+      "url": "https://www.theverge.com/news/869684/youtube-top-ai-channels-removed-kapwing"
+    },
+    {
+      "title": "What RPM Can You Expect from Shorts in 2026?",
+      "site": "AIR Media-Tech",
+      "date": "2026-11-11",
+      "url": "https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026"
+    },
+    {
+      "title": "What Is YouTube Shorts RPM in Your Niche in 2026?",
+      "site": "AIR Media-Tech",
+      "date": "2026-09-17",
+      "url": "https://air.io/en/air-data-findings/what-is-youtube-shorts-rpm-in-your-niche-in-2026"
+    },
+    {
+      "title": "How long should a YouTube Short be? Data from 49,000 Shorts",
+      "site": "Returbe",
+      "date": "2026-10-31",
+      "url": "https://returbe.com/blog/how-long-should-a-youtube-short-be"
+    },
+    {
+      "title": "What type of YouTube Shorts get the most views? Data from 85,000 Shorts",
+      "site": "Returbe",
+      "date": "2026-11-06",
+      "url": "https://returbe.com/blog/what-youtube-shorts-get-the-most-views"
+    },
+    {
+      "title": "YouTube Shorts Retention Rate (2026): What Works",
+      "site": "Shortimize",
+      "date": "2026",
+      "url": "https://www.shortimize.com/blog/youtube-shorts-retention-rate"
+    },
+    {
+      "title": "YouTube Live Control Room streams now get a cropped vertical copy by default",
+      "site": "Patterns Show Control",
+      "date": "2026-10-23",
+      "url": "https://patternsshowcontrol.co.uk/news/streaming/youtube-live-now-adds-a-vertical-copy-by-default/"
+    }
+  ],
+  "shortVersion": [
+    "Shorts are a discovery engine, not an ad-revenue engine. Shorts average 200 billion daily views, but Shorts RPM is roughly 3-14% of long-form RPM.",
+    "Since Aug 24, 2026, a public view counts from the first frame. Monetization still uses engaged views.",
+    "From Feb 1, 2027, monthly Shorts Creator Pool payouts require 10 million qualified Shorts views in the last 90 days.",
+    "Creators keep 45% of their Shorts Creator Pool allocation.",
+    "Originality is enforced on two levels: July 16, 2026 inauthentic-content clarification and Oct 1, 2026 re-upload reach reduction.",
+    "Serialized vertical stories are the breakout format. Microdramas passed 6.5 billion views in H1 2026.",
+    "Under 30 seconds won on median views in a study of about 49,000 Shorts. 31-90 seconds was weakest."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "site": {
+    "title": "High-Level Reports",
+    "summary": "Interactive deep-research reports on creator monetization across X, Facebook Reels, and YouTube Shorts. Filter by platform, search the directory, and open any report with the same Professional Light or Snowy Dark design system."
+  },
+  "platforms": [
+    { "id": "x", "label": "X", "href": "./x/content-monetization-playbook/" },
+    { "id": "facebook-reels", "label": "Facebook Reels", "href": "./facebook-reels/reels-monetization-trends-2026/" },
+    { "id": "youtube-shorts", "label": "YouTube Shorts", "href": "./youtube-shorts/shorts-monetization-trends-2026/" }
+  ],
+  "reports": [
+    {
+      "id": "x-content-monetization-playbook",
+      "platform": "x",
+      "platformLabel": "X",
+      "title": "X, Grok & Grok Bot Content Monetization Playbook",
+      "summary": "Late-2026 platform changes, Original Content Rewards payout mechanics, algorithm weights, Top 10 niches, and an Essence content workflow.",
+      "updated": "2026-12-21",
+      "headlineMetric": { "value": "$0.89", "label": "Median OCR RPM per 1K verified views" },
+      "href": "./x/content-monetization-playbook/"
+    },
+    {
+      "id": "facebook-reels-monetization-trends-2026",
+      "platform": "facebook-reels",
+      "platformLabel": "Facebook Reels",
+      "title": "Facebook Reels: Platform, Views, Monetization, Top Niches and 6-Month Trends",
+      "summary": "Invite-only Content Monetization, qualified-view rules, originality enforcement, Jun–Dec 2026 trends, Top 10 niches, and 54 verified sources.",
+      "updated": "2026-12-21",
+      "headlineMetric": { "value": "60%", "label": "Share of 2025 Facebook creator payouts that went to Reels" },
+      "href": "./facebook-reels/reels-monetization-trends-2026/"
+    },
+    {
+      "id": "youtube-shorts-monetization-trends-2026",
+      "platform": "youtube-shorts",
+      "platformLabel": "YouTube Shorts",
+      "title": "YouTube Shorts: Platform, Views, Monetization, Niches and 6-Month Trends",
+      "summary": "Engaged-view counting, Feb 2027 YPP gates, 45% creator share, RPM benchmarks, Top 10 niches, and 47 verified sources.",
+      "updated": "2026-12-21",
+      "headlineMetric": { "value": "10M / 90 days", "label": "Shorts Creator Pool gate from Feb 1, 2027" },
+      "href": "./youtube-shorts/shorts-monetization-trends-2026/"
+    }
+  ]
+}

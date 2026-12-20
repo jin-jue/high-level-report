@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("high-level-report-theme");
+        var theme = stored === "dark" ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <title>High-Level Reports</title>
+  <meta name="description" content="Interactive deep-research reports on creator monetization across X, Facebook Reels, and YouTube Shorts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./shared/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="./">
+        <span class="brand-kicker">Jin Jue</span>
+        <span class="brand-title">High-Level Reports</span>
+      </a>
+      <nav class="platform-nav" aria-label="Platform switcher">
+        <a href="./" aria-current="page">Hub</a>
+        <a href="./x/content-monetization-playbook/">X</a>
+        <a href="./facebook-reels/reels-monetization-trends-2026/">Facebook Reels</a>
+        <a href="./youtube-shorts/shorts-monetization-trends-2026/">YouTube Shorts</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to Snowy Dark theme">
+        <span id="theme-toggle-label">Professional Light</span>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hub-hero">
+      <p class="kicker">Report hub</p>
+      <h1 id="content" tabindex="-1">Creator monetization, researched in depth</h1>
+      <p class="lede" id="hub-summary">Loading the report directory…</p>
+      <div class="metrics">
+        <article class="metric"><div class="metric-value">3</div><div class="metric-label">Complete reports</div><div class="metric-detail">X, Facebook Reels, YouTube Shorts</div></article>
+        <article class="metric"><div class="metric-value">113</div><div class="metric-label">Verified source links</div><div class="metric-detail">12 + 54 + 47 from the research files</div></article>
+        <article class="metric"><div class="metric-value">Jun–Dec</div><div class="metric-label">2026 trend window</div><div class="metric-detail">Plus late-2026 X / Grok / Bot updates</div></article>
+        <article class="metric"><div class="metric-value">Essence</div><div class="metric-label">Playbooks included</div><div class="metric-detail">Niches, formats, guardrails, routines</div></article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Report directory</h2>
+          <p class="muted">Filter by platform or search titles, summaries, and headline metrics.</p>
+        </div>
+        <input class="search" id="hub-search" type="search" placeholder="Search reports" aria-label="Search reports">
+      </div>
+      <div class="filters" id="hub-filters"></div>
+      <div class="report-grid" id="report-grid"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Static GitHub Pages hub. Add a future report by creating <code>/{platform}/{slug}/</code> and listing it in <code>reports.json</code>.</p>
+  </footer>
+  <script src="./shared/theme.js" defer></script>
+  <script src="./shared/snow.js" defer></script>
+  <script src="./shared/hub.js" defer></script>
+</body>
+</html>
