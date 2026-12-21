@@ -1,0 +1,1786 @@
+{
+  "id": "facebook-reels-monetization-trends-2026",
+  "platform": "facebook-reels",
+  "platformLabel": "Facebook Reels",
+  "title": "Facebook Reels: Platform, Views, Monetization, Top Niches and 6-Month Trends (June - December 2026)",
+  "kicker": "June–December 2026 deep research",
+  "updated": "2026-12-21",
+  "summary": "Facebook pays creators through one invite-only program, Facebook Content Monetization, which replaced In-Stream Ads, Ads on Reels and Performance Bonuses on Aug 31, 2025. Reels took 60% of Facebook's nearly $3 billion creator payouts in 2025. Payouts depend on qualified views, watch time, engagement, viewer region and originality, and original content is rewarded while reposts and minor edits are deprioritized. Creator-reported Reels RPM is roughly $0.02-$0.20 per 1,000 views. June-December 2026 brought Creator Assistant, Series tests, the Creator Studio app, Meta One creator plans, a Reels-first test, Your Algorithm, and AI label enforcement on Dec 2.",
+  "overview": "Facebook pays creators through one invite-only program, Facebook Content Monetization, which replaced In-Stream Ads, Ads on Reels and the Performance Bonus Program on August 31, 2025. Facebook paid creators nearly $3 billion in 2025 (+35%), and 60% of that went to Reels. Originality is the gate: since March 13, 2026 Meta rewards original creators with reach and payouts and deprioritizes reposts, lazy reactions, compilations and minor edits. Only qualified views pay. Creator-reported Reels RPM is roughly $0.02-$0.20 per 1,000 views, with a reported median near $0.05.",
+  "takeawayLead": "The core takeaway for Essence",
+  "takeaway": "Original footage, your own narration and analysis, 1-3 minute story Reels for depth, short cuts for reach, and fan income (Stars, Subscriptions) on top of the invite-only program.",
+  "metrics": [
+    {
+      "value": "Nearly $3B",
+      "label": "Facebook creator payouts 2025",
+      "detail": "+35% YoY",
+      "sourceType": "official"
+    },
+    {
+      "value": "60%",
+      "label": "Share of 2025 payouts to Reels",
+      "detail": "Official Meta figure",
+      "sourceType": "official"
+    },
+    {
+      "value": "$0.02-$0.20",
+      "label": "Creator-reported Reels RPM",
+      "detail": "Median near $0.05 per 1,000 views",
+      "sourceType": "reported"
+    },
+    {
+      "value": "Invite-only",
+      "label": "Content Monetization access",
+      "detail": "Reels must be at least 10 seconds; watch time under 5 seconds does not qualify",
+      "sourceType": "official"
+    }
+  ],
+  "toc": [
+    {
+      "id": "overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "updates",
+      "label": "Platform Updates Timeline"
+    },
+    {
+      "id": "trends",
+      "label": "Six-Month Trends"
+    },
+    {
+      "id": "mechanics",
+      "label": "Views vs. Monetization"
+    },
+    {
+      "id": "niches",
+      "label": "Top 10 Facebook Reels Niches"
+    },
+    {
+      "id": "playbook",
+      "label": "Essence Playbook"
+    },
+    {
+      "id": "sources",
+      "label": "Verified Sources"
+    }
+  ],
+  "updates": {
+    "heading": "Latest platform and monetization changes",
+    "caption": "Filter by category or month. Dates, creator impact, and status come from the verified research file.",
+    "filterKey": "category",
+    "filters": [
+      {
+        "value": "all",
+        "label": "All"
+      },
+      {
+        "value": "AI policy",
+        "label": "AI policy"
+      },
+      {
+        "value": "AI tools",
+        "label": "AI tools"
+      },
+      {
+        "value": "Algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "value": "Creation",
+        "label": "Creation"
+      },
+      {
+        "value": "Distribution",
+        "label": "Distribution"
+      },
+      {
+        "value": "Feature",
+        "label": "Feature"
+      },
+      {
+        "value": "Format",
+        "label": "Format"
+      },
+      {
+        "value": "Monetization",
+        "label": "Monetization"
+      },
+      {
+        "value": "Originality",
+        "label": "Originality"
+      },
+      {
+        "value": "Subscription",
+        "label": "Subscription"
+      },
+      {
+        "value": "Trust / video",
+        "label": "Trust / video"
+      },
+      {
+        "value": "Workflow",
+        "label": "Workflow"
+      }
+    ],
+    "monthFilters": [
+      {
+        "value": "all",
+        "label": "All months"
+      },
+      {
+        "value": "2025-06",
+        "label": "2025-06"
+      },
+      {
+        "value": "2025-07",
+        "label": "2025-07"
+      },
+      {
+        "value": "2025-08",
+        "label": "2025-08"
+      },
+      {
+        "value": "2026-03",
+        "label": "2026-03"
+      },
+      {
+        "value": "2026-06",
+        "label": "2026-06"
+      },
+      {
+        "value": "2026-07",
+        "label": "2026-07"
+      },
+      {
+        "value": "2026-08",
+        "label": "2026-08"
+      },
+      {
+        "value": "2026-09",
+        "label": "2026-09"
+      },
+      {
+        "value": "2026-10",
+        "label": "2026-10"
+      },
+      {
+        "value": "2026-11",
+        "label": "2026-11"
+      },
+      {
+        "value": "2026-12",
+        "label": "2026-12"
+      }
+    ],
+    "items": [
+      {
+        "id": "all-new-facebook-videos-become-reels-2025-06-17",
+        "category": "Format",
+        "month": "2025-06",
+        "date": "2025-06-17",
+        "title": "All new Facebook videos become Reels",
+        "detail": "All videos posted on Facebook are shared as Reels, with no length or format restrictions; Video tab renamed Reels.",
+        "impact": "Long and short videos share one format and one Reels surface.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "crackdown-on-unoriginal-content-2025-07-14",
+        "category": "Originality",
+        "month": "2025-07",
+        "date": "2025-07-14",
+        "title": "Crackdown on unoriginal content",
+        "detail": "Repeated reuse of others' content can lose monetization for a period and reduce distribution; duplicate copies get reduced distribution.",
+        "impact": "Avoid watermarks and recycled content; make meaningful enhancements.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "in-stream-ads-ads-on-reels-and-performance-bonus-ended-2025-08-31",
+        "category": "Monetization",
+        "month": "2025-08",
+        "date": "2025-08-31",
+        "title": "In-Stream Ads, Ads on Reels and Performance Bonus ended",
+        "detail": "Last day to earn from these programs; replaced by Facebook Content Monetization.",
+        "impact": "One invite-only program now covers Reels, Stories, photos and text.",
+        "status": "Ended",
+        "statusTone": "warning"
+      },
+      {
+        "id": "rewarding-original-creators-2026-03-13",
+        "category": "Originality",
+        "month": "2026-03",
+        "date": "2026-03-13",
+        "title": "Rewarding original creators",
+        "detail": "Clearer originality rules; lazy reactions, stitched clips and minor edits are unoriginal; mostly unoriginal accounts may become non-recommendable and demonetized.",
+        "impact": "Use your own footage or add real analysis on screen.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "creator-fast-track-launched-2026-03-18",
+        "category": "Monetization",
+        "month": "2026-03",
+        "date": "2026-03-18",
+        "title": "Creator Fast Track launched",
+        "detail": "$1,000/month (100K+ followers elsewhere) or $3,000/month (1M+) for 3 months, plus immediate Content Monetization access.",
+        "impact": "Route into monetization for established creators from other platforms.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "qualified-view-and-earnings-rate-metrics-2026-03-30",
+        "category": "Monetization",
+        "month": "2026-03",
+        "date": "2026-03-30",
+        "title": "Qualified View and Earnings Rate metrics",
+        "detail": "New metrics and 12 reasons views do not qualify.",
+        "impact": "Diagnose why views do not pay.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "series-test-for-episodic-reels-2026-06-02",
+        "category": "Feature",
+        "month": "2026-06",
+        "date": "2026-06-02",
+        "title": "Series test for episodic Reels",
+        "detail": "Episodes grouped in a profile hub; viewers can save and resume a series.",
+        "impact": "Multi-part investigations and themed nature series.",
+        "status": "Test",
+        "statusTone": "warning"
+      },
+      {
+        "id": "creator-assistant-and-more-ai-translation-languages-2026-06-04",
+        "category": "AI tools",
+        "month": "2026-06",
+        "date": "2026-06-04",
+        "title": "Creator Assistant and more AI translation languages",
+        "detail": "AI assistant in the dashboard; Reels translations expanding to Arabic, Bahasa Indonesian, French, Thai, Vietnamese; 500M+ Facebook users watch AI-translated videos weekly.",
+        "impact": "Insights, brainstorming, and dubbed reach in new languages.",
+        "status": "Rolling out",
+        "statusTone": "success"
+      },
+      {
+        "id": "in-stream-ads-for-live-ended-2026-06-15",
+        "category": "Monetization",
+        "month": "2026-06",
+        "date": "2026-06-15",
+        "title": "In-stream ads for Live ended",
+        "detail": "Live creators can still earn via Content Monetization.",
+        "impact": "Live income moves to the unified program.",
+        "status": "Ended",
+        "statusTone": "warning"
+      },
+      {
+        "id": "ai-mode-search-and-ai-creation-tools-2026-06-15",
+        "category": "AI tools",
+        "month": "2026-06",
+        "date": "2026-06-15",
+        "title": "AI Mode search and AI creation tools",
+        "detail": "AI Mode answers grounded in public posts, Groups and Reels; AI collage and montage tools.",
+        "impact": "Discovery increasingly mediated by AI answers.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "creator-studio-companion-app-test-2026-06-24",
+        "category": "AI tools",
+        "month": "2026-06",
+        "date": "2026-06-24",
+        "title": "Creator Studio companion app test",
+        "detail": "Standalone AI app with daily priorities and AI comment replies.",
+        "impact": "Focused creator workspace.",
+        "status": "Test, then iOS rollout Aug 12",
+        "statusTone": "warning"
+      },
+      {
+        "id": "facebook-verified-and-full-screen-video-test-announced-2026-07-24",
+        "category": "Trust / video",
+        "month": "2026-07",
+        "date": "2026-07-24",
+        "title": "Facebook Verified and full-screen video test announced",
+        "detail": "Free badge for selfie-verified real people; plan to test opening the app into full-screen video.",
+        "impact": "Real-person trust signals; more video-first viewing.",
+        "status": "Announced",
+        "statusTone": "warning"
+      },
+      {
+        "id": "creator-studio-app-official-rollout-2026-08-12",
+        "category": "AI tools",
+        "month": "2026-08",
+        "date": "2026-08-12",
+        "title": "Creator Studio app official rollout",
+        "detail": "iOS app for creators in US and Canada with AI assistant and comment tool.",
+        "impact": "Personalized growth tips.",
+        "status": "Live (US, Canada iOS)",
+        "statusTone": "success"
+      },
+      {
+        "id": "meta-one-creator-plans-on-facebook-2026-09-15",
+        "category": "Subscription",
+        "month": "2026-09",
+        "date": "2026-09-15",
+        "title": "Meta One creator plans on Facebook",
+        "detail": "Essential $14.99, Advanced $49.99, Expert $149, Max $499 per month; links in Reels, scheduling, audience insights.",
+        "impact": "Optional paid growth tools.",
+        "status": "Gradual global rollout",
+        "statusTone": "success"
+      },
+      {
+        "id": "reels-first-test-in-india-and-indonesia-2026-10-06",
+        "category": "Distribution",
+        "month": "2026-10",
+        "date": "2026-10-06",
+        "title": "Reels-first test in India and Indonesia",
+        "detail": "Some users land directly in full-screen video; opt-out available; US considered next year.",
+        "impact": "More Reels-first sessions in video-heavy markets.",
+        "status": "Test",
+        "statusTone": "warning"
+      },
+      {
+        "id": "your-algorithm-on-facebook-2026-10-13",
+        "category": "Algorithm",
+        "month": "2026-10",
+        "date": "2026-10-13",
+        "title": "Your Algorithm on Facebook",
+        "detail": "Viewers add topics in their own words; Interested / Not interested feedback with follow-up questions.",
+        "impact": "Clear topic signals help match viewers who choose your topic.",
+        "status": "Rolling out",
+        "statusTone": "success"
+      },
+      {
+        "id": "q3-reels-time-spent-at-all-time-highs-2026-10-21",
+        "category": "Algorithm",
+        "month": "2026-10",
+        "date": "2026-10-21",
+        "title": "Q3: Reels time spent at all-time highs",
+        "detail": "Generative retrieval covers half of Reels views; ranking history doubled.",
+        "impact": "Fresh, relevant Reels can be surfaced before they gather engagement.",
+        "status": "Reported by Meta",
+        "statusTone": "success"
+      },
+      {
+        "id": "edits-on-desktop-mac-2026-11-05",
+        "category": "Creation",
+        "month": "2026-11",
+        "date": "2026-11-05",
+        "title": "Edits on desktop (Mac)",
+        "detail": "Multi-track timeline, auto captions, 4K watermark-free exports.",
+        "impact": "Desktop batch editing and clean exports.",
+        "status": "Live (Mac)",
+        "statusTone": "success"
+      },
+      {
+        "id": "creator-fast-track-college-edition-2026-11-13",
+        "category": "Monetization",
+        "month": "2026-11",
+        "date": "2026-11-13",
+        "title": "Creator Fast Track College Edition",
+        "detail": "US college creators with 1,000+ followers elsewhere get immediate Content Monetization access.",
+        "impact": "Shows Meta widening access to younger creators (US only).",
+        "status": "Live (US)",
+        "statusTone": "success"
+      },
+      {
+        "id": "content-protection-expands-ai-audio-reuse-detection-test-2026-11-17",
+        "category": "Originality",
+        "month": "2026-11",
+        "date": "2026-11-17",
+        "title": "Content protection expands, AI-audio reuse detection test",
+        "detail": "Creators can block matches or add an 'original by' label; test detects AI videos reusing original audio.",
+        "impact": "Protect original Essence footage.",
+        "status": "Rolling out",
+        "statusTone": "success"
+      },
+      {
+        "id": "creator-dashboard-on-web-2026-11-18",
+        "category": "Workflow",
+        "month": "2026-11",
+        "date": "2026-11-18",
+        "title": "Creator Dashboard on web",
+        "detail": "Reels trimming, cropping, music; bulk upload; playlists; monetization onboarding on web.",
+        "impact": "Desktop publishing workflow.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "ai-label-enforcement-2026-12-02",
+        "category": "AI policy",
+        "month": "2026-12",
+        "date": "2026-12-02",
+        "title": "AI label enforcement",
+        "detail": "Unlabeled realistic AI content, now including photorealistic images, is ineligible for recommendations; repeat offenders' Page may lose recommendations; AI-generated Page label.",
+        "impact": "Label realistic AI visuals and voices.",
+        "status": "Rolling out",
+        "statusTone": "success"
+      },
+      {
+        "id": "edits-plus-and-edits-cloud-2026-12-10",
+        "category": "Creation",
+        "month": "2026-12",
+        "date": "2026-12-10",
+        "title": "Edits Plus and Edits Cloud",
+        "detail": "$4.99/month for 200 GB and higher AI limits; free 10 GB cloud tier.",
+        "impact": "Storage and AI editing limits.",
+        "status": "Live",
+        "statusTone": "success"
+      },
+      {
+        "id": "edits-aspect-ratios-and-caption-rules-2026-12-17",
+        "category": "Creation",
+        "month": "2026-12",
+        "date": "2026-12-17",
+        "title": "Edits aspect ratios and caption rules",
+        "detail": "Multiple aspect ratios, customizable caption rules, 200+ fonts, Muse Video 2 effects.",
+        "impact": "Easier reformatting for YouTube, TikTok and feeds.",
+        "status": "Announced",
+        "statusTone": "warning"
+      }
+    ]
+  },
+  "trends": {
+    "heading": "Six-month trends, June–December 2026",
+    "caption": "Month-wave view of what changed and the Essence opportunity.",
+    "items": [
+      {
+        "period": "June 2026",
+        "trend": "AI creator tools and serialized Reels",
+        "signal": "Creator Assistant (Jun 4), Series test (Jun 2), AI translations to 5 more languages, AI Mode search (Jun 15).",
+        "opportunity": "Plan episodic Series and dubbed versions for global reach."
+      },
+      {
+        "period": "June 2026",
+        "trend": "Creator Studio companion app testing",
+        "signal": "Standalone AI companion app tested with select creators (Jun 24).",
+        "opportunity": "Use AI insights to see which formats reach non-followers."
+      },
+      {
+        "period": "July 2026",
+        "trend": "Real people and video-first direction",
+        "signal": "Facebook Verified free badge; announced full-screen video test (Jul 24).",
+        "opportunity": "Put a real face and voice on camera for trust."
+      },
+      {
+        "period": "August 2026",
+        "trend": "AI-assisted creator workflow goes live",
+        "signal": "Creator Studio app official iOS rollout (Aug 12); Q2 call: Facebook video time spent +9% YoY globally.",
+        "opportunity": "Double down on formats the assistant flags as working."
+      },
+      {
+        "period": "September 2026",
+        "trend": "Paid creator subscriptions",
+        "signal": "Meta One creator plans from $14.99 to $499 per month (Sep 15).",
+        "opportunity": "Optional links in Reels and scheduling; not needed to start."
+      },
+      {
+        "period": "October 2026",
+        "trend": "Viewer-controlled algorithms and Reels-first app",
+        "signal": "Reels-first test in India and Indonesia (Oct 6); Your Algorithm (Oct 13); Q3 Reels time spent all-time high (Oct 21).",
+        "opportunity": "Name the topic on screen early so viewers who pick that topic get matched."
+      },
+      {
+        "period": "November 2026",
+        "trend": "Desktop workflows and protection of originals",
+        "signal": "Edits on Mac (Nov 5); College Fast Track (Nov 13); content protection expands (Nov 17); Creator Dashboard web (Nov 18).",
+        "opportunity": "Batch produce on desktop and enroll in content protection."
+      },
+      {
+        "period": "December 2026",
+        "trend": "AI transparency enforcement",
+        "signal": "Unlabeled realistic AI content loses recommendations (Dec 2); Edits Plus (Dec 10); Edits aspect ratios (Dec 17).",
+        "opportunity": "Label realistic AI; favor real footage for truth and nature content."
+      }
+    ]
+  },
+  "mechanics": {
+    "heading": "Views vs. monetization",
+    "caption": "Official ranking and payout rules, clearly separated from creator-reported RPM and brand-Reel length benchmarks.",
+    "intro": "Meta's Facebook Reels AI system card (updated Dec 16, 2026) lists predictions such as how long you are likely to watch a reel, whether you will watch it to completion, whether you will skip it, whether you will like it, click it from Feed, keep watching reels afterwards, share it via Messenger or WhatsApp, hide it, report it, or ask to see less. Published input signals include total watch time from people who watched to the end, completions in Feed, skip rate, the length of the reel, whether the reel is original content, and the viewer's own history.",
+    "charts": [
+      {
+        "title": "Positive ranking signals (editorial rank order)",
+        "caption": "Meta publishes signal names, not numeric weights. Bars show research rank order only (higher = listed earlier / stronger emphasis).",
+        "sourceType": "official",
+        "bars": [
+          {
+            "label": "1. Watch time and completion",
+            "value": 7,
+            "display": "#1",
+            "meta": "Meta predicts how long viewers watch, whether they finish, and whether they skip; total watch time from completions is a listed input."
+          },
+          {
+            "label": "2. Original content",
+            "value": 6,
+            "display": "#2",
+            "meta": "'Whether the reel is original content' is a listed ranking input; original Reels get more reach and payouts."
+          },
+          {
+            "label": "3. Shares via Messenger and WhatsApp",
+            "value": 5,
+            "display": "#3",
+            "meta": "Meta predicts whether a viewer will share a reel via Messenger or WhatsApp and to how many people."
+          },
+          {
+            "label": "4. Likes and continued viewing",
+            "value": 4,
+            "display": "#4",
+            "meta": "Predictions include liking a reel and keeping watching reels after opening one."
+          },
+          {
+            "label": "5. Freshness",
+            "value": 3,
+            "display": "#5",
+            "meta": "Meta reported surfacing 25%+ more same-day Reels than in Q3 2025 (secondary citation); generative retrieval surfaces new posts early."
+          },
+          {
+            "label": "6. Length matched to idea",
+            "value": 2,
+            "display": "#6",
+            "meta": "Reel length is a ranking input; brand-Reel data shows engagement peaking at 2-3 minutes."
+          },
+          {
+            "label": "7. Topic clarity",
+            "value": 1,
+            "display": "#7",
+            "meta": "Topic match appears among signals; Your Algorithm lets viewers choose topics in words."
+          }
+        ]
+      },
+      {
+        "title": "Negative ranking and policy signals (editorial rank order)",
+        "caption": "Meta publishes these as distribution and monetization risks, not numeric weights.",
+        "sourceType": "official",
+        "bars": [
+          {
+            "label": "1. Re-uploads and duplicates",
+            "value": 8,
+            "display": "#1",
+            "meta": "Duplicate copies get reduced distribution; unoriginal content is not recommended to non-followers."
+          },
+          {
+            "label": "2. Minor edits and lazy reactions",
+            "value": 7,
+            "display": "#2",
+            "meta": "Borders, captions, speed changes, watching along or narrating on-screen action count as unoriginal."
+          },
+          {
+            "label": "3. Third-party watermarks",
+            "value": 6,
+            "display": "#3",
+            "meta": "Meta advises avoiding visible third-party watermarks and visibly recycled content."
+          },
+          {
+            "label": "4. Engagement bait",
+            "value": 5,
+            "display": "#4",
+            "meta": "Prompts like 'watch till the end' without a meaningful payoff are discouraged; engagement bait can lose monetization."
+          },
+          {
+            "label": "5. Unlabeled realistic AI",
+            "value": 4,
+            "display": "#5",
+            "meta": "Since Dec 2, 2026 unlabeled realistic AI content is ineligible for recommendations."
+          },
+          {
+            "label": "6. Skips, hides, 'see less'",
+            "value": 3,
+            "display": "#6",
+            "meta": "Meta predicts skips, hides and requests to see less; weak openings hurt."
+          },
+          {
+            "label": "7. Very short Reels",
+            "value": 2,
+            "display": "#7",
+            "meta": "Reels under 10 seconds cannot earn; Meta advises avoiding super short low-value videos."
+          },
+          {
+            "label": "8. Inauthentic engagement",
+            "value": 1,
+            "display": "#8",
+            "meta": "Content that collects or incentivizes inauthentic engagement is ineligible for payouts."
+          }
+        ]
+      },
+      {
+        "title": "Brand Reel average views by length",
+        "caption": "Socialinsider study of 5,821,848 Facebook Reels from brand Pages (1K-1M followers), 2025 data, page updated Dec 3, 2026. Caveat: brand Pages, not individual creators.",
+        "sourceType": "benchmark",
+        "bars": [
+          {
+            "label": "1-30 s",
+            "value": 500,
+            "display": "500",
+            "meta": "Engagement 0.10% · 3 comments · 7 shares"
+          },
+          {
+            "label": "30-60 s",
+            "value": 820,
+            "display": "820",
+            "meta": "Engagement 0.18% · 6 comments · 8 shares"
+          },
+          {
+            "label": "60-120 s",
+            "value": 1200,
+            "display": "1,200",
+            "meta": "Engagement 0.22% · 7 comments · 10 shares"
+          },
+          {
+            "label": "120-180 s",
+            "value": 1350,
+            "display": "1,350",
+            "meta": "Engagement 0.25% · 10 comments · 12 shares"
+          },
+          {
+            "label": "Over 180 s",
+            "value": 1570,
+            "display": "1,570",
+            "meta": "Engagement 0.22% · 12 comments · 11 shares"
+          }
+        ]
+      },
+      {
+        "title": "Creator-reported RPM ranges (not official)",
+        "caption": "Meta does not publish RPM. Midpoints of reported ranges are plotted only for visual comparison.",
+        "sourceType": "reported",
+        "bars": [
+          {
+            "label": "Typical creator-reported range",
+            "value": 0.11,
+            "display": "$0.02-$0.20",
+            "meta": "Median nearer $0.05 · ClipRadar (checked Sep 3, 2026)"
+          },
+          {
+            "label": "US-heavy, high-value niches",
+            "value": 0.5,
+            "display": "$0.50+",
+            "meta": "ClipRadar reports"
+          },
+          {
+            "label": "Outlier claims, best conditions",
+            "value": 3.0,
+            "display": "$1-$5",
+            "meta": "Quotewhirl (Aug 25, 2026)"
+          },
+          {
+            "label": "Finance niche estimate",
+            "value": 1.15,
+            "display": "$0.30-$2.00+",
+            "meta": "Quotewhirl, unverified"
+          },
+          {
+            "label": "Tech niche estimate",
+            "value": 0.5,
+            "display": "$0.20-$0.80",
+            "meta": "Quotewhirl, unverified"
+          },
+          {
+            "label": "Entertainment estimate",
+            "value": 0.06,
+            "display": "$0.02-$0.10",
+            "meta": "Quotewhirl, unverified"
+          },
+          {
+            "label": "Comedy/memes estimate",
+            "value": 0.05,
+            "display": "$0.02-$0.08",
+            "meta": "Quotewhirl, unverified"
+          }
+        ]
+      }
+    ],
+    "callouts": [
+      {
+        "lead": "Qualified views, not raw views",
+        "tone": "warning",
+        "body": "Views under 5 seconds, repeat views in one session, Reels shorter than 10 seconds, and policy-violating content do not qualify. Watch time, engagement, viewer region, and quality/originality also shape payouts. A Reel can get millions of views from low-ad-demand regions or from viewers who swipe away in under 5 seconds, and still earn little. One creator-reported estimate puts Southeast Asia advertiser CPM at about 10% of the US level [Reported, unverified estimate]. Meta itself only says payout can vary depending on the region."
+      },
+      {
+        "lead": "Philippines access",
+        "tone": "info",
+        "body": "The Philippines is on the eligible country list and Tagalog is a supported language, but access is still by invitation. A PH guide notes Meta has not published a follower or watch-time number that guarantees an invite, and says Stars (500 followers for 30 days) and Subscriptions are available in the Philippines. Some 2026 articles still quote 10,000 followers and 600,000 minutes viewed in 60 days. Those were the old In-Stream Ads requirements. Meta's current pages only say invite-only."
+      },
+      {
+        "lead": "Originality enforcement",
+        "tone": "warning",
+        "body": "Content filmed or produced by the creator or Page owner is original. Reels that use third-party clips are original only when the focus is the creator's on-screen presence presenting fresh information, analysis, or substantial improvements. Duplicates and minor edits are unoriginal. Mostly unoriginal accounts may see content deprioritized, become non-recommendable and be demonetized. Views and time spent watching original Reels on Facebook approximately doubled in H2 2025 vs H2 2024. In 2025 Meta removed more than 20 million accounts impersonating large creators. A limited originality violation is usually a 90-day demonetization, extendable by further violations."
+      }
+    ],
+    "propertiesTitle": "Facebook Content Monetization rules",
+    "properties": [
+      {
+        "label": "Old programs",
+        "value": "In-stream Ads, Ads on Reels, and the Performance Bonus Program ended on August 31, 2025."
+      },
+      {
+        "label": "What it pays for",
+        "value": "Eligible public Reels (short and long), photos, Stories and text posts, based on content performance"
+      },
+      {
+        "label": "Access",
+        "value": "Invite-only. Invitations come through the Facebook app, email, Meta Business Suite or Creator Dashboard. Creators without an invite can send an interest form (not an application, no guarantee)."
+      },
+      {
+        "label": "Minimum length",
+        "value": "Reels must be at least 10 seconds; Stories at least 5 seconds"
+      },
+      {
+        "label": "View quality",
+        "value": "Watch time under 5 seconds does not qualify"
+      },
+      {
+        "label": "Earnings basis",
+        "value": "Qualified views and watch time of eligible public content, as determined by Meta"
+      },
+      {
+        "label": "Payout factors (Mar 30, 2026)",
+        "value": "Watch time, engagement, global reach/region, content quality and originality; avoid engagement bait"
+      },
+      {
+        "label": "Dashboard metrics",
+        "value": "Qualified View, Earnings Rate (approximate earnings per 1,000 qualified views), and 12 reasons a view does not qualify"
+      },
+      {
+        "label": "Countries / languages",
+        "value": "Philippines eligible; English and Tagalog supported"
+      },
+      {
+        "label": "Live ads",
+        "value": "In-stream ads for Live ending June 15, 2026. Live creators can still earn through Content Monetization."
+      },
+      {
+        "label": "Stars",
+        "value": "500 followers for at least 30 consecutive days; 1 Star = $0.01 to the creator"
+      },
+      {
+        "label": "Subscriptions (Pages)",
+        "value": "10,000 followers or 250+ return viewers, plus 50,000 post engagements or 180,000 watch minutes in the last 60 days; available in the Philippines"
+      },
+      {
+        "label": "Broadcast channels",
+        "value": "Eligible Pages with more than 10,000 followers"
+      },
+      {
+        "label": "Creator Fast Track",
+        "value": "Launched March 18, 2026; $1,000/month (100,000+ followers elsewhere) or $3,000/month (1M+) for three months, plus immediate Content Monetization access. A third-party Dec 2026 check says the help center now lists entry at 20,000 followers and 30,000 video views in 60 days elsewhere."
+      }
+    ],
+    "tables": [
+      {
+        "caption": "What drives payouts",
+        "sourceType": "official",
+        "columns": [
+          "Lever",
+          "Effect",
+          "Evidence"
+        ],
+        "rows": [
+          [
+            "Qualified views",
+            "Only views that meet rules count",
+            "Official"
+          ],
+          [
+            "Watch time",
+            "More watch time may earn more",
+            "Official"
+          ],
+          [
+            "Engagement",
+            "Reactions, comments, shares boost distribution",
+            "Official"
+          ],
+          [
+            "Viewer region",
+            "Payout varies by region",
+            "Official"
+          ],
+          [
+            "Originality and quality",
+            "More recommendation and earnings",
+            "Official"
+          ],
+          [
+            "Length",
+            "Reels under 10 s earn nothing; under 5 s watched earns nothing",
+            "Official"
+          ],
+          [
+            "Policy fit",
+            "Restricted topics can face reduced monetization",
+            "Reported, citing Meta policies"
+          ]
+        ]
+      },
+      {
+        "caption": "Length benchmarks — Socialinsider brand Pages, 2025 data",
+        "sourceType": "benchmark",
+        "columns": [
+          "Length",
+          "Engagement rate",
+          "Avg comments",
+          "Avg shares",
+          "Avg views"
+        ],
+        "rows": [
+          [
+            "1-30 s",
+            "0.10%",
+            "3",
+            "7",
+            "500"
+          ],
+          [
+            "30-60 s",
+            "0.18%",
+            "6",
+            "8",
+            "820"
+          ],
+          [
+            "60-120 s",
+            "0.22%",
+            "7",
+            "10",
+            "1,200"
+          ],
+          [
+            "120-180 s",
+            "0.25%",
+            "10",
+            "12",
+            "1,350"
+          ],
+          [
+            "Over 180 s",
+            "0.22%",
+            "12",
+            "11",
+            "1,570"
+          ]
+        ]
+      },
+      {
+        "caption": "Format benchmarks",
+        "sourceType": "benchmark",
+        "columns": [
+          "Format",
+          "Reach",
+          "Retention",
+          "Monetization",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Under 10 s",
+            "Low-value short clips discouraged by Meta",
+            "Easy to finish but little value",
+            "Not eligible (Reels must be at least 10 s)",
+            "Avoid for monetization"
+          ],
+          [
+            "10-30 s",
+            "Brand Reels avg 500 views",
+            "High completion possible",
+            "Pays if watched 5+ s; lower watch time",
+            "Nature loops, quick reveals"
+          ],
+          [
+            "30-60 s",
+            "Brand Reels avg 820 views",
+            "Moderate",
+            "Moderate watch time",
+            "Tech news explainers"
+          ],
+          [
+            "60-120 s",
+            "Brand Reels avg 1,200 views",
+            "Engagement 0.22%",
+            "Higher watch time",
+            "Explainers with analysis"
+          ],
+          [
+            "120-180 s",
+            "Brand Reels avg 1,350 views; highest shares (12)",
+            "Peak engagement 0.25%",
+            "Best balance of watch time and engagement",
+            "Evidence-led stories"
+          ],
+          [
+            "Over 180 s",
+            "Brand Reels avg 1,570 views; most comments (12)",
+            "Engagement 0.22%",
+            "High watch time if retained",
+            "Investigations, journeys"
+          ],
+          [
+            "Series episode",
+            "Hub lets viewers find all episodes",
+            "Repeat viewing across episodes",
+            "Monetization of Series under consideration (Meta, June 2026)",
+            "Multi-part investigations"
+          ],
+          [
+            "Facebook Live",
+            "Lives over 50 min win views",
+            "Engagement peaks at 40-50 min (0.25%)",
+            "Via Content Monetization and Stars",
+            "Q&A, follow-ups"
+          ]
+        ]
+      },
+      {
+        "caption": "RPM benchmarks, clearly separated",
+        "sourceType": "reported",
+        "columns": [
+          "Figure",
+          "Value",
+          "Type"
+        ],
+        "rows": [
+          [
+            "Official RPM",
+            "Not published by Meta",
+            "Official"
+          ],
+          [
+            "Typical creator-reported range",
+            "$0.02-$0.20 per 1,000 views; median nearer $0.05",
+            "Reported · ClipRadar"
+          ],
+          [
+            "US-heavy, high-value niches",
+            "$0.50+ reports",
+            "Reported · ClipRadar"
+          ],
+          [
+            "Outliers",
+            "$1-$5 per 1,000 views claimed for best conditions",
+            "Reported · Quotewhirl"
+          ],
+          [
+            "Niche estimates",
+            "Finance $0.30-$2.00+; tech $0.20-$0.80; entertainment $0.02-$0.10; comedy/memes $0.02-$0.08",
+            "Reported · Quotewhirl, unverified"
+          ],
+          [
+            "Creator anecdote",
+            "Last year, 1 million views made you about $100; since March 2026 about $20-40",
+            "Reported · Reddit, one creator"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Virev studied 4,870,299 Facebook Reels posted May 1 - Oct 31, 2026. Median Reel: 416 views; 11.1% passed 10,000 views. Creator Pages with 10K-100K followers: typical Reel 2,600 views vs 1,700 for other Pages. Among 1K-10K follower Pages, Politician Pages had the highest typical Reel views (2,000).",
+      "Example math from reported ranges: 1,000,000 views x $0.02-$0.20 per 1,000 = about $20-$200. This is arithmetic on reported ranges, not a Meta promise.",
+      "Since June 2025 all new Facebook videos are shared as Reels, with no length or format restrictions.",
+      "Meta said in January 2026 it surfaces 25%+ more same-day Reels than in Q3 2025 (as cited by Evolved Lotus)."
+    ]
+  },
+  "niches": {
+    "heading": "Top 10 Facebook Reels niches",
+    "caption": "Meta publishes no niche ranking and no RPM by niche. Scores are 1-100 editorial estimates. Filters use those scores and Essence-fit labels from the research file.",
+    "caveat": "Niche reach and payout scores are editorial estimates, not official rankings. RPM figures are creator-reported; Meta does not publish RPM.",
+    "axes": {
+      "x": [
+        "Focused Reach",
+        "Massive Viral Reach"
+      ],
+      "y": [
+        "Lower Direct Payout",
+        "Highest Monetization"
+      ]
+    },
+    "quadrants": [
+      "High Payout / Focused",
+      "Sweet Spot (Scale + Payout)",
+      "Funnel-Dependent",
+      "Viral Reach / Lower RPM"
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "id": "nature-wildlife-and-beauty-of-the-world",
+        "name": "Nature, Wildlife and Beauty of the World",
+        "categories": [
+          "high_reach",
+          "essence_fit"
+        ],
+        "reachScore": 90,
+        "payoutScore": 45,
+        "reachLabel": "Very High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Broad, global, all ages; calming visual viewers",
+        "bestFeatures": "15-60 s visual Reels, Series by place or season, Stories, AI translations for global reach, Stars",
+        "monetizationMix": "No niche RPM published; overall reported Reels range $0.02-$0.20 per 1,000 views",
+        "riskSummary": "Re-uploaded wildlife clips; Staged scenes presented as real; Unlicensed footage",
+        "hooksAndCadence": "Reveal the hidden animal or landscape in frame 1; Before/after of a place; One surprising nature fact with your own footage",
+        "wins": [
+          "Reveal the hidden animal or landscape in frame 1",
+          "Before/after of a place",
+          "One surprising nature fact with your own footage",
+          "15-60 s visual Reels",
+          "Series by place or season",
+          "Stories",
+          "AI translations for global reach",
+          "Stars"
+        ],
+        "risks": [
+          "Re-uploaded wildlife clips",
+          "Staged scenes presented as real",
+          "Unlicensed footage"
+        ],
+        "essenceAngle": "Core Essence pillar",
+        "audience": "Broad, global, all ages; calming visual viewers",
+        "rpmRange": "No niche RPM published; overall reported Reels range $0.02-$0.20 per 1,000 views"
+      },
+      {
+        "rank": 2,
+        "id": "news-politics-info-war-and-accountability",
+        "name": "News, Politics, Info-war and Accountability",
+        "categories": [
+          "high_reach",
+          "essence_fit"
+        ],
+        "reachScore": 75,
+        "payoutScore": 50,
+        "reachLabel": "High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Engaged adults; Politician Pages had highest typical Reel views (2,000) among 1K-10K follower Pages",
+        "bestFeatures": "Evidence Reels with on-screen sources, Series for investigations, Live Q&A, Broadcast Channels, Groups",
+        "monetizationMix": "Not published; political creators reported strong payouts in early 2026 (one screenshot $268,000 for January 2026)",
+        "riskSummary": "Debated social issues may face reduced monetization; Misinformation; Defamation if unverified",
+        "hooksAndCadence": "'Here is the document' reveal; Timeline in 60 seconds; Claim vs evidence",
+        "wins": [
+          "'Here is the document' reveal",
+          "Timeline in 60 seconds",
+          "Claim vs evidence",
+          "Evidence Reels with on-screen sources",
+          "Series for investigations",
+          "Live Q&A",
+          "Broadcast Channels",
+          "Groups"
+        ],
+        "risks": [
+          "Debated social issues may face reduced monetization",
+          "Misinformation",
+          "Defamation if unverified"
+        ],
+        "essenceAngle": "Core Essence pillar",
+        "audience": "Engaged adults; Politician Pages had highest typical Reel views (2,000) among 1K-10K follower Pages",
+        "rpmRange": "Not published; political creators reported strong payouts in early 2026 (one screenshot $268,000 for January 2026)"
+      },
+      {
+        "rank": 3,
+        "id": "tech-ai-and-musk-ecosystem-news",
+        "name": "Tech, AI and Musk-ecosystem News",
+        "categories": [
+          "high_payout",
+          "essence_fit"
+        ],
+        "reachScore": 60,
+        "payoutScore": 70,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Medium-High",
+        "premiumDensity": "Tech-interested adults, global",
+        "bestFeatures": "Same-day Reels, Series explainers, Links in Reels (Meta One Advanced), Crosspost to Instagram",
+        "monetizationMix": "Reported tech/software estimate $0.20-$0.80 per 1,000 (unverified)",
+        "riskSummary": "Reacting to launch footage without adding analysis; Inaccurate claims",
+        "hooksAndCadence": "What changed today; X vs Y comparison; Demo with your own screen recording",
+        "wins": [
+          "What changed today",
+          "X vs Y comparison",
+          "Demo with your own screen recording",
+          "Same-day Reels",
+          "Series explainers",
+          "Links in Reels (Meta One Advanced)",
+          "Crosspost to Instagram"
+        ],
+        "risks": [
+          "Reacting to launch footage without adding analysis",
+          "Inaccurate claims"
+        ],
+        "essenceAngle": "Core Essence pillar",
+        "audience": "Tech-interested adults, global",
+        "rpmRange": "Reported tech/software estimate $0.20-$0.80 per 1,000 (unverified)"
+      },
+      {
+        "rank": 4,
+        "id": "food-and-home-cooking",
+        "name": "Food and Home Cooking",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 85,
+        "payoutScore": 50,
+        "reachLabel": "High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Adults 30+, families",
+        "bestFeatures": "Recipe Reels, Photo posts with recipe text, Groups, Affiliate links",
+        "monetizationMix": "Reported estimate $0.08-$0.30 per 1,000 (unverified)",
+        "riskSummary": "Borrowed clips with captions only; Health claims",
+        "hooksAndCadence": "Final dish first; Budget dinner for a family; One-pan process",
+        "wins": [
+          "Final dish first",
+          "Budget dinner for a family",
+          "One-pan process",
+          "Recipe Reels",
+          "Photo posts with recipe text",
+          "Groups",
+          "Affiliate links"
+        ],
+        "risks": [
+          "Borrowed clips with captions only",
+          "Health claims"
+        ],
+        "essenceAngle": "People and culture stories",
+        "audience": "Adults 30+, families",
+        "rpmRange": "Reported estimate $0.08-$0.30 per 1,000 (unverified)"
+      },
+      {
+        "rank": 5,
+        "id": "pets-and-animals",
+        "name": "Pets and Animals",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 88,
+        "payoutScore": 45,
+        "reachLabel": "High",
+        "payoutLabel": "Low-Medium",
+        "premiumDensity": "Broad, family audience",
+        "bestFeatures": "Short Reels, Groups, Stars",
+        "monetizationMix": "Not published",
+        "riskSummary": "Staged scenes; Reposted clips",
+        "hooksAndCadence": "Animal reaction; Training fix in 30 s",
+        "wins": [
+          "Animal reaction",
+          "Training fix in 30 s",
+          "Short Reels",
+          "Groups",
+          "Stars"
+        ],
+        "risks": [
+          "Staged scenes",
+          "Reposted clips"
+        ],
+        "essenceAngle": "Beauty of people and animals",
+        "audience": "Broad, family audience",
+        "rpmRange": "Not published"
+      },
+      {
+        "rank": 6,
+        "id": "travel-places-and-culture",
+        "name": "Travel, Places and Culture",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 75,
+        "payoutScore": 50,
+        "reachLabel": "High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Adults, retirees, planners",
+        "bestFeatures": "Scenic Reels, Series, Subscriptions, AI translations",
+        "monetizationMix": "Not published",
+        "riskSummary": "Licensed footage without transformation",
+        "hooksAndCadence": "Hidden place reveal; Cost of a trip; Local tradition explained",
+        "wins": [
+          "Hidden place reveal",
+          "Cost of a trip",
+          "Local tradition explained",
+          "Scenic Reels",
+          "Series",
+          "Subscriptions",
+          "AI translations"
+        ],
+        "risks": [
+          "Licensed footage without transformation"
+        ],
+        "essenceAngle": "Beauty of the world",
+        "audience": "Adults, retirees, planners",
+        "rpmRange": "Not published"
+      },
+      {
+        "rank": 7,
+        "id": "diy-crafts-and-restoration",
+        "name": "DIY, Crafts and Restoration",
+        "categories": [],
+        "reachScore": 70,
+        "payoutScore": 55,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Medium",
+        "premiumDensity": "Homeowners, hobbyists",
+        "bestFeatures": "Before/after Reels, Longer process Reels, Groups",
+        "monetizationMix": "Not published",
+        "riskSummary": "Sped-up borrowed clips are low-value edits",
+        "hooksAndCadence": "Before/after reveal; Satisfying restoration step",
+        "wins": [
+          "Before/after reveal",
+          "Satisfying restoration step",
+          "Before/after Reels",
+          "Longer process Reels",
+          "Groups"
+        ],
+        "risks": [
+          "Sped-up borrowed clips are low-value edits"
+        ],
+        "essenceAngle": "Craft and beauty",
+        "audience": "Homeowners, hobbyists",
+        "rpmRange": "Not published"
+      },
+      {
+        "rank": 8,
+        "id": "health-wellness-and-fitness",
+        "name": "Health, Wellness and Fitness",
+        "categories": [
+          "high_payout"
+        ],
+        "reachScore": 65,
+        "payoutScore": 70,
+        "reachLabel": "Medium-High",
+        "payoutLabel": "Medium-High",
+        "premiumDensity": "Adults 30+",
+        "bestFeatures": "Explainers, Live Q&A, Subscriptions",
+        "monetizationMix": "Reported estimate $0.20-$1.00 per 1,000 (unverified)",
+        "riskSummary": "Misleading medical information is ineligible for monetization",
+        "hooksAndCadence": "Myth vs fact; Simple daily habit",
+        "wins": [
+          "Myth vs fact",
+          "Simple daily habit",
+          "Explainers",
+          "Live Q&A",
+          "Subscriptions"
+        ],
+        "risks": [
+          "Misleading medical information is ineligible for monetization"
+        ],
+        "essenceAngle": "Low to medium",
+        "audience": "Adults 30+",
+        "rpmRange": "Reported estimate $0.20-$1.00 per 1,000 (unverified)"
+      },
+      {
+        "rank": 9,
+        "id": "money-business-and-personal-finance",
+        "name": "Money, Business and Personal Finance",
+        "categories": [
+          "high_payout"
+        ],
+        "reachScore": 55,
+        "payoutScore": 80,
+        "reachLabel": "Medium",
+        "payoutLabel": "High",
+        "premiumDensity": "Adults 40+, retirement planners",
+        "bestFeatures": "Longer explainers, Live, Subscriptions, Broadcast Channels",
+        "monetizationMix": "Reported estimate $0.30-$2.00+ per 1,000 (unverified)",
+        "riskSummary": "Promised results; Scam association",
+        "hooksAndCadence": "Where your money goes; Cost breakdown",
+        "wins": [
+          "Where your money goes",
+          "Cost breakdown",
+          "Longer explainers",
+          "Live",
+          "Subscriptions",
+          "Broadcast Channels"
+        ],
+        "risks": [
+          "Promised results",
+          "Scam association"
+        ],
+        "essenceAngle": "Low unless tied to corruption or economy stories",
+        "audience": "Adults 40+, retirement planners",
+        "rpmRange": "Reported estimate $0.30-$2.00+ per 1,000 (unverified)"
+      },
+      {
+        "rank": 10,
+        "id": "comedy-wholesome-and-entertainment",
+        "name": "Comedy, Wholesome and Entertainment",
+        "categories": [
+          "high_reach"
+        ],
+        "reachScore": 85,
+        "payoutScore": 30,
+        "reachLabel": "High",
+        "payoutLabel": "Low",
+        "premiumDensity": "Broad, younger and family",
+        "bestFeatures": "Short Reels, Stars, Trending formats",
+        "monetizationMix": "Reported estimate $0.02-$0.08 per 1,000 for comedy/memes (unverified)",
+        "riskSummary": "Low RPM; Unoriginal meme reposts",
+        "hooksAndCadence": "Relatable moment; Kindness story",
+        "wins": [
+          "Relatable moment",
+          "Kindness story",
+          "Short Reels",
+          "Stars",
+          "Trending formats"
+        ],
+        "risks": [
+          "Low RPM",
+          "Unoriginal meme reposts"
+        ],
+        "essenceAngle": "Light, people-focused",
+        "audience": "Broad, younger and family",
+        "rpmRange": "Reported estimate $0.02-$0.08 per 1,000 for comedy/memes (unverified)"
+      }
+    ]
+  },
+  "playbook": {
+    "heading": "Essence playbook: Grok / Grok Bot + Facebook Reels",
+    "caption": "Twelve verified operating steps, pillar mapping, and guardrails.",
+    "workflow": [
+      {
+        "id": "research",
+        "label": "1. Research",
+        "detail": "Grok Bot gathers verified news and primary sources"
+      },
+      {
+        "id": "produce",
+        "label": "2. Produce",
+        "detail": "Original footage, narration, and analysis"
+      },
+      {
+        "id": "package",
+        "label": "3. Package & test",
+        "detail": "On-screen title, Trial Reels, AI labels"
+      },
+      {
+        "id": "earn",
+        "label": "4. Monetize & protect",
+        "detail": "Interest form, Stars, Subscriptions, content protection"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1 — Research",
+        "detail": "Use Grok Bot to gather verified news and primary sources for the week's Essence topics; keep links for on-screen citations."
+      },
+      {
+        "title": "Step 2 — Angle and hook",
+        "detail": "Ask Grok for 5 hooks per topic; pick the one that adds analysis or a reveal in the opening seconds."
+      },
+      {
+        "title": "Step 3 — Script by format",
+        "detail": "Nature 15-45 s; tech/Musk news 30-90 s; truth/info-war 1-3 min or multi-part Series."
+      },
+      {
+        "title": "Step 4 — Produce original material",
+        "detail": "Film your own footage or capture your own screen recordings; if using third-party clips, appear on screen and add real analysis."
+      },
+      {
+        "title": "Step 5 — Edit",
+        "detail": "Edit in Edits (mobile or Mac desktop); add captions; export without watermarks; make platform-specific cuts with aspect ratio options."
+      },
+      {
+        "title": "Step 6 — Package",
+        "detail": "On-screen title naming the topic; relevant caption, no more than five hashtags; keep Reels at least 10 seconds."
+      },
+      {
+        "title": "Step 7 — Test",
+        "detail": "Use Trial Reels or A/B testing (up to four versions in Pro Mode, per Facebook for Creators via WaveEngine) to compare hooks and lengths."
+      },
+      {
+        "title": "Step 8 — Distribute",
+        "detail": "Crosspost your own Reel to Instagram; share to Stories and relevant Groups; use Broadcast Channels once eligible."
+      },
+      {
+        "title": "Step 9 — Label AI",
+        "detail": "Add the AI label to any realistic AI-generated visual, voice or image."
+      },
+      {
+        "title": "Step 10 — Monetize",
+        "detail": "Send the Content Monetization interest form; enable Stars at 500 followers; apply for Subscriptions at 10K followers."
+      },
+      {
+        "title": "Step 11 — Measure weekly",
+        "detail": "Track Qualified Views, Earnings Rate, non-qualified view reasons, watch time, shares and non-follower reach."
+      },
+      {
+        "title": "Step 12 — Protect",
+        "detail": "Enroll in content protection and keep raw files as proof of originality."
+      }
+    ],
+    "pillars": {
+      "columns": [
+        "Pillar",
+        "Reels format",
+        "Length",
+        "Features",
+        "Revenue"
+      ],
+      "rows": [
+        [
+          "Truth / info-war / exposing corruption",
+          "Evidence-led Reels with sources on screen; multi-part Series",
+          "60-180 s per part",
+          "Series, Live follow-ups, Broadcast Channels",
+          "Content Monetization, Subscriptions, Stars"
+        ],
+        [
+          "Beauty of nature, world and people",
+          "Original scenic footage, ambient sound, short loops and longer journeys",
+          "15-60 s loops; 2-3 min journeys",
+          "Series by place or season, Stories, AI translations",
+          "Content Monetization, Stars, licensing"
+        ],
+        [
+          "Latest tech / Musk ecosystem",
+          "Same-day explainers with your analysis on screen, comparisons, demos",
+          "30-90 s",
+          "Timely posting, crosspost to Instagram, links in Reels",
+          "Content Monetization, brand deals"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Never re-upload others' clips with only captions, borders, speed changes or watermarks.",
+      "Avoid engagement bait without a real payoff.",
+      "Label realistic AI content.",
+      "Keep Reels at least 10 seconds.",
+      "Verify claims before publishing accountability content."
+    ],
+    "blueprintLabel": "Grok / Grok Bot Facebook Reels routine blueprint",
+    "blueprint": "# Essence Facebook Reels Routine Blueprint\nPrepared from the verified Jun-Dec 2026 Facebook Reels research.\n\n1. Research: Use Grok Bot to gather verified news and primary sources for the week's Essence topics; keep links for on-screen citations.\n2. Angle and hook: Ask Grok for 5 hooks per topic; pick the one that adds analysis or a reveal in the opening seconds.\n3. Script by format: Nature 15-45 s; tech/Musk news 30-90 s; truth/info-war 1-3 min or multi-part Series.\n4. Produce original material: Film your own footage or capture your own screen recordings; if using third-party clips, appear on screen and add real analysis.\n5. Edit: Edit in Edits (mobile or Mac desktop); add captions; export without watermarks; make platform-specific cuts with aspect ratio options.\n6. Package: On-screen title naming the topic; relevant caption, no more than five hashtags; keep Reels at least 10 seconds.\n7. Test: Use Trial Reels or A/B testing (up to four versions in Pro Mode, per Facebook for Creators via WaveEngine) to compare hooks and lengths.\n8. Distribute: Crosspost your own Reel to Instagram; share to Stories and relevant Groups; use Broadcast Channels once eligible.\n9. Label AI: Add the AI label to any realistic AI-generated visual, voice or image.\n10. Monetize: Send the Content Monetization interest form; enable Stars at 500 followers; apply for Subscriptions at 10K followers.\n11. Measure weekly: Track Qualified Views, Earnings Rate, non-qualified view reasons, watch time, shares and non-follower reach.\n12. Protect: Enroll in content protection and keep raw files as proof of originality.\n\nGuardrails:\n- Never re-upload others' clips with only captions, borders, speed changes or watermarks.\n- Avoid engagement bait without a real payoff.\n- Label realistic AI content.\n- Keep Reels at least 10 seconds.\n- Verify claims before publishing accountability content."
+  },
+  "caveats": [
+    "Niche reach and payout scores are editorial estimates, not official rankings.",
+    "RPM figures are creator-reported; Meta does not publish RPM.",
+    "Some Meta Help Center pages timed out for direct fetching; their content was confirmed via secondary sources quoting them.",
+    "Feature availability varies by country and account."
+  ],
+  "sources": [
+    {
+      "title": "About Facebook Content Monetization for creators",
+      "site": "Meta Business Help Center",
+      "date": "Accessed 2026-12-21",
+      "url": "https://www.facebook.com/business/help/1049081556813520"
+    },
+    {
+      "title": "Facebook Content Monetization: Country and language availability",
+      "site": "Meta Business Help Center",
+      "date": "Accessed 2026-12-21",
+      "url": "https://www.facebook.com/business/help/267128784014981"
+    },
+    {
+      "title": "New tips to help you earn on Facebook Content Monetization",
+      "site": "Facebook for Creators",
+      "date": "2026-03-30",
+      "url": "https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization/"
+    },
+    {
+      "title": "Rewarding Original Creators on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-03-13",
+      "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/"
+    },
+    {
+      "title": "Combating Unoriginal Content to Protect and Elevate Creators",
+      "site": "Facebook for Creators",
+      "date": "2025-07-14",
+      "url": "https://creators.facebook.com/blog/combating-unoriginal-content/"
+    },
+    {
+      "title": "Understanding limited originality of content on Facebook violations",
+      "site": "Meta Business Help Center",
+      "date": "Accessed via secondary source 2026-11-03",
+      "url": "https://www.facebook.com/business/help/3382366608650437"
+    },
+    {
+      "title": "Limited Originality on Facebook in 2026",
+      "site": "Publisher in a Box",
+      "date": "2026-11-04",
+      "url": "https://publisherinabox.com/facebook-limited-originality-violation-fix-2026"
+    },
+    {
+      "title": "Creator Fast Track: A New Way to Quickly Grow Your Audience and Earn Money on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-03-18 (updated 2026-11-13)",
+      "url": "https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/"
+    },
+    {
+      "title": "Facebook is paying college creators to post Reels",
+      "site": "Tubefilter",
+      "date": "2026-11-23",
+      "url": "https://www.tubefilter.com/2026/11/23/facebook-paying-college-creators-to-post-reels/"
+    },
+    {
+      "title": "Making it Easier to Create Videos on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2025-06-17",
+      "url": "https://about.fb.com/news/2025/06/making-it-easier-create-videos-facebook/"
+    },
+    {
+      "title": "Meta tests 'Series' for episodic Reels on Instagram and Facebook",
+      "site": "TechCrunch",
+      "date": "2026-06-02",
+      "url": "https://techcrunch.com/2026/06/02/meta-tests-series-for-episodic-reels-on-instagram-and-facebook/"
+    },
+    {
+      "title": "Introducing Creator Assistant, Plus More Languages For AI Translations on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-06-04",
+      "url": "https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/"
+    },
+    {
+      "title": "Meta Brings AI Creator Assistant To Facebook And 5 New Languages To Reels Dubbing",
+      "site": "ETV Bharat",
+      "date": "2026-06-05",
+      "url": "https://www.etvbharat.com/en/technology/meta-brings-ai-creator-assistant-to-facebook-and-5-new-languages-to-reels-dubbing-enn26060507227"
+    },
+    {
+      "title": "Expanding Translations to More Languages to Help You Reach Bigger Audiences on Reels",
+      "site": "Instagram for Creators",
+      "date": "Updated January 16 (year not shown)",
+      "url": "https://creators.instagram.com/blog/meta-ai-translations"
+    },
+    {
+      "title": "New AI Tools to Help You Make Things Happen on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-06-15",
+      "url": "https://about.fb.com/news/2026/06/new-ai-tools-to-help-you-make-things-happen-on-facebook/"
+    },
+    {
+      "title": "Facebook rolls out an AI companion app for creators",
+      "site": "TechCrunch",
+      "date": "2026-06-24",
+      "url": "https://techcrunch.com/2026/06/24/facebook-rolls-out-an-ai-companion-app-for-creators/"
+    },
+    {
+      "title": "Connecting Real People on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-07-24",
+      "url": "https://about.fb.com/news/2026/07/connecting-real-people-on-facebook/"
+    },
+    {
+      "title": "Meta Q2 2026 Earnings Call Transcript",
+      "site": "The Motley Fool",
+      "date": "2026-08-07",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/07/meta-meta-q2-2026-earnings-call-transcript/"
+    },
+    {
+      "title": "Facebook officially rolls out its stand-alone Creator Studio app with AI tools for creators",
+      "site": "TechCrunch",
+      "date": "2026-08-12",
+      "url": "https://techcrunch.com/2026/08/12/facebook-officially-rolls-out-its-standalone-creator-studio-app-with-ai-tools-for-creators/"
+    },
+    {
+      "title": "How creators are using Creator Studio to experiment and grow",
+      "site": "Facebook for Creators",
+      "date": "2026-08-12",
+      "url": "https://creators.facebook.com/blog/how-creators-use-facebook-creator-studio"
+    },
+    {
+      "title": "Introducing Meta One plans for creators on Facebook",
+      "site": "Facebook for Creators",
+      "date": "2026-09-15",
+      "url": "https://creators.facebook.com/blog/meta-one-creator-plans/"
+    },
+    {
+      "title": "Facebook tests going Reels-first in India",
+      "site": "TechCrunch",
+      "date": "2026-10-06",
+      "url": "https://techcrunch.com/2026/10/06/facebook-tests-going-reels-first-in-india/"
+    },
+    {
+      "title": "Your Algorithm, Your Words: New Ways to Shape What You See on Facebook",
+      "site": "Meta Newsroom",
+      "date": "2026-10-13",
+      "url": "https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/"
+    },
+    {
+      "title": "Facebook Introduces Your Algorithm Feature to Let Users Customise Feed and Reels",
+      "site": "Gadgets 360",
+      "date": "2026-10-14",
+      "url": "https://www.gadgets360.com/apps/news/facebook-your-algorithm-feature-feed-reels-customise-update-rollout-12184977"
+    },
+    {
+      "title": "Meta Platforms Q3 2026 Results Conference Call transcript",
+      "site": "Meta Investor Relations",
+      "date": "2026-10-21",
+      "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
+    },
+    {
+      "title": "Instagram brings Edits to desktop to take on CapCut",
+      "site": "TechCrunch",
+      "date": "2026-11-05",
+      "url": "https://techcrunch.com/2026/11/05/instagram-brings-edits-to-desktop-to-take-on-capcut/"
+    },
+    {
+      "title": "Instagram's new tool for creators targets unauthorized reposts and AI-modified videos",
+      "site": "TechCrunch",
+      "date": "2026-11-17",
+      "url": "https://techcrunch.com/2026/11/17/instagrams-new-tool-for-creators-targets-unauthorized-reposts-and-ai-modified-videos/"
+    },
+    {
+      "title": "All the tools behind your creator work on Facebook, now on web",
+      "site": "Facebook for Creators",
+      "date": "2026-11-18",
+      "url": "https://creators.facebook.com/blog/creator-dashboard-web-tools/"
+    },
+    {
+      "title": "Evolving Our Approach to Labeling AI-Generated Content on Facebook",
+      "site": "Facebook for Creators",
+      "date": "2026-12-02",
+      "url": "https://creators.facebook.com/blog/evolving-our-approach-to-labeling-ai-generated-content/"
+    },
+    {
+      "title": "Facebook and Instagram cut reach for unlabelled realistic AI content",
+      "site": "Relevant Audience",
+      "date": "2026-12-04",
+      "url": "https://www.relevantaudience.com/meta/facebook-instagram-unlabelled-ai-content-recommendations/"
+    },
+    {
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "site": "TechCrunch",
+      "date": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    },
+    {
+      "title": "Edits app new features: caption rules, four aspect ratios and Muse Video 2 effects",
+      "site": "slicecut Blog",
+      "date": "2026-12-18",
+      "url": "https://slicecut.io/blog/edits-app-new-features-caption-rules-four-aspect-ratios-and-muse/"
+    },
+    {
+      "title": "Facebook Reels AI system (system card)",
+      "site": "Meta Transparency Center",
+      "date": "Updated 2026-12-16",
+      "url": "https://transparency.meta.com/features/explaining-ranking/fb-reels"
+    },
+    {
+      "title": "Engagement Bait",
+      "site": "Meta Transparency Center",
+      "date": "Accessed 2026-12-21",
+      "url": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/"
+    },
+    {
+      "title": "Content Monetization Policies",
+      "site": "Meta Business Help Center",
+      "date": "Accessed via secondary source",
+      "url": "https://www.facebook.com/business/help/1348682518563619"
+    },
+    {
+      "title": "Facebook Monetization Policies: What Creators Need to Know",
+      "site": "MonetizedYet",
+      "date": "2026-10-06",
+      "url": "https://monetizedyet.com/facebook-monetization-policies/"
+    },
+    {
+      "title": "Facebook Stars",
+      "site": "Facebook for Creators",
+      "date": "Accessed 2026-12-21",
+      "url": "https://creators.facebook.com/tools/stars/"
+    },
+    {
+      "title": "Subscriptions",
+      "site": "Facebook for Creators",
+      "date": "Accessed 2026-12-21",
+      "url": "https://creators.facebook.com/tools/subscriptions/"
+    },
+    {
+      "title": "Connect more deeply with your audience using broadcast channels on Facebook and Messenger",
+      "site": "Facebook for Creators",
+      "date": "2024-06-25",
+      "url": "https://creators.facebook.com/connect-with-broadcast-channels"
+    },
+    {
+      "title": "Test Content With Non-Followers Using Trial Reels",
+      "site": "Meta Newsroom",
+      "date": "2024-12-10",
+      "url": "https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/"
+    },
+    {
+      "title": "Facebook Trial Reels Are Here: How to Turn Them On and What Changes",
+      "site": "Leslie M Lyon",
+      "date": "2026-09",
+      "url": "https://lesliemlyon.com/facebook-trial-reels/"
+    },
+    {
+      "title": "How Long Can a Video Be on Facebook for Great Engagement",
+      "site": "Socialinsider",
+      "date": "Updated 2026-12-03",
+      "url": "https://www.socialinsider.io/blog/how-long-can-a-video-be-on-facebook/"
+    },
+    {
+      "title": "2026 Organic Facebook Engagement Benchmarks",
+      "site": "Socialinsider",
+      "date": "2026-03-23 (with Q3 2026 update)",
+      "url": "https://www.socialinsider.io/social-media-benchmarks/facebook"
+    },
+    {
+      "title": "Creator Reel views on Facebook (2026)",
+      "site": "Virev",
+      "date": "2026-11-17",
+      "url": "https://virev.ai/blog/creator-facebook-reel-views"
+    },
+    {
+      "title": "Facebook Reels RPM: what Content Monetisation pays per 1,000 views",
+      "site": "ClipRadar",
+      "date": "Updated 2026-12-20",
+      "url": "https://clipradar.co/rpm/facebook-reels"
+    },
+    {
+      "title": "How Much Does Facebook Reels Pay Per 1,000 Views in 2026?",
+      "site": "Quotewhirl",
+      "date": "2026-08-25",
+      "url": "https://quotewhirl.com/how-much-does-facebook-reels-pay-per-1000-views/"
+    },
+    {
+      "title": "Facebook monetization revenue is terrible now and it's only going to get worse",
+      "site": "Reddit r/facebook",
+      "date": "About 4 months before 2026-12-21",
+      "url": "https://www.reddit.com/r/facebook/comments/1vkdh5c/facebook_monetization_revenue_is_terrible_now_and/"
+    },
+    {
+      "title": "On Facebook, it now pays to post about politics",
+      "site": "Chaotic Era (Kyle Tharp)",
+      "date": "2026-03-09",
+      "url": "https://www.chaoticera.news/p/on-facebook-it-now-pays-to-post-about-politics"
+    },
+    {
+      "title": "10 Best Facebook Niches in 2026",
+      "site": "The Niche Guru",
+      "date": "Updated 2026-12-13",
+      "url": "https://thenicheguru.com/niche-investigation/facebook-niches/"
+    },
+    {
+      "title": "Facebook Niche List for Reels: 15 Niches, Effort and Rules",
+      "site": "WowReveal",
+      "date": "Updated 2026-11-13",
+      "url": "https://wowreveal.com/blog/facebook-niches-list-reels"
+    },
+    {
+      "title": "How to Monetize Facebook in the Philippines (2026 Guide)",
+      "site": "BoostingPH",
+      "date": "2026",
+      "url": "https://boostingph.com/blog/how-to-monetize-facebook-philippines"
+    },
+    {
+      "title": "Facebook Reels Monetisation by the Numbers: Rules and Payouts",
+      "site": "Lilach Bullock",
+      "date": "Rechecked 2026-12-13",
+      "url": "https://www.lilachbullock.com/facebook-reels-monetization-by-the-numbers/"
+    },
+    {
+      "title": "Facebook's Reels Algorithm Changed Again",
+      "site": "Evolved Lotus",
+      "date": "2026-09-23",
+      "url": "https://blog.evolvedlotus.com/blog/2026-09-23-facebooks-reels-algorithm-changed-again/"
+    },
+    {
+      "title": "Test four reel versions in Facebook Pro Mode",
+      "site": "WaveEngine News",
+      "date": "2026-10-10",
+      "url": "https://waveengine.ai/news/test-four-reel-versions-in-facebook-pro-mode-9fd73c55"
+    }
+  ],
+  "shortVersion": [
+    "One program pays for Facebook content. In-Stream Ads, Ads on Reels and the Performance Bonus Program stopped paying on August 31, 2025. They were replaced by the invite-only Facebook Content Monetization program.",
+    "Reels carry most of the money. Facebook paid creators nearly $3 billion in 2025 (+35%), and 60% of that went to Reels.",
+    "Originality is the gate. Since March 13, 2026 Meta rewards original creators and deprioritizes reposts, lazy reactions, compilations and minor edits.",
+    "Only qualified views pay. Views under 5 seconds, repeat views in one session, Reels shorter than 10 seconds, and policy-violating content do not qualify.",
+    "Payout per 1,000 views is low for most creators. Creator-reported Reels RPM is roughly $0.02-$0.20 per 1,000 views, with a reported median near $0.05.",
+    "June-December 2026 pushed Facebook toward video-first and AI-assisted creation.",
+    "For Essence: original footage, your own narration and analysis, 1-3 minute story Reels for depth, short cuts for reach, and fan income on top of the invite-only program."
+  ]
+}

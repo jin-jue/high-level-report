@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("high-level-report-theme");
+        var theme = stored === "dark" ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <title>YouTube Shorts Monetization Trends 2026 · High-Level Reports</title>
+  <meta name="description" content="YouTube Shorts monetization, engaged views, Feb 2027 YPP changes, RPM benchmarks, and Top 10 niches.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/styles.css">
+</head>
+<body data-root="../../" data-report="./data.json">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <span class="brand-kicker">High-Level Reports</span>
+        <span class="brand-title">YouTube Shorts</span>
+      </a>
+      <nav class="platform-nav" aria-label="Platform switcher">
+        <a href="../../">Hub</a>
+        <a href="../../x/content-monetization-playbook/">X</a>
+        <a href="../../facebook-reels/reels-monetization-trends-2026/">Facebook Reels</a>
+        <a href="./" aria-current="page">YouTube Shorts</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to Snowy Dark theme">
+        <span id="theme-toggle-label">Professional Light</span>
+      </button>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="layout">
+      <nav class="toc" aria-label="Table of contents">
+        <button class="ghost-btn toc-toggle" type="button" aria-expanded="true">Contents</button>
+        <h2>Contents</h2>
+        <ol id="toc-list"></ol>
+      </nav>
+      <div id="report-root"><p class="muted">Loading report…</p></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Verified research for Essence. Official YouTube rules are labeled separately from AIR and Returbe benchmarks.</p>
+  </footer>
+  <button class="ghost-btn back-to-top" id="back-to-top" type="button">Top</button>
+  <script src="../../shared/theme.js" defer></script>
+  <script src="../../shared/snow.js" defer></script>
+  <script src="../../shared/report.js" defer></script>
+</body>
+</html>
