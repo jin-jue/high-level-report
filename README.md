@@ -10,6 +10,7 @@ Live hub: [https://jin-jue.github.io/high-level-report/](https://jin-jue.github.
 - X: `/x/content-monetization-playbook/`
 - Facebook Reels: `/facebook-reels/reels-monetization-trends-2026/`
 - YouTube Shorts: `/youtube-shorts/shorts-monetization-trends-2026/`
+- Path of Exile 2: `/poe2/cheat-sheet-and-gameplay-guide/`
 
 The site is pure static HTML, CSS, and vanilla JavaScript. GitHub Pages can serve it from `main` `/` with no build step. `.nojekyll` is included so nested folders are published as-is.
 

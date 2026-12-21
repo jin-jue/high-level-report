@@ -1,0 +1,366 @@
+/* Page-specific layout for the PoE2 1.0 cheat sheet.
+   Colors, type, cards, and theme tokens come from /shared/styles.css. */
+
+html {
+  scroll-padding-top: calc(var(--header-h, var(--topbar-h)) + 64px);
+}
+
+.poe2-wrap {
+  padding-top: 18px;
+}
+
+.breadcrumb {
+  margin: 0 0 16px;
+  color: var(--label);
+  font-size: 0.9rem;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+}
+
+.section-nav {
+  position: sticky;
+  top: var(--header-h, var(--topbar-h));
+  z-index: 30;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 20px;
+  background: var(--topbar);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+  scroll-target-group: auto;
+}
+
+.section-nav a {
+  flex: 0 0 auto;
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  min-block-size: 36px;
+}
+
+.section-nav a:is(:target-current, .target-current),
+.section-nav a[aria-current="true"] {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .section-nav a:is(:target-current, .target-current),
+html[data-theme="dark"] .section-nav a[aria-current="true"] {
+  color: #081020;
+}
+
+.poe2-hero .badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: var(--card-2);
+  color: var(--accent);
+  border: 1px solid var(--border-strong);
+}
+
+.pill-badge.gold {
+  color: var(--gold);
+}
+
+.metrics.kpi-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.snapshot-grid,
+.class-grid,
+.build-grid,
+.stash-grid,
+.layout-grid,
+.rule-grid,
+.directory-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.snapshot-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.class-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.build-grid,
+.directory-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stash-grid,
+.layout-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rule-grid {
+  grid-template-columns: 1fr;
+}
+
+.class-chip,
+.quest-card,
+.build-card,
+.layout-card,
+.rule-card,
+.directory-card,
+.workflow-step {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.class-chip {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.class-chip.is-active,
+.class-chip:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-panel);
+}
+
+.class-chip strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+}
+
+.class-panel {
+  margin-top: 16px;
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.tag-row,
+.skill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--bg-panel);
+  color: var(--label);
+}
+
+.tag.tier-s { background: var(--success-bg); color: var(--success); }
+.tag.tier-a { background: var(--warning-bg); color: var(--warning); }
+.tag.tier-b { background: var(--bg-panel); color: var(--accent); }
+.tag.tier-c,
+.tag.tier-d { background: var(--danger-bg); color: var(--danger); }
+.tag.warn { background: var(--warning-bg); color: var(--warning); }
+.tag.danger { background: var(--danger-bg); color: var(--danger); }
+.tag.new { background: var(--success-bg); color: var(--success); }
+
+.build-card,
+.quest-card,
+.layout-card,
+.directory-card,
+.workflow-step {
+  padding: 16px;
+}
+
+.build-card h3,
+.quest-card h3,
+.layout-card h3,
+.directory-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.35em;
+}
+
+.quest-list {
+  display: grid;
+  gap: 10px;
+}
+
+.quest-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.quest-card.is-done {
+  opacity: 0.78;
+}
+
+.quest-card.is-warning {
+  border-color: var(--warning);
+}
+
+.quest-check {
+  width: 22px;
+  height: 22px;
+  margin-top: 4px;
+  accent-color: var(--accent);
+}
+
+.progress-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0 16px;
+  padding: 12px 14px;
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.progress-track {
+  flex: 1 1 180px;
+  height: 10px;
+  background: var(--bg-panel);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--chart), var(--chart-2));
+}
+
+.color-chip {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  margin-right: 6px;
+  border: 1px solid var(--border-strong);
+  vertical-align: -1px;
+}
+
+.color-yellow { background: #facc15; }
+.color-gold { background: #d4a017; }
+.color-blue { background: #3b82f6; }
+.color-teal { background: #14b8a6; }
+.color-green { background: #22c55e; }
+.color-orange { background: #f97316; }
+.color-red { background: #ef4444; }
+.color-brown { background: #92400e; }
+.color-purple { background: #7c3aed; }
+
+.workflow-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rule-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+}
+
+.rule-do,
+.rule-dont {
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--bg-panel);
+}
+
+.rule-do { border-left: 4px solid var(--success); }
+.rule-dont { border-left: 4px solid var(--danger); }
+
+.rule-why {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--muted);
+}
+
+.gameplay-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.gameplay-panel ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.directory-card a,
+.build-card a {
+  font-weight: 700;
+}
+
+.table-wrap.poe2-table table {
+  min-width: 720px;
+}
+
+.table-wrap.poe2-table tbody tr {
+  cursor: default;
+}
+
+@media (max-width: 980px) {
+  .metrics.kpi-5,
+  .class-grid,
+  .snapshot-grid,
+  .build-grid,
+  .stash-grid,
+  .layout-grid,
+  .directory-grid,
+  .workflow-strip,
+  .rule-card {
+    grid-template-columns: 1fr;
+  }
+
+  .section-nav {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 980px) {
+  .class-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metrics.kpi-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

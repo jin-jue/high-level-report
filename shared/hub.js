@@ -39,7 +39,7 @@
       document.getElementById("hub-summary").textContent = manifest.site.summary;
       const filters = document.getElementById("hub-filters");
       filters.innerHTML = [{ id: "all", label: "All platforms" }].concat(manifest.platforms).map(function (p, i) {
-        return '<button type="button" class="filter-btn' + (i === 0 ? " is-active" : "") + '" data-platform="' + escapeHtml(p.id) + '">' + escapeHtml(p.label) + "</button>";
+        return '<button type="button" class="filter-btn' + (i === 0 ? " is-active" : "") + '" data-platform="' + escapeHtml(p.id) + '">' + escapeHtml(i === 0 ? "All categories" : p.label) + "</button>";
       }).join("");
       filters.addEventListener("click", function (e) {
         const btn = e.target.closest("[data-platform]");
