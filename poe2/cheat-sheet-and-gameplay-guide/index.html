@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("high-level-report-theme");
+        var theme = stored === "dark" ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <title>Path of Exile 2 (1.0) Cheat Sheet &amp; Complete Gameplay Guide · High-Level Reports</title>
+  <meta name="description" content="Patch 1.0.0c Hotfix 5 Path of Exile 2 cheat sheet: 10 classes, 26 ascendancies, 25 top builds, 32 Act 1-6 permanent bonuses, stash blueprint, and verified sources.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../shared/styles.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-root="../../" data-report="./data.json">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <span class="brand-kicker">High-Level Reports</span>
+        <span class="brand-title">PoE2 Cheat Sheet</span>
+      </a>
+      <nav class="platform-nav" aria-label="Platform switcher">
+        <a href="../../">Hub</a>
+        <a href="../../x/content-monetization-playbook/">X</a>
+        <a href="../../facebook-reels/reels-monetization-trends-2026/">Facebook Reels</a>
+        <a href="../../youtube-shorts/shorts-monetization-trends-2026/">YouTube Shorts</a>
+        <a href="./" aria-current="page">PoE2</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to Snowy Dark theme">
+        <span id="theme-toggle-label">Professional Light</span>
+      </button>
+    </div>
+  </header>
+  <nav class="section-nav" id="section-nav" aria-label="Cheat sheet sections">
+    <a href="#overview">Overview</a>
+    <a href="#classes">Classes &amp; Builds</a>
+    <a href="#bonuses">Secret Quests &amp; Bonuses</a>
+    <a href="#stash">Stash Blueprint</a>
+    <a href="#rules">Do's &amp; Don'ts</a>
+    <a href="#gameplay">Core Gameplay</a>
+    <a href="#directory">Websites &amp; YouTube</a>
+  </nav>
+  <main class="wrap poe2-wrap" id="main">
+    <p class="breadcrumb"><a href="../../">Hub</a> <span aria-hidden="true">/</span> PoE2 <span aria-hidden="true">/</span> Cheat Sheet &amp; Gameplay Guide</p>
+    <div id="report-root"><p class="muted">Loading Path of Exile 2 cheat sheet…</p></div>
+  </main>
+  <footer class="site-footer">
+    <p>Verified Path of Exile 2 1.0.0c Hotfix 5 research dated Dec 21, 2026. Facts and URLs come only from the attached research files.</p>
+  </footer>
+  <button class="ghost-btn back-to-top" id="back-to-top" type="button">Top</button>
+  <script src="../../shared/theme.js" defer></script>
+  <script src="../../shared/snow.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

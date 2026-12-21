@@ -1,12 +1,13 @@
 {
   "site": {
     "title": "High-Level Reports",
-    "summary": "Interactive deep-research reports on creator monetization across X, Facebook Reels, and YouTube Shorts. Filter by platform, search the directory, and open any report with the same Professional Light or Snowy Dark design system."
+    "summary": "Interactive deep-research reports on creator monetization across X, Facebook Reels, and YouTube Shorts, plus a Path of Exile 2 1.0 cheat sheet. Filter by category, search the directory, and open any report with the same Professional Light or Snowy Dark design system."
   },
   "platforms": [
     { "id": "x", "label": "X", "href": "./x/content-monetization-playbook/" },
     { "id": "facebook-reels", "label": "Facebook Reels", "href": "./facebook-reels/reels-monetization-trends-2026/" },
-    { "id": "youtube-shorts", "label": "YouTube Shorts", "href": "./youtube-shorts/shorts-monetization-trends-2026/" }
+    { "id": "youtube-shorts", "label": "YouTube Shorts", "href": "./youtube-shorts/shorts-monetization-trends-2026/" },
+    { "id": "poe2", "label": "PoE2", "href": "./poe2/cheat-sheet-and-gameplay-guide/" }
   ],
   "reports": [
     {
@@ -38,6 +39,16 @@
       "updated": "2026-12-21",
       "headlineMetric": { "value": "10M / 90 days", "label": "Shorts Creator Pool gate from Feb 1, 2027" },
       "href": "./youtube-shorts/shorts-monetization-trends-2026/"
+    },
+    {
+      "id": "poe2-cheat-sheet-and-gameplay-guide",
+      "platform": "poe2",
+      "platformLabel": "PoE2",
+      "title": "Path of Exile 2 (1.0) Cheat Sheet & Complete Gameplay Guide",
+      "summary": "Patch 1.0.0c Hotfix 5 Conquerors of Wraeclast companion: 10 classes, 26 ascendancies, 25 top builds, 32 Act 1-6 permanent bonuses, stash blueprint, and 19 verified sources.",
+      "updated": "2026-12-21",
+      "headlineMetric": { "value": "32", "label": "Act 1-6 permanent campaign bonuses" },
+      "href": "./poe2/cheat-sheet-and-gameplay-guide/"
     }
   ]
 }

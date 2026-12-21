@@ -1,0 +1,1609 @@
+{
+  "title": "Path of Exile 2 (1.0) Cheat Sheet & Complete Gameplay Guide",
+  "slug": "cheat-sheet-and-gameplay-guide",
+  "updated": "2026-12-21",
+  "patchVersion": "1.0.0c Hotfix 5 (Conquerors of Wraeclast)",
+  "summary": "Exhaustive, patch-verified Path of Exile 2 1.0 cheat sheet covering all 10 playable classes and 26 ascendancies, December 2026 consensus meta builds, all 32 permanent Act 1-6 campaign bonuses, stash tab priorities and affinities, 1.0 crafting and town-loop rules, endgame Atlas and Conquerors progression, golden Do's and Don'ts, and top websites, tools, and YouTube creators.",
+  "metrics": [
+    {
+      "label": "Live Patch",
+      "value": "1.0.0c HF5",
+      "note": "Dec 17, 2026 (1.0 launched Dec 11)"
+    },
+    {
+      "label": "Playable Classes",
+      "value": "10",
+      "note": "Includes Duelist & Shadow (new in 1.0)"
+    },
+    {
+      "label": "Ascendancies",
+      "value": "26",
+      "note": "Marauder & Templar still upcoming"
+    },
+    {
+      "label": "Campaign Acts",
+      "value": "Acts 1-6",
+      "note": "Full 6-act campaign; no Cruel difficulty"
+    },
+    {
+      "label": "Permanent Bonuses",
+      "value": "32",
+      "note": "+100 Spirit, 24 Weapon Set pts, +40% res, +1 Charm"
+    },
+    {
+      "label": "Atlas Tree Points",
+      "value": "75",
+      "note": "Waystones T1-T16 + 3 Atlas Masters + 100+ Castles"
+    }
+  ],
+  "patchSnapshot": {
+    "version": "1.0.0c Hotfix 5",
+    "league": "Conquerors of Wraeclast",
+    "releaseDate": "2026-12-11",
+    "latestHotfixDate": "2026-12-17",
+    "freeToPlay": true,
+    "platforms": [
+      "PC",
+      "Mac",
+      "Xbox Series X|S",
+      "PlayStation 5"
+    ],
+    "majorChanges": [
+      "Full 1.0 launch exited Early Access on Dec 11, 2026 and became free-to-play across PC, Mac, Xbox Series, and PS5.",
+      "Added Acts 5 and 6 (24 new areas, 18 bosses), completing the 6-act campaign and replacing Early Access Cruel difficulty.",
+      "Added two new base classes: Duelist (Master at Arms, Knight) and Shadow (Assassin, Infiltrator), bringing the roster to 10 classes and 26 ascendancies.",
+      "Launched Conquerors of Wraeclast league: recruit armies via Varric, pledge to Ezomyte, Karui, or Maraketh factions, siege 100+ castles, delegate Atlas work to commanders, and craft with Forgemark/Bloodmark currency.",
+      "Overhauled the passive skill tree and critical strikes, plus added 40+ new uniques and expanded endgame with the Precursor Fortress (Arbiter of Ash & Arbiter of Divinity) and three Atlas Masters (Doryani, Hilda, Jado).",
+      "Patch 1.0.0c (Dec 16) halved Conquerors troop gold costs, added Veteran/Elite troops, enabled 10 endgame maps, fixed Shroud killing/ailments, changed Explosive Shot quality to reload speed, fixed Path Seeker, and restored PS5 two-account couch co-op.",
+      "Hotfix 5 (Dec 17) prevented endgame enemy army power from dropping below 1800 and stopped invading Citadel bosses from respawning if you die to the map boss."
+    ],
+    "upcomingChanges": [
+      "Shadow trap and poison buffs (announced Dec 15, pending deployment).",
+      "Duelist Cyclone buffs and crossbow balance adjustments.",
+      "Retreat button at Sevira's Castle and Hunting Ground improvements."
+    ]
+  },
+  "coreGuidelines": [
+    {
+      "id": "campaign-pacing",
+      "title": "Campaign Progression & Pacing (Acts 1-6)",
+      "tagline": "Check vendors every level, upgrade weapons early, and never skip permanent bonuses.",
+      "points": [
+        "Vendor Check Every Level-Up: Town vendor inventories refresh every time you level up. Use regex search strings in the vendor search bar to instantly spot Movement Speed boots (10%-20%+), high flat-damage martial weapons, +Level to Skill Gems caster weapons, and socketed/quality items.",
+        "Weapon Upgrades Drive Campaign Speed: Attack builds scale primarily off weapon physical/elemental DPS; casters scale off +Level to Spell Skills on wands, staves, and foci. Replace leveling weapons every 10-12 levels.",
+        "Uncut Skill & Support Gems: Never leave empty support sockets. Apply your first Lesser Jeweller's Orb immediately to your main damage skill to unlock its 3rd support socket for a massive DPS spike. Read support gem text carefully because some supports disable or convert your main damage type.",
+        "Spirit Management: You earn +100 permanent Spirit across the campaign (Act 1 Gembloom Skull +30, Act 3 Gemrot Skull +30, Act 5 Gemcrust Skull +40). Spend Spirit on persistent auras, heralds, or minions, and check reservation toggles in the Skills panel.",
+        "Ascendancy Trials: Complete Trial of the Sekhemas (Act 2, lvl 22) for your first 2 Ascendancy points and Trial of Chaos (Act 3, lvl 38) or higher-floor Sekhemas/Ultimatums for subsequent points.",
+        "Use Built-In Shortcuts: Hold Alt (R3 on PS5, Right Stick on Xbox) on any item to inspect Item Level, Prefix/Suffix slots, and Mod Tiers (Tier 1 is best). Press Ctrl+F to search the passive skill tree."
+      ]
+    },
+    {
+      "id": "combat-defenses",
+      "title": "Combat, Defenses & Survivability",
+      "tagline": "Cap elemental resistances after every Act penalty and respect boss telegraphs.",
+      "points": [
+        "Elemental Resistance Cap & Penalties: Cap Fire, Cold, and Lightning Resistances at 75%. Campaign Act transitions apply cumulative resistance penalties reaching -60% in endgame maps, meaning you need ~135% total resistance on gear/passives/bonuses to stay capped at 75%.",
+        "Dodge Roll vs Sprint: Dodge rolling grants brief invulnerability frames (i-frames) against non-AoE strikes and cancels attack recovery animations. Use Sprint only between fights, because taking a hit while sprinting knocks you down.",
+        "Defense Layers: Armour mitigates smaller physical hits (and can apply to elemental hits with specific passives/choices), Evasion avoids strikes/projectiles via entropy, Energy Shield acts as a rechargeable buffer on INT gear, and Active/Passive Block with shields shines on Duelist and Warrior.",
+        "Stun & Ailment Thresholds: Scaling Maximum Life, Stun Threshold, and Elemental Ailment Threshold prevents fatal stunlocks and freezes. Equip anti-freeze/bleed/ignite Charms and unlock your extra Charm slot in Act 2 Valley of the Titans.",
+        "Trial of Sekhemas (Honor): Taking damage reduces Honor; stack Honor Resistance and Maximum Honor Relics before pushing 3-4 floor Djinn Barya runs, and prioritize ranged damage or high mobility to avoid chip damage."
+      ]
+    },
+    {
+      "id": "crafting-currency",
+      "title": "Crafting, Currency & Socket Systems (1.0)",
+      "tagline": "No PoE1 Crafting Bench: roll directly on bases, salvage sockets first, and save Exalts/Chaos/Divines.",
+      "points": [
+        "Prefix/Suffix Rules: Normal items hold 0 mods, Magic items cap at 2 (1 Prefix + 1 Suffix), and Rare items cap at 6 (3 Prefixes + 3 Suffixes). Visual pips on orb tooltips show open slots.",
+        "Spend Early: Orbs of Transmutation and Augmentation (on good campaign bases/flasks), Artificer's Orbs (on keeper weapons/armour), Runes (flat damage or +12% single res to cap 75% res), and Lesser Jeweller's Orbs (on your main skill).",
+        "Use Selectively: Regal Orbs (only on strong 2-mod Magic items), Alchemy Orbs (mid-tier bases and Waystones), Essences (guarantee a specific mod category), and Quality currency (only on keeper gear).",
+        "Save for Trade / Endgame: Exalted Orbs (primary early-mid Trade currency; buying a weapon for 1-2 Exalts beats blind slamming in Trade League), Chaos Orbs (random mod swap), Divine Orbs (rerolls numeric ranges within tiers), Vaal Orbs (corrupts and locks items; also corrupts T15 Waystones to T16), and Greater/Perfect Jeweller's Orbs.",
+        "Runes, Soul Cores & Distilled Emotions: Runes give campaign stats/res and are recoverable via the Salvage Bench. Soul Cores (from Trial of Chaos) grant endgame utility like Spirit, Chaos Res, or % attributes. Distilled Emotions (from Delirium) anoint passive notables onto Amulets and instill Waystones.",
+        "Targeted Endgame Crafting: Use Omens (from Ritual/Abyss) to bias or protect mods before slamming, Forgemark/Bloodmark currency from Conquerors of Wraeclast, and the Reforging Bench (unlocked in Act 3 Molten Vault) to combine 3-to-1 duplicate rare jewelry or same-tier Waystones."
+      ]
+    },
+    {
+      "id": "endgame-atlas",
+      "title": "Endgame Atlas, Waystones & Conquerors",
+      "tagline": "Climb T1-T16 Waystones, run Precursor Towers, unlock 3 Atlas Masters, and push the Precursor Fortress.",
+      "points": [
+        "Starting Endgame: After Act 6, talk to Doryani at the Ziggurat Refuge for your free Tier 1 Waystone (area level 65) and clear maps toward your nearest Precursor Tower.",
+        "Waystone Sustain (T1-T16): T1 is level 65, T15 is level 79, and T16 is level 80 (obtained by Vaal-corrupting a T15 Waystone). Sustain and climb tiers by killing Powerful Map Bosses (guaranteed higher-tier drops), rolling Waystones with Alchemy/Regal/Exalt for extra drop chance, and 3-to-1 reforging excess low-tier Waystones.",
+        "Precursor Towers & Tablets: Clearing a Tower reveals surrounding Atlas fog and accepts Precursor Tablets (Breach, Expedition, Delirium, Ritual, Abyss, Irradiated, Overseer). More modifiers on a map/waystone unlock up to 3 tablet slots (6+ mods = 3 slots). Tablets drop from level 65 and roll up to 4 mods.",
+        "75-Point Atlas Tree & 3 Atlas Masters: Earn Atlas points from Fortress maps and endgame quests. Unlock three swappable Atlas Masters: Doryani (Science - cleanse a Corrupted Nexus & kill Immured Fury; offers Stitch the Flesh for extra revives up to 6), Hilda (Hunting - reach Hilda's Campsite & kill 4 Great Beasts), and Jado (Spycraft - clear the 4 Deadly Map Boss maps).",
+        "Precursor Fortress & Pinnacles: Progress the walled Fortress questline (Western/Eastern Gateways & Enigma Chambers -> Burning Monolith for Arbiter of Ash -> Patriarch/Matriarch Halls for Phyx & Phya -> Origin Tower for Arbiter of Divinity). Citadels (Iron, Copper, Stone) require T15+ Waystones (1 attempt each) and drop Crisis Fragments.",
+        "Conquerors of Wraeclast League: Recruit troops via Varric, pick a faction (Ezomyte, Karui, or Maraketh), siege 100+ castles, upgrade to Veteran/Elite troops (costs halved in 1.0.0c), and assign commanders to automate Atlas side tasks."
+      ]
+    },
+    {
+      "id": "filters-trade",
+      "title": "Loot Filters, Trade & Economy",
+      "tagline": "Install NeverSink's filter before Act 2 and use Merchant's Tabs + Currency Exchange.",
+      "points": [
+        "Loot Filter Mandatory: Subscribe to or download NeverSink's PoE2 loot filter via FilterBlade (filterblade.xyz) before Act 2. Raise strictness from Regular -> Semi-Strict -> Strict -> Very Strict as you enter maps so you stop picking up low-value clutter.",
+        "Asynchronous Trade (Merchant's Tabs): List gear in a Merchant's Tab with a fixed currency price; buyers can purchase items even while you are offline (buyers pay an extra Gold fee that does not go to you). Currency cannot be listed in Merchant's Tabs.",
+        "Currency Exchange: Use the in-game Currency Exchange for all stackable orbs, shards, essences, catalysts, and splinters to get instant market-rate conversions without whispering players.",
+        "Price Checking & Market Data: Use Exiled Exchange 2 (Ctrl+D in-game overlay) for instant item price checks and PoE2Scout (poe2scout.com) or poe.ninja for live league economy trends."
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "duelist",
+      "name": "Duelist",
+      "isNewIn10": true,
+      "attributes": "Strength / Dexterity",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "Agile Sword/Shield & Stance Bruiser",
+      "ascendancies": [
+        {
+          "name": "Master at Arms",
+          "identity": "Weapon-swap & stance mastery bruiser; most flexible and #1 played ascendancy in 1.0 (21% ladder share)."
+        },
+        {
+          "name": "Knight",
+          "identity": "Defensive sword-and-board vanguard paired with an allied Squire companion."
+        }
+      ],
+      "levelingTips": [
+        "Prioritize high flat-physical one-handed swords/axes or two-handers from vendors every level-up.",
+        "Combine Engage and Eviscerate for smooth melee clear and heavy single-target bursts, transitioning into Cyclone/Worldcutter.",
+        "Layer Armour + Evasion + Block early so melee uptime stays safe during Acts 3-6 bosses."
+      ],
+      "pros": [
+        "Master at Arms leads the 1.0 ladder (21% overall, 24.9% in SSF top 1,000) with zero required uniques.",
+        "Smooth melee feel with strong weapon-swap versatility and reliable boss scaling.",
+        "Upcoming Cyclone buffs announced by GGG make its ceiling even brighter."
+      ],
+      "cons": [
+        "Melee uptime still demands good resistance capping and dodge-roll timing on pinnacle bosses.",
+        "Knight's Squire AI is currently rated C-tier on paper (though some creators like Zizaran and Woolie tested strong day-2 setups)."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Cyclone / Worldcutter Master at Arms",
+          "ascendancy": "Master at Arms",
+          "role": "All-Rounder / League Starter / SSF",
+          "tier": "S",
+          "keySkills": [
+            "Cyclone",
+            "Worldcutter",
+            "Engage",
+            "Eviscerate"
+          ],
+          "summary": "Most played 1.0 ascendancy (21% ladder share, #1 in SSF). Combines fluid stance/weapon-swap melee clear with heavy Worldcutter boss bursts and zero required uniques.",
+          "creator": "Ronarray / P4wnyhof (Mobalytics)",
+          "sourceUrl": "https://mobalytics.gg/poe-2/builds"
+        },
+        {
+          "name": "Squire Sword Knight",
+          "ascendancy": "Knight",
+          "role": "Tanky Bruiser / Companion Hybrid",
+          "tier": "C",
+          "keySkills": [
+            "Squire",
+            "Sword Strikes",
+            "Active Block"
+          ],
+          "summary": "Defensive sword-and-shield archetype with a Squire ally. Ranked C-tier on consensus lists due to Squire AI, yet holds 3% ladder share with strong HC/bruiser potential.",
+          "creator": "Zizaran / Woolie (YouTube)",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "isNewIn10": true,
+      "attributes": "Dexterity / Intelligence",
+      "difficulty": "Intermediate",
+      "archetype": "Traps, Stealth, Poison & Crit Assassin",
+      "ascendancies": [
+        {
+          "name": "Infiltrator",
+          "identity": "Explosive trap specialist and tactical saboteur; S-tier across all 1.0 launch lists."
+        },
+        {
+          "name": "Assassin",
+          "identity": "Dual-dagger stealth and Shroud burst specialist with high critical-strike scaling."
+        }
+      ],
+      "levelingTips": [
+        "Start with Concussive Trap and Cluster Trap (or bow Gas Arrow pivot) for safe ranged kiting through Acts 1-6.",
+        "Assassin players should upgrade dual daggers frequently and lean on Shroud (fixed in 1.0.0c so hits kill and apply ailments again).",
+        "Stack Evasion + Energy Shield hybrid gear and socket elemental resistance Runes early because Shadow has low base Life."
+      ],
+      "pros": [
+        "Infiltrator is S-tier across all five 1.0 meta lists (#3 ladder at 11%) with massive raw boss and clear damage.",
+        "Assassin surged to #6 on the ladder (6%) after 1.0.0b/1.0.0c fixes to Death's Dagger, Dark Fortune, and Shroud.",
+        "Additional Shadow trap and poison buffs were announced by GGG on Dec 15."
+      ],
+      "cons": [
+        "Squishy Evasion/ES pool punishes missed dodge rolls if resistances or stun threshold lag.",
+        "Infiltrator's top trap damage makes it a frequent balance watch target."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Concussive & Cluster Trap Infiltrator",
+          "ascendancy": "Infiltrator",
+          "role": "League Starter / Bosser / Mapper",
+          "tier": "S",
+          "keySkills": [
+            "Concussive Trap",
+            "Cluster Trap",
+            "Weaver's Trap",
+            "Dart Trap"
+          ],
+          "summary": "Consensus S-tier across all 1.0 lists (11% ladder share). Huge raw damage with safe off-screen trap throwing and strong scaling into T15+ maps.",
+          "creator": "Fubgun / Palsteron",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Eclipse Dual-Dagger Assassin",
+          "ascendancy": "Assassin",
+          "role": "Fast Mapper / Burst Bossing",
+          "tier": "A",
+          "keySkills": [
+            "Eclipse",
+            "Shroud",
+            "Dual Dagger Strikes"
+          ],
+          "summary": "High-speed stealth crit assassin running dual daggers (81% of Assassins) and Shroud (78%). Climbed to A-tier and 6% ladder share after 1.0.0b/1.0.0c bug fixes.",
+          "creator": "MetaRoad / Mobalytics Community",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        }
+      ]
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "isNewIn10": false,
+      "attributes": "Dexterity / Intelligence",
+      "difficulty": "Intermediate",
+      "archetype": "Agile Martial Arts, Chaos & Elemental Striker",
+      "ascendancies": [
+        {
+          "name": "Acolyte of Chayula",
+          "identity": "Chaos/Darkness specialist dominating 1.0 with chaos daggers, poison bows, and chaos traps (#2 ladder at 11%)."
+        },
+        {
+          "name": "Martial Artist",
+          "identity": "Quarterstaff combo master excelling at Falling Thunder, Storm Wave, and Oil Barrage boss melts."
+        },
+        {
+          "name": "Invoker",
+          "identity": "Elemental martial caster focused on Elemental Expression and spirit/crit triggers."
+        }
+      ],
+      "levelingTips": [
+        "For Acolyte of Chayula, Poisonburst Arrow (bow) or dual chaos daggers provide effortless chain-reaction campaign clear.",
+        "For Quarterstaff Monks, upgrade your staff's flat physical/elemental damage every 10 levels and use Storm Wave for safe mid-range clearing.",
+        "Balance Evasion and Energy Shield on gear and invest in Ghost Dance / ES recharge nodes for endgame durability."
+      ],
+      "pros": [
+        "Acolyte of Chayula is S-tier and #2 on the 1.0 ladder (11% overall, 10.1% SSF) with multiple viable weapon setups.",
+        "Martial Artist delivers huge single-target boss damage with Oil Barrage and Storm Wave.",
+        "High mobility and fluid combat animations."
+      ],
+      "cons": [
+        "Invoker fell to C-tier in 1.0 (0.4% ladder share) and needs a rare Hinekora unique to compete.",
+        "Chaos trap setups can feel inconsistent on certain campaign bosses like Lumerius without proper scaling."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Poisonburst Arrow Acolyte of Chayula",
+          "ascendancy": "Acolyte of Chayula",
+          "role": "League Starter / All-Content",
+          "tier": "S",
+          "keySkills": [
+            "Poisonburst Arrow",
+            "Chaos Bow Skills",
+            "Chaos Daggers"
+          ],
+          "summary": "Buffed chaos bow and poison scaling give Chayula chain-reaction screen clear and S-tier endgame viability without needing crit.",
+          "creator": "Goratha (Maxroll) / Fubgun",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Null & Concussive Traps Chayula",
+          "ascendancy": "Acolyte of Chayula",
+          "role": "Endgame Mapper / Trap Specialist",
+          "tier": "S",
+          "keySkills": [
+            "Null Trap",
+            "Concussive Trap",
+            "Chaos Scaling"
+          ],
+          "summary": "Rated S on all five launch tier lists; pairs Chayula's chaos multipliers with rapid trap clear (note: check bossing damage tweaks for Act 5+).",
+          "creator": "Jungroan / CaptainLance9",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Falling Thunder & Oil Barrage Martial Artist",
+          "ascendancy": "Martial Artist",
+          "role": "Quarterstaff Bosser",
+          "tier": "A",
+          "keySkills": [
+            "Falling Thunder",
+            "Storm Wave",
+            "Oil Barrage"
+          ],
+          "summary": "High-burst quarterstaff build that deletes endgame map bosses with Oil Barrage while clearing packs with Storm Wave.",
+          "creator": "Mobalytics Meta Consensus",
+          "sourceUrl": "https://mobalytics.gg/poe-2/tier-list"
+        }
+      ]
+    },
+    {
+      "id": "mercenary",
+      "name": "Mercenary",
+      "isNewIn10": false,
+      "attributes": "Strength / Dexterity",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "Crossbow Gunner, Grenadier & Tactical Support",
+      "ascendancies": [
+        {
+          "name": "Gemling Legionnaire",
+          "identity": "Gem-scaling powerhouse dominating 1.0 with Oil Grenade crossbows (S-tier, 5% ladder share)."
+        },
+        {
+          "name": "Tactician",
+          "identity": "Budget-friendly tactical crossbow specialist with pin/crowd control and strong two-button bossing."
+        },
+        {
+          "name": "Witchhunter",
+          "identity": "Anti-caster/culling specialist using Permafrost Bolts and Sorcery Ward (cap reduced to 5,000 in 1.0)."
+        }
+      ],
+      "levelingTips": [
+        "Use Permafrost Bolts + Fragmentation Rounds early, then transition into Galvanic Shards, Stormblast Bolts, or Oil Grenade.",
+        "Always check vendors for high flat-damage crossbows and reload speed rolls (1.0.0c changed Explosive Shot quality to reload speed).",
+        "Keep moving while reloading and use dodge roll to reposition around bosses."
+      ],
+      "pros": [
+        "Gemling Legionnaire is S-tier across all five 1.0 lists and surged to 5% of the ladder (79% Oil Grenade).",
+        "Tactician is rated Easy and Low Budget with massive early boss damage and strong top-1,000 softcore presence (14.6%).",
+        "Shooter-style WASD movement + ranged kiting makes campaign bosses much safer."
+      ],
+      "cons": [
+        "Pin-immune endgame bosses reduce Tactician's defensive control in late maps.",
+        "Witchhunter's Sorcery Ward cap cut to 5,000 dropped it to C-tier on most lists (though Maxroll still rates it S)."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Oil Grenade Gemling Legionnaire",
+          "ascendancy": "Gemling Legionnaire",
+          "role": "Endgame Blaster / Bosser",
+          "tier": "S",
+          "keySkills": [
+            "Oil Grenade",
+            "Explosive Shot",
+            "Crossbow Skills"
+          ],
+          "summary": "S-tier on all five 1.0 tier lists; Gemling's gem quality and attribute perks turn Oil Grenade crossbows into a premier T15+ farmer.",
+          "creator": "MetaRoad / Mobalytics Consensus",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Permafrost & Stormblast Crossbow Tactician",
+          "ascendancy": "Tactician",
+          "role": "Budget League Starter",
+          "tier": "A",
+          "keySkills": [
+            "Permafrost Bolts",
+            "Fragmentation Rounds",
+            "Galvanic Shards",
+            "Stormblast Bolts"
+          ],
+          "summary": "Easy, low-budget two-button crossbow starter with heavy campaign and early-map boss damage.",
+          "creator": "Fubgun / Ruetoo / Cptn Garbage (Maxroll)",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Permafrost Bolt Witchhunter",
+          "ascendancy": "Witchhunter",
+          "role": "League Starter (Maxroll S-Pick)",
+          "tier": "C",
+          "keySkills": [
+            "Permafrost Bolts",
+            "Sorcery Ward",
+            "Culling Strike"
+          ],
+          "summary": "Ranked S by Maxroll for comfortable campaign and early mapping, though other lists rank it C after the Sorcery Ward cap change.",
+          "creator": "Woolie / Maxroll",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        }
+      ]
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "isNewIn10": false,
+      "attributes": "Dexterity",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "High-Speed Bow Marksman & Poison Specialist",
+      "ascendancies": [
+        {
+          "name": "Deadeye",
+          "identity": "Fastest bow mapper with Tailwind mobility and Ice Shot / Snipe freeze-and-shatter loops (7% ladder share)."
+        },
+        {
+          "name": "Pathfinder",
+          "identity": "Flask and poison master specializing in Gas Arrow explosions and flexible passive tree starts."
+        }
+      ],
+      "levelingTips": [
+        "Upgrade your bow every 8-10 levels via vendors or cheap 1-Exalt trades; flat physical and elemental damage on bows + quivers carry your DPS.",
+        "Ice Shot freezes entire packs safely while Snipe deletes campaign and map bosses without needing any unique items.",
+        "Stack Evasion and Movement Speed boots early; Ranger relies on speed and freeze/range to avoid hits."
+      ],
+      "pros": [
+        "Ice Shot Deadeye is S-tier (#4 ladder at 7%, 80% on Ice Shot) and requires zero uniques to clear endgame.",
+        "Gas Arrow Pathfinder is an A-tier poison powerhouse (Path Seeker fixed in 1.0.0c).",
+        "Unmatched mapping speed for farming Breaches, Towers, and Conquerors castles."
+      ],
+      "cons": [
+        "Low base Life pool means one-shots happen fast if Elemental Resistances drop below 75%.",
+        "Patch 1.0.0b removed damage from returning projectiles copied by Tornado Shot's tornados."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Ice Shot & Snipe Deadeye",
+          "ascendancy": "Deadeye",
+          "role": "League Starter / Speed Mapper",
+          "tier": "S",
+          "keySkills": [
+            "Ice Shot",
+            "Snipe",
+            "Freezing Mark"
+          ],
+          "summary": "Top softcore bow starter with zero required uniques. Freezes whole screens with Ice Shot and chunks bosses with Snipe.",
+          "creator": "Fubgun / aer0 (Maxroll)",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Gas Arrow Pathfinder",
+          "ascendancy": "Pathfinder",
+          "role": "Poison Mapper / All-Rounder",
+          "tier": "A",
+          "keySkills": [
+            "Gas Arrow",
+            "Poison Proliferation",
+            "Flask Tech"
+          ],
+          "summary": "Smooth poison bow mapper that melts dense packs; benefited from the 1.0.0c Path Seeker fix.",
+          "creator": "Fubgun / MetaRoad Consensus",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Lightning Arrow Deadeye",
+          "ascendancy": "Deadeye",
+          "role": "Fast Endgame Mapper",
+          "tier": "A",
+          "keySkills": [
+            "Lightning Arrow",
+            "Lightning Rod",
+            "Tailwind"
+          ],
+          "summary": "Classic shock-and-chain bow mapper run by 14% of Deadeyes for ultra-fast map clearing.",
+          "creator": "Mobalytics / Maxroll",
+          "sourceUrl": "https://mobalytics.gg/poe-2/builds"
+        }
+      ]
+    },
+    {
+      "id": "witch",
+      "name": "Witch",
+      "isNewIn10": false,
+      "attributes": "Intelligence",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "Minion Commander, Chaos DoT & Occult Caster",
+      "ascendancies": [
+        {
+          "name": "Infernalist",
+          "identity": "Premier minion and hellhound/fire occultist; S-tier (#4 tied ladder at 7%) and led early HC ladder."
+        },
+        {
+          "name": "Lich",
+          "identity": "Calm, low-budget Chaos DoT master (Essence Drain / Contagion) with Abyssal Lich alternate path."
+        },
+        {
+          "name": "Blood Mage",
+          "identity": "Life-cost spellcaster currently struggling in 1.0 (D-tier) after crit damage nerfs."
+        }
+      ],
+      "levelingTips": [
+        "Pick up +Level to Minion or Chaos Spell Skills on wands/sceptres and stack Spirit on chest/amulet/sceptre for extra summons.",
+        "Essence Drain + Contagion on Lich spreads across entire rooms with zero crit investment and very low gear pressure.",
+        "Collect all +100 permanent Spirit bonuses (Acts 1, 3, 5) immediately so your minion army or aura setup stays maxed."
+      ],
+      "pros": [
+        "Minion Infernalist is S-tier (7% ladder share) and super safe because minions body-block and deal damage while you dodge.",
+        "ED/Contagion Lich is one of the cheapest, calmest league starters in 1.0.",
+        "Energy Shield scaling gives massive effective HP in late maps."
+      ],
+      "cons": [
+        "ED/Contagion Lich has slower single-target boss kill times compared to trap or grenade builds.",
+        "Blood Mage lost crit damage in 1.0 and is widely rated D-tier (skip unless buff-patched)."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Minion Army Infernalist",
+          "ascendancy": "Infernalist",
+          "role": "League Starter / Safe Endgame",
+          "tier": "S",
+          "keySkills": [
+            "Skeletal Minions",
+            "Lightning Minions",
+            "Infernal Hellhound"
+          ],
+          "summary": "Raised to S-tier by ladder performance (7% share) and Maxroll's Dec 13 update. Safe, comfortable, and scales strongly with +Minion Level and Spirit.",
+          "creator": "GhazzyTV / Maxroll / Fubgun",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Essence Drain & Contagion Lich",
+          "ascendancy": "Lich",
+          "role": "Budget League Starter / SSF",
+          "tier": "A",
+          "keySkills": [
+            "Essence Drain",
+            "Contagion",
+            "Despair"
+          ],
+          "summary": "Calm, cheap Chaos DoT starter requiring zero crit or uniques. Spreads smoothly across packs while you focus on dodging.",
+          "creator": "DEADRABB1T / Ronarray / Fubgun",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        }
+      ]
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "isNewIn10": false,
+      "attributes": "Strength",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "Heavy Slam, Shield Wall & Armour Juggernaut",
+      "ascendancies": [
+        {
+          "name": "Titan",
+          "identity": "Heavy stun and slam powerhouse (Boneshatter / Earthshatter); #1 Hardcore ascendancy (12.5%) and #2 SSF (19.5%)."
+        },
+        {
+          "name": "Warbringer",
+          "identity": "Most improved ascendancy in 1.0; excels at Shield Wall, Armour Break, and warcry explosions."
+        },
+        {
+          "name": "Smith of Kitava",
+          "identity": "Fire-forged melee specialist running Cyclone and custom armour crafting perks."
+        }
+      ],
+      "levelingTips": [
+        "Focus on high-damage two-handed maces (for Titan slams) or high-armour shields (for Warbringer Shield Wall).",
+        "Pair Leap Slam / Boneshatter with Infernal Cry (used by 12% of the entire 1.0 ladder) to detonate stunned packs.",
+        "Stack Life, Armour, and Stun Threshold; Warrior shines in Hardcore and SSF because it needs no uniques."
+      ],
+      "pros": [
+        "Boneshatter Titan requires zero uniques and dominates Hardcore (12.5%) and SSF (19.5%).",
+        "Shield Wall Warbringer is one of Maxroll's three S-tier league starters for 1.0.",
+        "Forgiving defenses make 3rd and 4th Ascendancy trials far less stressful."
+      ],
+      "cons": [
+        "Slower raw movement and attack animations than Ranger or Shadow.",
+        "Smith of Kitava Cyclone sits in C-tier until weapon/Cyclone buffs land."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Boneshatter & Earthshatter Titan",
+          "ascendancy": "Titan",
+          "role": "League Starter / SSF / Hardcore",
+          "tier": "A",
+          "keySkills": [
+            "Boneshatter",
+            "Earthshatter",
+            "Leap Slam",
+            "Infernal Cry"
+          ],
+          "summary": "Easy, low-budget melee slammer requiring zero uniques. Dominates SSF (19.5%) and Hardcore (12.5%) ladders with massive stuns and late-game scaling.",
+          "creator": "Zizaran / Cptn Garbage (Maxroll)",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Shield Wall & Armour Break Warbringer",
+          "ascendancy": "Warbringer",
+          "role": "League Starter / Tanky Bosser",
+          "tier": "A",
+          "keySkills": [
+            "Shield Wall",
+            "Armour Break",
+            "Warcries"
+          ],
+          "summary": "Maxroll S-tier league starter and most improved ascendancy in 1.0, pairing explosive Armour Break damage with near-unkillable shield defenses.",
+          "creator": "Maxroll / Mobalytics",
+          "sourceUrl": "https://mobalytics.gg/poe-2/warrior-builds"
+        }
+      ]
+    },
+    {
+      "id": "huntress",
+      "name": "Huntress",
+      "isNewIn10": false,
+      "attributes": "Dexterity",
+      "difficulty": "Intermediate",
+      "archetype": "Spear Hybrid, Companion Zoo & Ritualist",
+      "ascendancies": [
+        {
+          "name": "Spirit Walker",
+          "identity": "Beastmaster companion zoo specialist; one of Maxroll's three S-tier 1.0 league starters with strong bossing."
+        },
+        {
+          "name": "Amazon",
+          "identity": "Crit spear hybrid keeping flat critical chance on its accuracy node, rare in 1.0 after the crit overhaul."
+        },
+        {
+          "name": "Ritualist",
+          "identity": "Ring/charm/thorns specialist with polarized ratings (Maxroll A, Mobalytics D, yet #1 in SC top-1,000 sample at 18.4%)."
+        }
+      ],
+      "levelingTips": [
+        "Spirit Walker players should grab companion/minion nodes early and collect all +100 permanent Spirit bonuses.",
+        "Amazon players should stack Accuracy on spear/gloves/rings to convert into flat Critical Strike Chance for Lightning Spear.",
+        "Use spear throws for safe ranged clear and melee parries/strikes only when enemies are staggered."
+      ],
+      "pros": [
+        "Spirit Walker Minion Zoo is a Maxroll S-tier league starter with top-notch boss DPS.",
+        "Amazon retains rare flat base crit scaling after 1.0's crit overhaul.",
+        "Ritualist scales extraordinarily well with endgame jewelry in Softcore trade."
+      ],
+      "cons": [
+        "Spirit Walker received defensive nerfs in 1.0, requiring careful positioning.",
+        "Ritualist's Thorns/jewelry scaling is polarizing and weak on zero budget."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Minion Zoo Spirit Walker",
+          "ascendancy": "Spirit Walker",
+          "role": "League Starter / Bosser",
+          "tier": "A",
+          "keySkills": [
+            "Companion Zoo",
+            "Beastmaster Minions",
+            "Spirit Buffs"
+          ],
+          "summary": "One of Maxroll's three S-tier 1.0 starters (3% overall ladder). Melts bosses with a companion army while letting you focus on dodging.",
+          "creator": "CaptainLance9 / Maxroll",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Lightning Spear Amazon",
+          "ascendancy": "Amazon",
+          "role": "Crit Hybrid Mapper",
+          "tier": "A",
+          "keySkills": [
+            "Lightning Spear",
+            "Accuracy-to-Crit",
+            "Spear Throw"
+          ],
+          "summary": "A-tier across all five launch lists. Uses Amazon's accuracy-to-flat-crit node for snappy shock-and-crit clear.",
+          "creator": "Crouching_Tuna (Maxroll)",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Thorns / Endgame Jewelry Ritualist",
+          "ascendancy": "Ritualist",
+          "role": "High-Investment Softcore",
+          "tier": "C",
+          "keySkills": [
+            "Thorns",
+            "Extra Ring / Charm Scaling"
+          ],
+          "summary": "Polarizing ascendancy (Maxroll A, Mobalytics D) that struggles on starter gear but led Output Lag's Dec 16 softcore top-1,000 sample (18.4%) with endgame jewelry.",
+          "creator": "Maxroll / Softcore Ladder",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        }
+      ]
+    },
+    {
+      "id": "druid",
+      "name": "Druid",
+      "isNewIn10": false,
+      "attributes": "Strength / Intelligence",
+      "difficulty": "Beginner-Friendly",
+      "archetype": "Nature Spellcaster & Primal Shapeshifter",
+      "ascendancies": [
+        {
+          "name": "Oracle",
+          "identity": "Ranged nature caster specializing in Entangle and Thrashing Vines; Easy and low-budget starter."
+        },
+        {
+          "name": "Shaman",
+          "identity": "Bear shapeshift and Volcano elemental bruiser blending melee slams with erupting spells."
+        }
+      ],
+      "levelingTips": [
+        "Plant Oracle (Entangle + Thrashing Vines) is one of the easiest, most relaxed campaign builds in 1.0.",
+        "Stack +Level to Spell/Nature Skills on staves or wands + focus, and layer Armour/Energy Shield hybrid gear.",
+        "Shaman players should note that 1.0 belts provide fewer charm slots, so prioritize the Act 2 Valley of the Titans +1 Charm Slot bonus."
+      ],
+      "pros": [
+        "Plant Oracle is rated Easy and Low Budget across consensus lists with smooth ranged kiting.",
+        "Flexible STR/INT tree gives easy access to both Armour and Energy Shield defenses.",
+        "Shaman offers satisfying Bear + Volcano hybrid gameplay."
+      ],
+      "cons": [
+        "Plant Oracle falls off slightly in ultra-juiced T16/pinnacle DPS compared to S-tier trap/grenade builds.",
+        "Lower overall ladder share (~1% each) means fewer specialized endgame crafting guides."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Plant Spells Oracle (Entangle / Thrashing Vines)",
+          "ascendancy": "Oracle",
+          "role": "Beginner League Starter / Campaign & Early Maps",
+          "tier": "A",
+          "keySkills": [
+            "Entangle",
+            "Thrashing Vines",
+            "Nature Spells"
+          ],
+          "summary": "Rated Easy and Low Budget. Reliable ranged nature spells carry Acts 1-6 and early-to-mid Atlas with minimal gear pressure.",
+          "creator": "Raxxanterax / DEADRABB1T (Mobalytics)",
+          "sourceUrl": "https://mobalytics.gg/poe-2/druid-builds"
+        },
+        {
+          "name": "Bear & Volcano Shaman",
+          "ascendancy": "Shaman",
+          "role": "Shapeshift Elemental Bruiser",
+          "tier": "B",
+          "keySkills": [
+            "Bear Form",
+            "Volcano",
+            "Primal Slams"
+          ],
+          "summary": "Hybrid shapeshift bruiser pairing Bear melee slams with Volcano eruptions for solid mid-tier mapping.",
+          "creator": "Mobalytics Druid Guides",
+          "sourceUrl": "https://mobalytics.gg/poe-2/druid-builds"
+        }
+      ]
+    },
+    {
+      "id": "sorceress",
+      "name": "Sorceress",
+      "isNewIn10": false,
+      "attributes": "Intelligence",
+      "difficulty": "Advanced",
+      "archetype": "Elemental Spellcaster, Time Mage & Djinn Summoner",
+      "ascendancies": [
+        {
+          "name": "Stormweaver",
+          "identity": "High-ceiling elemental screen clearer (Spark, Comet, Orb of Storms) with mana-stacking potential."
+        },
+        {
+          "name": "Disciple of Varashta",
+          "identity": "Safer Djinn minion and plant-casting ascendancy suited for cautious/Hardcore progression."
+        },
+        {
+          "name": "Chronomancer",
+          "identity": "Time-manipulation caster (Snap, Comet, cooldown resets) sitting in C-tier in 1.0."
+        }
+      ],
+      "levelingTips": [
+        "Hunt town vendors every level for +Level to Lightning/Cold/All Spell Skills on wands, staves, and foci.",
+        "Mana sustain is Sorceress's biggest early hurdle: take Mana Regeneration nodes and consider the Act 3 Venom Crypts +25% Mana Regen choice.",
+        "Watch out for known Orb of Storms crash reports being investigated in early 1.0 patches."
+      ],
+      "pros": [
+        "Stormweaver has huge screen-wide clear speed and a high endgame scaling ceiling (climbed from 1% to 3% ladder share).",
+        "Disciple of Varashta offers a safer minion-backed route for Hardcore players.",
+        "Pure INT scaling grants huge Energy Shield pools late-game."
+      ],
+      "cons": [
+        "Rated B-tier and Hard for 1.0 league start compared to traps, bows, or melee bruisers.",
+        "Chronomancer only received bug fixes in 1.0 and lags behind in raw DPS."
+      ],
+      "bestBuilds": [
+        {
+          "name": "Spark & Comet Stormweaver",
+          "ascendancy": "Stormweaver",
+          "role": "Endgame Screen Clearer",
+          "tier": "B",
+          "keySkills": [
+            "Spark",
+            "Comet",
+            "Orb of Storms"
+          ],
+          "summary": "High-ceiling elemental caster with screen-wide Spark clear and Comet boss nukes; harder to league-start than S/A picks but scales strongly with gear.",
+          "creator": "anime princess / Scorpius",
+          "sourceUrl": "https://pathofexile2guide.com/league-starters/"
+        },
+        {
+          "name": "Djinn Minions Disciple of Varashta",
+          "ascendancy": "Disciple of Varashta",
+          "role": "Safe / Hardcore Caster-Summoner",
+          "tier": "B",
+          "keySkills": [
+            "Djinn Minions",
+            "Plant Spells"
+          ],
+          "summary": "Safer Sorceress variant leveraging Djinn summons for steady progression and Hardcore survivability.",
+          "creator": "ConquestCapped / Mobalytics",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        },
+        {
+          "name": "Snap & Comet Chronomancer",
+          "ascendancy": "Chronomancer",
+          "role": "Utility / Cooldown Caster",
+          "tier": "C",
+          "keySkills": [
+            "Snap",
+            "Comet",
+            "Time Freeze"
+          ],
+          "summary": "Crowd-control and cooldown-reset spellcaster; fun utility but lower raw damage in 1.0.",
+          "creator": "Mobalytics Community",
+          "sourceUrl": "https://pathofexile2guide.com/builds/"
+        }
+      ]
+    }
+  ],
+  "secretQuestsAndBonuses": [
+    {
+      "act": 1,
+      "zone": "Clearfell",
+      "areaLevel": 2,
+      "name": "Beira of the Rotten Pack",
+      "type": "Optional Boss",
+      "reward": "+10% Cold Resistance (Head of the Winter Wolf)",
+      "rewardCategory": "Resistance",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Find and kill Beira of the Rotten Pack in Clearfell and consume the Head of the Winter Wolf."
+    },
+    {
+      "act": 1,
+      "zone": "Hunting Grounds",
+      "areaLevel": 10,
+      "name": "The Crowbell",
+      "type": "Optional Boss",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Track and defeat The Crowbell in Hunting Grounds to receive the Book of Specialisation."
+    },
+    {
+      "act": 1,
+      "zone": "Freythorn",
+      "areaLevel": 11,
+      "name": "The King in the Mists",
+      "type": "Optional Boss / Ritual",
+      "reward": "+30 Maximum Spirit (Gembloom Skull)",
+      "rewardCategory": "Spirit",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Complete the Ritual altars in Freythorn, defeat The King in the Mists, and consume the Gembloom Skull."
+    },
+    {
+      "act": 1,
+      "zone": "Ogham Farmlands",
+      "areaLevel": 12,
+      "name": "Una's Lute",
+      "type": "Side Quest",
+      "reward": "+2 Weapon Set Passive Skill Points (Book of Specialisation)",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Loot Una's Lute from the hut in Ogham Farmlands and return it to Una in Clearfell Encampment."
+    },
+    {
+      "act": 1,
+      "zone": "Ogham Village",
+      "areaLevel": 13,
+      "name": "Finding the Forge (Renly's Tools)",
+      "type": "Side Quest / Unlock",
+      "reward": "Unlocks the Salvage Bench",
+      "rewardCategory": "Unlock",
+      "missableOrChoice": "Essential Unlock",
+      "howToGet": "Recover Renly's Smithing Tools in Ogham Village and turn them in to Renly in town."
+    },
+    {
+      "act": 1,
+      "zone": "Ogham Manor",
+      "areaLevel": 15,
+      "name": "Candlemass, the Living Rite",
+      "type": "Optional Boss",
+      "reward": "+20 Maximum Life (Candlemass' Essence)",
+      "rewardCategory": "Life",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Activate the shrine in Ogham Manor, defeat Candlemass, and consume Candlemass' Essence."
+    },
+    {
+      "act": 2,
+      "zone": "Mawdun Mine",
+      "areaLevel": 18,
+      "name": "Free Risu",
+      "type": "Side Encounter",
+      "reward": "Frees Risu to join the Ardura Caravan",
+      "rewardCategory": "Unlock",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Rescue Risu inside Mawdun Mine."
+    },
+    {
+      "act": 2,
+      "zone": "Keth",
+      "areaLevel": 21,
+      "name": "Kabala, Constrictor Queen",
+      "type": "Optional Boss",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Find and defeat Kabala, Constrictor Queen in Keth."
+    },
+    {
+      "act": 2,
+      "zone": "Valley of the Titans",
+      "areaLevel": 21,
+      "name": "Ancient Vows (Kabala & Sun Clan Relics)",
+      "type": "Side Quest / Altar",
+      "reward": "+1 Charm Slot + choice of 30% Charm Charges Gained OR 30% Charm Effect Duration",
+      "rewardCategory": "Charm Slot",
+      "missableOrChoice": "Swappable Choice at Altar",
+      "howToGet": "Loot Kabala Clan Relic (Keth) and Sun Clan Relic (Bone Pits), place both on the medallion altar in Valley of the Titans."
+    },
+    {
+      "act": 2,
+      "zone": "The Well of Souls",
+      "areaLevel": 22,
+      "name": "Well of Souls",
+      "type": "Side Unlock",
+      "reward": "Unlocks revealing Desecrated modifiers (Abyss crafting)",
+      "rewardCategory": "Unlock",
+      "missableOrChoice": "Essential Unlock",
+      "howToGet": "Visit The Well of Souls in Act 2 to enable Abyss Desecrated modifier unveiling."
+    },
+    {
+      "act": 2,
+      "zone": "Trial of the Sekhemas",
+      "areaLevel": 22,
+      "name": "First Ascendancy Trial",
+      "type": "Ascendancy Trial",
+      "reward": "Unlocks your Ascendancy Class & first 2 Ascendancy Points",
+      "rewardCategory": "Ascendancy",
+      "missableOrChoice": "Required for Ascendancy",
+      "howToGet": "Use Balbala's Barya at the Relic Altar in Trial of the Sekhemas and defeat Rattlecage."
+    },
+    {
+      "act": 2,
+      "zone": "Deshar",
+      "areaLevel": 28,
+      "name": "Tradition's Toll (Final Letter)",
+      "type": "Side Quest",
+      "reward": "+2 Weapon Set Passive Skill Points (Book of Specialisation)",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Find the Fallen Dekhara corpse in Deshar, loot the Final Letter, and deliver it to Shambrin on the Caravan."
+    },
+    {
+      "act": 2,
+      "zone": "The Spires of Deshar",
+      "areaLevel": 30,
+      "name": "Sisters of Garukhan Shrine",
+      "type": "Hidden Shrine",
+      "reward": "+10% Lightning Resistance",
+      "rewardCategory": "Resistance",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Locate and click the Sisters of Garukhan shrine inside The Spires of Deshar."
+    },
+    {
+      "act": 3,
+      "zone": "Jungle Ruins",
+      "areaLevel": 34,
+      "name": "Mighty Silverfist",
+      "type": "Optional Boss",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Explore Jungle Ruins and defeat the giant ape boss Mighty Silverfist."
+    },
+    {
+      "act": 3,
+      "zone": "The Venom Crypts",
+      "areaLevel": 35,
+      "name": "Slithering Dead (Venom Draught)",
+      "type": "Side Quest / Permanent Choice",
+      "reward": "Choose 1: +25% Stun Threshold, +30% Elemental Ailment Threshold, OR +25% Mana Regeneration Rate",
+      "rewardCategory": "Permanent Choice",
+      "missableOrChoice": "PERMANENT ONE-TIME CHOICE",
+      "howToGet": "Find the Corpse-snake Venom in The Venom Crypts and hand it to Servi in town. Choose carefully!"
+    },
+    {
+      "act": 3,
+      "zone": "Jiquani's Machinarium",
+      "areaLevel": 37,
+      "name": "Blackjaw, the Remnant",
+      "type": "Optional Boss",
+      "reward": "+10% Fire Resistance (The Flame Core)",
+      "rewardCategory": "Resistance",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Use a Small Soul Core to open the side room in Jiquani's Machinarium, kill Blackjaw, and consume The Flame Core."
+    },
+    {
+      "act": 3,
+      "zone": "The Temple of Chaos",
+      "areaLevel": 38,
+      "name": "Trial of Chaos",
+      "type": "Ascendancy Trial",
+      "reward": "Second Ascendancy Trial path (grants Ascendancy Points)",
+      "rewardCategory": "Ascendancy",
+      "missableOrChoice": "Required for Ascendancy",
+      "howToGet": "Bring an Inscribed Ultimatum (Chimeral Inscribed Ultimatum) to The Temple of Chaos and clear 4 rooms."
+    },
+    {
+      "act": 3,
+      "zone": "The Azak Bog",
+      "areaLevel": 40,
+      "name": "Ignagduk, the Bog Witch",
+      "type": "Optional Boss",
+      "reward": "+30 Maximum Spirit (Gemrot Skull)",
+      "rewardCategory": "Spirit",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Find and defeat Ignagduk, the Bog Witch in The Azak Bog and consume the Gemrot Skull."
+    },
+    {
+      "act": 3,
+      "zone": "The Molten Vault",
+      "areaLevel": 41,
+      "name": "Treasures of Utzaal (Oswald's Hammer)",
+      "type": "Optional Boss / Unlock",
+      "reward": "Artificer's Orb + Unlocks the Forgemaster's Reforging Bench (3-to-1)",
+      "rewardCategory": "Unlock",
+      "missableOrChoice": "Essential Unlock",
+      "howToGet": "Defeat Mektul, the Forgemaster in The Molten Vault, loot the Hammer of Kamasa, and return it to Oswald."
+    },
+    {
+      "act": 3,
+      "zone": "Aggorat",
+      "areaLevel": 44,
+      "name": "Blood Sacrifice Altar",
+      "type": "Hidden Altar",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Farm a Sacrificial Heart from Vaal mobs in Utzaal/Aggorat, place it on the Blood Sacrifice altar in Aggorat, and stab it with the dagger."
+    },
+    {
+      "act": 4,
+      "zone": "Whakapanu Island",
+      "areaLevel": 46,
+      "name": "Tribal Medicine (Shark Fin)",
+      "type": "Side Quest / Choice",
+      "reward": "Choose: 30% increased Armour/Evasion/ES OR Hybrid Defence set (15% Armour to Ele, 12% Evasion Deflection, 12% faster ES recharge)",
+      "rewardCategory": "Permanent Choice",
+      "missableOrChoice": "Choice (check build defense)",
+      "howToGet": "Bring the Shark Fin from Whakapanu Island to Kaimana."
+    },
+    {
+      "act": 4,
+      "zone": "Abandoned Prison",
+      "areaLevel": 46,
+      "name": "Goddess of Justice Chapel",
+      "type": "Hidden Shrine / Choice",
+      "reward": "Choose: 30% increased Life Recovery from Flasks OR 30% increased Mana Recovery from Flasks",
+      "rewardCategory": "Choice",
+      "missableOrChoice": "Swappable by revisiting",
+      "howToGet": "Loot the Chapel Key from Spined Necromancers in Abandoned Prison and interact with the Goddess of Justice."
+    },
+    {
+      "act": 4,
+      "zone": "Eye of Hinekora",
+      "areaLevel": 46,
+      "name": "Navali's Rest (Silent Hall)",
+      "type": "Hidden Shrine",
+      "reward": "+5% Increased Maximum Mana",
+      "rewardCategory": "Mana",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Enter the Silent Hall in Eye of Hinekora and pay respects to Navali."
+    },
+    {
+      "act": 4,
+      "zone": "Journey's End",
+      "areaLevel": 47,
+      "name": "Dark Mists (Mist-Shrouded Tome)",
+      "type": "Side Quest",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit; note: some guides cross-list Isle of Kin Blind Beast)",
+      "howToGet": "Kill Hartlin, obtain Verisium Spikes from Dannig, free Freya, and defeat Omniphobia for the Mist-Shrouded Tome."
+    },
+    {
+      "act": 4,
+      "zone": "Halls of the Dead",
+      "areaLevel": 47,
+      "name": "Trial of the Ancestors (Yama)",
+      "type": "Optional Boss / Trial",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Defeat Yama and complete the Trial of the Ancestors in Halls of the Dead."
+    },
+    {
+      "act": 4,
+      "zone": "Halls of the Dead",
+      "areaLevel": 47,
+      "name": "Three Ancestral Tattoos",
+      "type": "Permanent Choices",
+      "reward": "3 Tattoos: Ngamahu (+5% Fire Res OR +5 STR), Tasalio (+5% Cold Res OR +5 INT), Tawhoa (+5% Lightning Res OR +5 DEX)",
+      "rewardCategory": "Resistance",
+      "missableOrChoice": "PERMANENT CHOICES (pick Res for most builds)",
+      "howToGet": "Complete the three ancestral tattoo shrines in Halls of the Dead."
+    },
+    {
+      "act": 5,
+      "zone": "The Cisterns",
+      "areaLevel": 55,
+      "name": "Restoring the Supply (Mysterious Vial)",
+      "type": "Side Quest",
+      "reward": "+5% Increased Maximum Life",
+      "rewardCategory": "Life",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Destroy the Roach Nests on the Waterwheel in The Cisterns, then drink the Mysterious Vial from Elwynian."
+    },
+    {
+      "act": 5,
+      "zone": "The Grand Arena",
+      "areaLevel": 56,
+      "name": "Dear Veronica (Thrax)",
+      "type": "Side Quest / Boss",
+      "reward": "+2 Weapon Set Passive Skill Points (Book of Specialisation)",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Defeat Thrax in The Grand Arena and return Veronica to the Hideaway."
+    },
+    {
+      "act": 5,
+      "zone": "Blighted Crypt",
+      "areaLevel": 58,
+      "name": "The Blighted (Heart of the Blight)",
+      "type": "Optional Boss",
+      "reward": "+40 Maximum Spirit (Gemcrust Skull)",
+      "rewardCategory": "Spirit",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Destroy the Heart of the Blight in Blighted Crypt and consume the Gemcrust Skull (brings campaign Spirit total to +100)."
+    },
+    {
+      "act": 5,
+      "zone": "Den of Pleasure",
+      "areaLevel": 59,
+      "name": "Pleasure and Pain (Armando)",
+      "type": "Optional Boss",
+      "reward": "+2 Weapon Set Passive Skill Points (Book of Specialisation)",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Find and defeat Armando inside Den of Pleasure."
+    },
+    {
+      "act": 6,
+      "zone": "Oriana's Dream",
+      "areaLevel": 63,
+      "name": "The Edge of Oblivion (Oriana)",
+      "type": "Optional Boss",
+      "reward": "+2 Weapon Set Passive Skill Points",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Missable (can revisit)",
+      "howToGet": "Defeat Oriana in the Church of the Fractured inside Oriana's Dream."
+    },
+    {
+      "act": 6,
+      "zone": "The Ziggurat Refuge",
+      "areaLevel": 65,
+      "name": "Doryani's Campaign Completion",
+      "type": "Campaign Epilogue",
+      "reward": "+2 Weapon Set Passive Skill Points (reported by Maxroll; confirm with Doryani)",
+      "rewardCategory": "Passive Points",
+      "missableOrChoice": "Talk to Doryani after Act 6",
+      "howToGet": "Speak to Doryani at The Ziggurat Refuge upon completing Act 6 to claim final passive points and your first T1 Waystone."
+    }
+  ],
+  "stashGuide": {
+    "buyPriority": [
+      {
+        "rank": 1,
+        "tabName": "Currency Stash Tab",
+        "costPoints": 75,
+        "salePriceNote": "60 pts on sale (10 pts = $1 USD)",
+        "why": "Holds every stackable orb and shard in dedicated slots; saves more stash space per point than any other tab.",
+        "whoNeedsIt": "Everyone (Absolute #1 must-buy)"
+      },
+      {
+        "rank": 2,
+        "tabName": "Merchant's Tab (Trade) OR Map/Waystone Tab (SSF/Mappers)",
+        "costPoints": 40,
+        "salePriceNote": "Merchant's: 40 pts (6 for 200) | Map Tab: 150 pts",
+        "why": "Merchant's Tab enables offline asynchronous selling to other players (essential for Trade League). Map Tab holds hundreds of Waystones organized by tier (essential once mapping daily).",
+        "whoNeedsIt": "Trade League: Merchant's Tab #2, Map #3. SSF: skip Merchant's, buy Map Tab #2."
+      },
+      {
+        "rank": 3,
+        "tabName": "Premium Quad Stash Tab",
+        "costPoints": 150,
+        "salePriceNote": "120 pts on sale",
+        "why": "4x normal tab area; the gold-standard dump tab for fast map-blasting sessions and batch regex sorting.",
+        "whoNeedsIt": "Active Endgame Mappers"
+      },
+      {
+        "rank": 4,
+        "tabName": "Fragment Stash Tab",
+        "costPoints": 75,
+        "salePriceNote": "Discounted on 3-week stash sales",
+        "why": "Stores Breach/Simulacrum splinters, Crisis Fragments, Precursor Tablets, and boss keys cleanly.",
+        "whoNeedsIt": "Mid-to-Late Endgame Farmers"
+      },
+      {
+        "rank": 5,
+        "tabName": "Augment Stash Tab",
+        "costPoints": 50,
+        "salePriceNote": "Discounted on stash sales",
+        "why": "Dedicated storage for Runes, Soul Cores, and socketable augments.",
+        "whoNeedsIt": "Frequent Crafters & Alts"
+      },
+      {
+        "rank": 6,
+        "tabName": "Gem, Essence, Flask, League Tabs (40 pts each) & Unique Collection (140 pts)",
+        "costPoints": 40,
+        "salePriceNote": "40 pts each (Breach/Ritual/Delirium/Expedition/Abyss/Gem/Essence/Flask); Unique 140 pts",
+        "why": "Quality-of-life tabs once you farm specific mechanics heavily or collect leveling uniques.",
+        "whoNeedsIt": "Optional / Heavy Farmers"
+      }
+    ],
+    "recommendedLayout": [
+      {
+        "order": 1,
+        "tabOrFolder": "$ DUMP (Quad Tab)",
+        "color": "Bright Yellow",
+        "affinity": "None (stay on this tab while mapping)",
+        "purpose": "Ctrl+Click all non-affinity loot here between maps so you re-enter the next map in under 10 seconds."
+      },
+      {
+        "order": 2,
+        "tabOrFolder": "Folder: CORE (Currency, Fragments, Maps, Augments)",
+        "color": "Gold / Blue",
+        "affinity": "Currency, Map, Fragment, Augment",
+        "purpose": "Auto-sorted via Tab Affinities whenever you Ctrl+Click from inventory (use Ctrl+Shift+Click to override affinity)."
+      },
+      {
+        "order": 3,
+        "tabOrFolder": "Folder: CRAFT & GEMS (Gems, Essences, Flasks, Crafting Bases)",
+        "color": "Teal / Green",
+        "affinity": "Gem, Essence, Flask",
+        "purpose": "Holds uncut skill/support gems, high-ilvl crafting bases, Omens, and 3-to-1 Reforging jewelry."
+      },
+      {
+        "order": 4,
+        "tabOrFolder": "Folder: TRADE (Merchant's Tabs: 1ex, 5ex, 20ex, Big Ticket)",
+        "color": "Orange / Red",
+        "affinity": "None",
+        "purpose": "Priced asynchronous selling tabs; rotate unsold items down one price tier every 1-2 days."
+      },
+      {
+        "order": 5,
+        "tabOrFolder": "Folder: ARCHIVE (Uniques, Leveling Gear, Alt Gear)",
+        "color": "Brown / Purple",
+        "affinity": "Unique",
+        "purpose": "Tucked out of the way for twink leveling gear and unique collections."
+      }
+    ],
+    "dumpWorkflow": [
+      "1. Enable Tab Affinities in Stash Options and assign Currency, Map, Fragment, Gem, Essence, Flask, and Unique affinities to their dedicated tabs (keep Affinity Auto-Navigation OFF so your screen stays on your Dump Tab).",
+      "2. Pre-roll 5-10 Waystones in advance (Alchemy/Regal/Exalt + Tablets) and place them in your inventory or a dedicated prep row.",
+      "3. Blast maps back-to-back: open stash on your Quad Dump Tab, Ctrl+Click your entire inventory (affinity items auto-sort to their tabs; gear/rares land in Dump), grab the next Waystone, and go.",
+      "4. Once the Dump Tab is 80%+ full, take a 5-minute cleanup break: type regex searches in the stash filter bar (e.g., high life/ES, movement speed, +skill levels, high resistances).",
+      "5. Price-check hits with Exiled Exchange 2 (Ctrl+D) and drop sellables into your Merchant's Tabs; dump socketed/quality junk at the Salvage Bench, 3-to-1 reforge bad rare rings/amulets, and vendor the rest for Gold."
+    ],
+    "salvageVsDisenchantVsVendor": [
+      {
+        "itemType": "Any item with Rune Sockets or Quality (White/Blue/Yellow)",
+        "action": "Salvage Bench (1st Stop)",
+        "output": "Artificer's Shards, Whetstones, Armourer's Scraps, recovered Runes",
+        "whenToPivot": "Never skip until you have a huge stockpile of Artificer's Orbs."
+      },
+      {
+        "itemType": "Unwanted Rares (Yellow) with NO sockets/quality",
+        "action": "Disenchant (Acts 1-4) -> Vendor (Late)",
+        "output": "Regal Shards (10 = 1 Regal Orb) or Gold",
+        "whenToPivot": "Switch to selling to Vendor for Gold once Regal Orbs are plentiful."
+      },
+      {
+        "itemType": "Normal (White) or Magic (Blue) items with NO sockets/quality",
+        "action": "Sell to Vendor for Gold",
+        "output": "Gold (for vendor checks, passive respecs, trade fees, Conquerors troops)",
+        "whenToPivot": "Never waste clicks disenchanting whites/blues for Transmutation Shards."
+      },
+      {
+        "itemType": "Bad Uniques (no trade value)",
+        "action": "Disenchant",
+        "output": "Chance Shards (10 = 1 Orb of Chance)",
+        "whenToPivot": "Check price with Exiled Exchange 2 first before disenchanting."
+      },
+      {
+        "itemType": "3x Uncorrupted Rare Rings/Amulets or 3x Same-Tier Waystones",
+        "action": "Reforging Bench (Act 3 Molten Vault)",
+        "output": "1 freshly rolled Rare of same base OR 1 Waystone of +1 higher tier",
+        "whenToPivot": "Always batch-reforge excess low-tier Waystones and junk jewelry."
+      }
+    ],
+    "platformAndSaleNotes": [
+      "New accounts start with 4 free normal stash tabs, which is enough to finish Acts 1-6.",
+      "Stash tab sales run roughly every 3 weeks (and during major launches: 1.0 launch had Currency at 60 pts and Quad at 120 pts). Wait for a sale weekend when possible.",
+      "Merchant's Tab rules: buyers pay an extra Gold tax that does not go to you; stackable currency cannot be listed (use Currency Exchange). Premium tabs bought before Aug 29, 2025 can convert to Merchant's Tabs; Quad tabs cannot.",
+      "PC and Xbox share purchased stash tabs on the same linked account. PlayStation tabs stay locked to PlayStation (PC/Xbox tabs appear as remove-only on PS5)."
+    ]
+  },
+  "dosAndDonts": [
+    {
+      "category": "Campaign & Leveling",
+      "do": "Check town vendors after every single level-up with a quick regex search for Movement Speed boots, high-DPS weapons, and +Skill Level caster gear.",
+      "dont": "Don't sprint into enemy packs or skip the Act 1 Renly Salvage Bench quest and Act 1/3/5 Spirit bosses.",
+      "why": "Vendors refresh every level and outperform random ground drops; getting hit while sprinting knocks you down, and missing Spirit/passive quests permanently weakens your character until you backtrack."
+    },
+    {
+      "category": "Campaign & Leveling",
+      "do": "Install NeverSink's loot filter via FilterBlade before Act 2 and immediately use your first Lesser Jeweller's Orb on your primary damage skill.",
+      "dont": "Don't blindly slot support gems without reading their downsides or leave empty support sockets.",
+      "why": "A 3rd support socket is a massive early DPS jump, while misreading a support gem can accidentally disable your main damage type or brick your mana."
+    },
+    {
+      "category": "Currency & Crafting",
+      "do": "Salvage every socketed or quality item first, disenchant early junk rares for Regal Shards, and sell whites/blues for Gold.",
+      "dont": "Don't burn Exalted, Chaos, Divine, or Vaal Orbs on temporary Act 1-5 gear, and don't blind-slam Exalts in Trade League when 1-2 Exalts buys a finished weapon.",
+      "why": "Greater Transmutes are scarce in 1.0 and endgame currencies hold huge purchasing power in Trade or targeted Omen crafting."
+    },
+    {
+      "category": "Defenses & Builds",
+      "do": "Cap Fire, Cold, and Lightning Resistances at 75% (aiming for ~135% total res in maps to beat the -60% penalty) using Runes and gear swaps.",
+      "dont": "Don't ignore Act resistance penalties or choose the Act 3 Venom Crypts and Act 4 Ancestral Tattoos blindly.",
+      "why": "Elemental damage is tuned around 75% resistance - sitting at 50% resistance makes you take DOUBLE elemental damage, and Venom Crypts / Tattoos are permanent choices."
+    },
+    {
+      "category": "Endgame & Trading",
+      "do": "Pre-roll Waystones in batches, use a Quad Dump Tab with Tab Affinities, 3-to-1 reforge excess low Waystones, and use Currency Exchange for stackables.",
+      "dont": "Don't run bare white Waystones in mid-to-high tiers, enter T15+ Citadels undergeared (1 attempt only), or buy stash tabs right before a 3-week sale weekend.",
+      "why": "Modifier count increases Waystone drops and unlocks up to 3 Tablet slots (6+ mods), Citadels allow only one attempt, and sales save ~20% on points."
+    }
+  ],
+  "creatorDirectory": {
+    "websites": [
+      {
+        "name": "Maxroll.gg PoE2",
+        "url": "https://maxroll.gg/poe2",
+        "bestFor": "Structured League Starters, Leveling & Atlas Guides",
+        "highlights": "Editorial build guides with step-by-step gear progression, gem links, permanent campaign bonus checklists, and stash guides updated for 1.0."
+      },
+      {
+        "name": "Mobalytics PoE2",
+        "url": "https://mobalytics.gg/poe-2",
+        "bestFor": "Creator Build Guides & Live Meta Tier Lists",
+        "highlights": "Hosts top creator guides (Fubgun, Raxxanterax, Ronarray, Jungroan) and frequently updated 1.0 tier lists."
+      },
+      {
+        "name": "PoE2DB",
+        "url": "https://poe2db.tw/us/",
+        "bestFor": "Datamined Modifiers, Crafting Weights & Quest Data",
+        "highlights": "Authoritative raw database for item mod tiers, passive trees, monster stats, and 1.0 patch data."
+      },
+      {
+        "name": "PoE2 Wiki",
+        "url": "https://www.poe2wiki.net/index.php?title=Character_classes",
+        "bestFor": "Deep Mechanics & System Reference",
+        "highlights": "Community-maintained wiki hosted by GGG covering classes, ascendancies, salvage/disenchant rules, and mechanics."
+      },
+      {
+        "name": "PathOfExile2Guide",
+        "url": "https://pathofexile2guide.com/builds/",
+        "bestFor": "Consensus 1.0 Tier Lists, Act 1-6 Bonuses & Endgame Tables",
+        "highlights": "Cross-checks Maxroll, Mobalytics, MetaRoad, and ladder data with clean 1.0 checklists."
+      }
+    ],
+    "tools": [
+      {
+        "name": "FilterBlade (NeverSink)",
+        "url": "https://www.filterblade.xyz/",
+        "bestFor": "Loot Filters & Strictness Customization",
+        "highlights": "Industry-standard PoE2 loot filter customizer with live economy tiering and auto-sync."
+      },
+      {
+        "name": "Path of Building 2 (PoB2)",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/",
+        "bestFor": "Offline Build Planning & DPS/EHP Math",
+        "highlights": "Essential open-source build calculator (v0.27.0+) for importing guides and testing gear upgrades."
+      },
+      {
+        "name": "Exiled Exchange 2",
+        "url": "https://github.com/Kvan7/Exiled-Exchange-2",
+        "bestFor": "In-Game Price Checking Overlay (Ctrl+D)",
+        "highlights": "PoE2 fork of Awakened PoE Trade for instant item price checks without alt-tabbing."
+      },
+      {
+        "name": "PoE2 Scout",
+        "url": "https://poe2scout.com/",
+        "bestFor": "Live Currency & Item Market Tracking",
+        "highlights": "Real-time exchange rates and price history for Conquerors of Wraeclast trade economy."
+      }
+    ],
+    "youtubeChannels": [
+      {
+        "name": "Zizaran",
+        "handle": "@Zizaran",
+        "url": "https://www.youtube.com/channel/UCAG3CiKOUkQysyKCXSFEBPA",
+        "bestFor": "Beginner Fundamentals, Hardcore & SSF Guides",
+        "highlights": "335K+ subs; teaches core PoE2 mechanics, survivability, and league starters like Titan Earthshatter."
+      },
+      {
+        "name": "Fubgun",
+        "handle": "@Fubgun",
+        "url": "https://www.youtube.com/channel/UCPC9EGNDaVOJJyavLfVQpZg",
+        "bestFor": "Meta Tier Lists, Speed Mapping & Currency Farming",
+        "highlights": "197K+ subs; top PoE2 blaster covering Ice Shot Deadeye, Gas Arrow Shadow, and endgame Atlas strats."
+      },
+      {
+        "name": "Raxxanterax",
+        "handle": "@Raxxanterax",
+        "url": "https://www.youtube.com/@Raxxanterax",
+        "bestFor": "Clear Beginner Guides & Simple League Starters",
+        "highlights": "426K+ subs; praised for clean explanations and beginner-friendly builds like Plant Oracle Druid."
+      },
+      {
+        "name": "Palsteron",
+        "handle": "@Palsteron",
+        "url": "https://www.youtube.com/channel/UCXp5YOW329ysRDl_LK9P1_g",
+        "bestFor": "Deep Build Mechanics, Traps & Endgame Scaling",
+        "highlights": "115K+ subs; strong analytical build guides including 1.0 Infiltrator traps."
+      },
+      {
+        "name": "GhazzyTV",
+        "handle": "@GhazzyTV",
+        "url": "https://www.youtube.com/c/GhazzyTV",
+        "bestFor": "Minion Builds & PoE2 News",
+        "highlights": "Go-to authority for Infernalist and Spirit Walker minion archetypes."
+      },
+      {
+        "name": "Woolie",
+        "handle": "@Woolie",
+        "url": "https://www.youtube.com/woolie",
+        "bestFor": "Accessible Melee, Crossbow & Knight Guides",
+        "highlights": "288K+ subs; practical starter builds like Run-and-Gun Witchhunter and Knight testing."
+      },
+      {
+        "name": "CaptainLance9",
+        "handle": "@CaptainLance9",
+        "url": "https://www.youtube.com/@CaptainLance9",
+        "bestFor": "Creative Builds, Crafting & Deep Theorycrafting",
+        "highlights": "Covers Spirit Walker Beastmaster, Chayula starters, and deep crafting mechanics."
+      },
+      {
+        "name": "Jungroan",
+        "handle": "@jungroan",
+        "url": "https://www.youtube.com/@jungroan",
+        "bestFor": "High-Ceiling Endgame Blasters & Chaos Builds",
+        "highlights": "114K+ subs; Mobalytics creator posting cutting-edge 1.0 Acolyte of Chayula and Chaos Trap builds."
+      },
+      {
+        "name": "Talkative Tri",
+        "handle": "@TalkativeTri",
+        "url": "https://www.youtube.com/@TalkativeTri",
+        "bestFor": "PoE2 News, Dev Interviews & Beginner Compilations",
+        "highlights": "60K+ subs; great for patch recaps, dev Q&As, and curated starter roundups."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Path of Exile 2 Patch Notes: Latest Patch & Hotfixes (1.0.0c Hotfix 5)",
+      "site": "Hypewire",
+      "date": "2026-12-20",
+      "url": "https://hypewire.fyi/path-of-exile-2/path-of-exile-2-latest-patch-notes/"
+    },
+    {
+      "title": "Path of Exile 2: 1.0 Full Release FAQ",
+      "site": "Steam News (GGG)",
+      "date": "2026-12-11",
+      "url": "https://store.steampowered.com/news/app/2694490/view/698783137904199598"
+    },
+    {
+      "title": "Path of Exile 2 Full Release - What We Are Working On",
+      "site": "Steam News (GGG)",
+      "date": "2026-12-15",
+      "url": "https://store.steampowered.com/news/app/2694490/view/295712334915043786"
+    },
+    {
+      "title": "PoE 2 Builds and 1.0 Tier List (December 2026)",
+      "site": "PathOfExile2Guide",
+      "date": "2026-12-16",
+      "url": "https://pathofexile2guide.com/builds/"
+    },
+    {
+      "title": "PoE 2 League Starters for 1.0: Best Starter Build Per Class",
+      "site": "PathOfExile2Guide",
+      "date": "2026-12-15",
+      "url": "https://pathofexile2guide.com/league-starters/"
+    },
+    {
+      "title": "PoE 2 Permanent Bonuses: All Campaign Rewards, Acts 1-6",
+      "site": "PathOfExile2Guide",
+      "date": "2026-12-15",
+      "url": "https://pathofexile2guide.com/permanent-bonuses/"
+    },
+    {
+      "title": "PoE2 Permanent Campaign Buffs: 1.0 Checklist",
+      "site": "Output Lag",
+      "date": "2026-12-15",
+      "url": "https://outputlag.com/guides/path-of-exile-2-permanent-campaign-buffs-rewards-checklist/"
+    },
+    {
+      "title": "PoE 2 Stash Tabs (1.0): Which to Buy First, Prices, Sales",
+      "site": "PathOfExile2Guide",
+      "date": "2026-12-15",
+      "url": "https://pathofexile2guide.com/stash-tabs/"
+    },
+    {
+      "title": "How to Organize Stash Tabs in Path of Exile 2",
+      "site": "Dexerra",
+      "date": "2026-11-26",
+      "url": "https://dexerra.com/path-of-exile-2/how-to-organize-stash-tabs"
+    },
+    {
+      "title": "PoE 2 Endgame Guide for 1.0: Atlas, Waystones, Pinnacles",
+      "site": "PathOfExile2Guide",
+      "date": "2026-12-15",
+      "url": "https://pathofexile2guide.com/endgame-guide/"
+    },
+    {
+      "title": "PoE 2 1.0 Crafting Guide: What Each Orb Does & When to Use",
+      "site": "PoE2-Game.wiki",
+      "date": "2026-12-15",
+      "url": "https://poe2-game.wiki/guides/crafting-guide/"
+    },
+    {
+      "title": "Path of Exile 2 (1.0) Class & Ascendancy Tier List - All 26 Branches",
+      "site": "MinMaxDB",
+      "date": "2026-12-11",
+      "url": "https://www.minmaxdb.com/poe-2/classes/"
+    },
+    {
+      "title": "PoE 2 1.0 Builds & Tier List",
+      "site": "Mobalytics",
+      "date": "2026-12-16",
+      "url": "https://mobalytics.gg/poe-2/tier-list"
+    },
+    {
+      "title": "Character Classes - Path of Exile 2 Wiki",
+      "site": "PoE2 Wiki",
+      "date": "2026-12-15",
+      "url": "https://www.poe2wiki.net/index.php?title=Character_classes"
+    },
+    {
+      "title": "PoE2DB Tools & Database",
+      "site": "PoE2DB",
+      "date": "2026-12-15",
+      "url": "https://poe2db.tw/us/"
+    },
+    {
+      "title": "FilterBlade - NeverSink's PoE2 Loot Filter",
+      "site": "FilterBlade",
+      "date": "2026-12-15",
+      "url": "https://www.filterblade.xyz/"
+    },
+    {
+      "title": "Path of Building Community - PoE2",
+      "site": "GitHub",
+      "date": "2026-12-15",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/"
+    },
+    {
+      "title": "Exiled Exchange 2 (PoE2 Price Check Overlay)",
+      "site": "GitHub",
+      "date": "2026-12-15",
+      "url": "https://github.com/Kvan7/Exiled-Exchange-2"
+    },
+    {
+      "title": "POE2 Scout Live Economy",
+      "site": "PoE2Scout",
+      "date": "2026-12-15",
+      "url": "https://poe2scout.com/"
+    }
+  ]
+}
